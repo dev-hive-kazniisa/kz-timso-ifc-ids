@@ -1,0 +1,49 @@
+name: Release integrity
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-integrity-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  release-integrity:
+    name: Release integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify frozen bundle and repository boundaries
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib,subprocess,zipfile
+          root=pathlib.Path('.')
+          manifest=json.loads((root/'release-manifest.json').read_text())
+          archive=manifest.get('archive_name','KZ_TIMSO_'+manifest['publication_revision']+'.zip')
+          assert pathlib.Path(archive).name==archive
+          governance={'CONTRIBUTING.md','CHANGELOG.md','RELEASE_POLICY.md','RIGHTS.md','SECURITY.md',
+            '.github/CODEOWNERS','.github/PULL_REQUEST_TEMPLATE.md',
+            '.github/ISSUE_TEMPLATE/config.yml','.github/ISSUE_TEMPLATE/feedback.yml',
+            '.github/workflows/release-integrity.yml'}
+          tracked=set(filter(None,subprocess.check_output(['git','ls-files','-z']).decode().split('\0')))
+          bundle=set(manifest['files'])|{'release-manifest.json',archive}
+          assert tracked-governance==bundle, 'Unexpected public files'
+          for name,digest in manifest['files'].items():
+              p=pathlib.Path(name)
+              assert not p.is_absolute() and '..' not in p.parts and not p.is_symlink()
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==digest, name
+          with zipfile.ZipFile(archive) as z:
+              assert len(z.namelist())==len(set(z.namelist()))
+              assert set(z.namelist())==bundle-{archive}
+              for name in z.namelist():assert z.read(name)==pathlib.Path(name).read_bytes(),name
+          registry=json.loads((root/'electronic/requirements.json').read_text())
+          assert registry['version']==manifest['profile_version']
+          print('PASS: frozen bundle hashes, ZIP and allowed repository files')
+          print('Full IFC/TKN validation and PDF review are performed in the working project.')
+          PY

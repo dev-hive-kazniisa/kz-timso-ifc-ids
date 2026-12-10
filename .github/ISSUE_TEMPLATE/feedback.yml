@@ -1,0 +1,28 @@
+name: Замечание эксперта
+description: Замечание по документу, требованию или результату IFC/IDS
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия профиля и документации
+      placeholder: 0.2.1 / 0.2.1-doc.2
+    validations:
+      required: true
+  - type: input
+    id: clause
+    attributes:
+      label: Документ, пункт или ID требования
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема и предложение
+      description: Что неясно или неверно, при каких условиях, какое исправление предлагается.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Пример и условия воспроизведения
+      description: ПО и версия, настройки экспорта, ожидаемый и фактический результат. Только синтетические данные; без персональных данных и моделей заказчика.
