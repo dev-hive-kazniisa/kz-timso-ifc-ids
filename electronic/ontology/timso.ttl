@@ -1,0 +1,123 @@
+@prefix kz: <urn:kz-timso:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kz:ontology a owl:Ontology ; owl:versionInfo "0.2.1" ;
+    rdfs:comment "Проектная онтология связи ТКН, 81346, IFC и проверок; национальные URI не регистрирует."@ru .
+kz:ObjectOfInterest a owl:Class ; rdfs:label "Рассматриваемый физический или абстрактный объект"@ru .
+kz:BuiltObject a owl:Class ; rdfs:subClassOf kz:ObjectOfInterest ; rdfs:label "Строительный объект как предмет описания"@ru .
+kz:ObjectOccurrence a owl:Class ; rdfs:label "Вхождение объекта в структуру выбранного аспекта"@ru .
+kz:ProductIndividual a owl:Class ; rdfs:subClassOf kz:ObjectOfInterest ; rdfs:label "Отдельный экземпляр изделия реального мира"@ru .
+kz:Asset a owl:Class ; rdfs:label "Актив"@ru .
+kz:InformationModel a owl:Class ; rdfs:label "Информационная модель"@ru .
+kz:AIM a owl:Class ; rdfs:subClassOf kz:InformationModel ; rdfs:label "Информационная модель актива"@ru .
+kz:ProjectInformationModel a owl:Class ; rdfs:subClassOf kz:InformationModel .
+kz:EMSO a owl:Class ; rdfs:label "ЭМСО: представление геометрией, свойствами и связями"@ru .
+kz:InformationContainer a owl:Class ; rdfs:label "Информационный контейнер"@ru .
+kz:ContainerRevision a owl:Class ; rdfs:label "Ревизия контейнера"@ru .
+kz:ModelObject a owl:Class ; rdfs:label "Объект информационной модели"@ru .
+kz:ProjectContext a owl:Class ; rdfs:subClassOf kz:ModelObject .
+kz:Space a owl:Class ; rdfs:subClassOf kz:ModelObject .
+kz:AspectStructure a owl:Class ; rdfs:label "Структура выбранного аспекта"@ru .
+kz:ReferenceDesignation a owl:Class ; rdfs:label "Ссылочное обозначение в контексте структуры"@ru .
+kz:ClassificationAssignment a owl:Class ; rdfs:label "Назначение класса объекту"@ru .
+kz:ClassificationTable a owl:Class ; rdfs:label "Таблица классификации заданной редакции"@ru .
+kz:ClassificationConcept a owl:Class ; rdfs:subClassOf skos:Concept .
+kz:PropertyDefinition a owl:Class ; rdfs:label "Определение свойства"@ru .
+kz:PropertyValue a owl:Class ; rdfs:label "Значение свойства объекта"@ru .
+kz:Requirement a owl:Class ; rdfs:label "Требование профиля"@ru .
+kz:CheckRule a owl:Class ; rdfs:label "Правило проверки"@ru .
+kz:CheckResult a owl:Class ; rdfs:label "Результат проверки"@ru .
+kz:TKNClause a owl:Class ; rdfs:label "Положение ТКН"@ru .
+kz:SemanticMapping a owl:Class ; rdfs:label "Контекстное сопоставление источников и представлений"@ru .
+kz:relatesToClause a owl:ObjectProperty ; rdfs:range kz:TKNClause .
+kz:dictionaryEntry a owl:ObjectProperty ; rdfs:range kz:PropertyDefinition .
+kz:ifcPath a owl:DatatypeProperty .
+kz:dataType a owl:DatatypeProperty .
+kz:dimension a owl:DatatypeProperty .
+kz:unitPolicy a owl:DatatypeProperty .
+kz:locator a owl:DatatypeProperty .
+kz:relation a owl:DatatypeProperty .
+kz:decision a owl:DatatypeProperty .
+kz:ifc a owl:DatatypeProperty .
+
+kz:hasContainer a owl:ObjectProperty ; rdfs:domain kz:InformationModel ; rdfs:range kz:InformationContainer .
+kz:revisionOf a owl:ObjectProperty ; rdfs:domain kz:ContainerRevision ; rdfs:range kz:InformationContainer .
+kz:represents a owl:ObjectProperty ; rdfs:domain kz:ModelObject ; rdfs:range kz:ObjectOfInterest .
+kz:occurrenceOf a owl:ObjectProperty ; rdfs:domain kz:ObjectOccurrence ; rdfs:range kz:ObjectOfInterest .
+kz:occurrenceInStructure a owl:ObjectProperty ; rdfs:domain kz:ObjectOccurrence ; rdfs:range kz:AspectStructure .
+kz:identifiesOccurrence a owl:ObjectProperty ; rdfs:domain kz:ReferenceDesignation ; rdfs:range kz:ObjectOccurrence .
+kz:topNode a owl:ObjectProperty ; rdfs:domain kz:AspectStructure ; rdfs:range kz:ObjectOfInterest .
+kz:storedIn a owl:ObjectProperty ; rdfs:domain kz:EMSO ; rdfs:range kz:ContainerRevision .
+kz:includesObject a owl:ObjectProperty ; rdfs:domain kz:EMSO ; rdfs:range kz:ModelObject .
+kz:describesAsset a owl:ObjectProperty ; rdfs:domain kz:AIM ; rdfs:range kz:Asset .
+kz:acceptedInto a owl:ObjectProperty ; rdfs:domain kz:ContainerRevision ; rdfs:range kz:AIM .
+kz:hasAssignment a owl:ObjectProperty ; rdfs:domain kz:ModelObject ; rdfs:range kz:ClassificationAssignment .
+kz:assignedClass a owl:ObjectProperty ; rdfs:domain kz:ClassificationAssignment ; rdfs:range kz:ClassificationConcept .
+kz:inTable a owl:ObjectProperty ; rdfs:domain kz:ClassificationConcept ; rdfs:range kz:ClassificationTable .
+kz:hasDesignation a owl:ObjectProperty ; rdfs:domain kz:ModelObject ; rdfs:range kz:ReferenceDesignation .
+kz:inStructure a owl:ObjectProperty ; rdfs:domain kz:ReferenceDesignation ; rdfs:range kz:AspectStructure .
+kz:parentInStructure a owl:ObjectProperty ; rdfs:domain kz:ReferenceDesignation ; rdfs:range kz:ReferenceDesignation .
+kz:hasValue a owl:ObjectProperty ; rdfs:domain kz:ModelObject ; rdfs:range kz:PropertyValue .
+kz:definedBy a owl:ObjectProperty ; rdfs:domain kz:PropertyValue ; rdfs:range kz:PropertyDefinition .
+kz:derivedFrom a owl:ObjectProperty ; rdfs:domain kz:Requirement ; rdfs:range kz:TKNClause .
+kz:concerns a owl:ObjectProperty .
+kz:verifies a owl:ObjectProperty ; rdfs:domain kz:CheckRule ; rdfs:range kz:Requirement .
+kz:executedRule a owl:ObjectProperty ; rdfs:domain kz:CheckResult ; rdfs:range kz:CheckRule .
+kz:checkedRevision a owl:ObjectProperty ; rdfs:domain kz:CheckResult ; rdfs:range kz:ContainerRevision .
+kz:aspect a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:designationText a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:revision a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:source a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:tableName a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:code a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:isTemporary a owl:DatatypeProperty ; rdfs:range xsd:boolean .
+kz:purpose a owl:DatatypeProperty .
+kz:milestone a owl:DatatypeProperty .
+kz:ifcApplicability a owl:DatatypeProperty .
+kz:verificationStatus a owl:DatatypeProperty .
+kz:method a owl:DatatypeProperty .
+kz:IsExternal a kz:PropertyDefinition ; rdfs:label "Признак наружного расположения стены"@ru .
+kz:OverallWidth a kz:PropertyDefinition ; rdfs:label "Общая ширина двери"@ru .
+kz:OverallHeight a kz:PropertyDefinition ; rdfs:label "Общая высота двери"@ru .
+
+# Не задаются owl:sameAs или skos:exactMatch между IFC, КСИ и 81346.
+# Не вводятся ложные связи AIM -> модель проекта -> ЭМСО -> контейнер как иерархия типов.
+
+# Runtime provenance and controlled source/IFC bindings, introduced in 0.2.
+kz:SourceClause a owl:Class .
+kz:CheckRun a owl:Class .
+kz:requiresProperty a owl:ObjectProperty ; rdfs:range kz:PropertyDefinition .
+kz:parentOccurrence a owl:ObjectProperty ; rdfs:domain kz:ObjectOccurrence ; rdfs:range kz:ObjectOccurrence .
+kz:referencedRule a owl:ObjectProperty ; rdfs:range kz:CheckRule .
+kz:inRun a owl:ObjectProperty ; rdfs:range kz:CheckRun .
+kz:inRevision a owl:ObjectProperty ; rdfs:range kz:ContainerRevision .
+kz:exportedFrom a owl:ObjectProperty ; rdfs:range kz:ContainerRevision .
+kz:adaptationDecision a owl:ObjectProperty ; rdfs:range kz:SemanticMapping .
+kz:contentHash a owl:DatatypeProperty .
+kz:sourcePath a owl:DatatypeProperty .
+kz:sourcePage a owl:DatatypeProperty .
+kz:disposition a owl:DatatypeProperty .
+kz:buildId a owl:DatatypeProperty .
+kz:globalId a owl:DatatypeProperty .
+kz:ifcEntity a owl:DatatypeProperty .
+kz:structureId a owl:DatatypeProperty .
+kz:literalValue a owl:DatatypeProperty .
+kz:resultStatus a owl:DatatypeProperty .
+
+# Delivery-specific assertions and explicit length units (reporting revision 2026-12-02).
+kz:DeliverySnapshot a owl:Class ; rdfs:label "Состояние передачи с зафиксированными IFC и метаданными"@ru .
+kz:inSnapshot a owl:ObjectProperty ; rdfs:range kz:DeliverySnapshot .
+kz:localIdentifier a owl:DatatypeProperty .
+kz:sourceUnitName a owl:DatatypeProperty .
+kz:sourceUnitPrefix a owl:DatatypeProperty .
+kz:scaleToMetre a owl:DatatypeProperty .
+kz:normalizedValue a owl:DatatypeProperty .
+kz:normalizedUnit a owl:ObjectProperty .
+kz:unitStatus a owl:DatatypeProperty .
+kz:Metre a owl:NamedIndividual ; rdfs:label "метр"@ru .
+
+kz:declaredSourceRevision a owl:ObjectProperty ; rdfs:domain kz:DeliverySnapshot ; rdfs:range kz:ContainerRevision .

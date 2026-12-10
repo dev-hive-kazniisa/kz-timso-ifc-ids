@@ -1,0 +1,584 @@
+@prefix kz: <urn:kz-timso:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:kz-timso:check:KZ-AR-001> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-001 .
+
+<urn:kz-timso:check:KZ-AR-002> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-002 .
+
+<urn:kz-timso:check:KZ-AR-003> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-003 .
+
+<urn:kz-timso:check:KZ-EXT-001> a kz:CheckRule ;
+    kz:method "python:schema" ;
+    kz:verifies kz:KZ-EXT-001 .
+
+<urn:kz-timso:check:KZ-EXT-002> a kz:CheckRule ;
+    kz:method "python:project_count" ;
+    kz:verifies kz:KZ-EXT-002 .
+
+<urn:kz-timso:check:KZ-EXT-003> a kz:CheckRule ;
+    kz:method "python:guid_unique" ;
+    kz:verifies kz:KZ-EXT-003 .
+
+<urn:kz-timso:check:KZ-EXT-004> a kz:CheckRule ;
+    kz:method "python:classification_metadata" ;
+    kz:verifies kz:KZ-EXT-004 .
+
+<urn:kz-timso:check:KZ-EXT-005> a kz:CheckRule ;
+    kz:method "python:rds_unique" ;
+    kz:verifies kz:KZ-EXT-005 .
+
+<urn:kz-timso:check:KZ-EXT-006> a kz:CheckRule ;
+    kz:method "python:element_count" ;
+    kz:verifies kz:KZ-EXT-006 .
+
+<urn:kz-timso:check:KZ-EXT-007> a kz:CheckRule ;
+    kz:method "python:rds_occurrence" ;
+    kz:verifies kz:KZ-EXT-007 .
+
+<urn:kz-timso:check:KZ-EXT-008> a kz:CheckRule ;
+    kz:method "python:express" ;
+    kz:verifies kz:KZ-EXT-008 .
+
+<urn:kz-timso:check:KZ-EXT-009> a kz:CheckRule ;
+    kz:method "python:length_units" ;
+    kz:verifies kz:KZ-EXT-009 .
+
+<urn:kz-timso:check:KZ-EXT-101> a kz:CheckRule ;
+    kz:method "dictionary+expert" ;
+    kz:verifies kz:KZ-EXT-101 .
+
+<urn:kz-timso:check:KZ-EXT-102> a kz:CheckRule ;
+    kz:method "graph+expert" ;
+    kz:verifies kz:KZ-EXT-102 .
+
+<urn:kz-timso:check:KZ-EXT-103> a kz:CheckRule ;
+    kz:method "manifest+comparison" ;
+    kz:verifies kz:KZ-EXT-103 .
+
+<urn:kz-timso:check:KZ-EXT-104> a kz:CheckRule ;
+    kz:method "geometry" ;
+    kz:verifies kz:KZ-EXT-104 .
+
+<urn:kz-timso:check:KZ-EXT-105> a kz:CheckRule ;
+    kz:method "BCF+CDE" ;
+    kz:verifies kz:KZ-EXT-105 .
+
+<urn:kz-timso:check:KZ-EXT-106> a kz:CheckRule ;
+    kz:method "package+expert" ;
+    kz:verifies kz:KZ-EXT-106 .
+
+<urn:kz-timso:check:KZ-EXT-107> a kz:CheckRule ;
+    kz:method "review" ;
+    kz:verifies kz:KZ-EXT-107 .
+
+<urn:kz-timso:check:KZ-EXT-108> a kz:CheckRule ;
+    kz:method "registry+expert" ;
+    kz:verifies kz:KZ-EXT-108 .
+
+<urn:kz-timso:check:KZ-IDS-001> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-001 .
+
+<urn:kz-timso:check:KZ-IDS-002> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-002 .
+
+<urn:kz-timso:check:KZ-IDS-003> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-003 .
+
+<urn:kz-timso:check:KZ-IDS-004> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-004 .
+
+<urn:kz-timso:check:KZ-IDS-005> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-005 .
+
+<urn:kz-timso:check:KZ-IDS-006> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-006 .
+
+<urn:kz-timso:check:KZ-IDS-007> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-007 .
+
+<urn:kz-timso:check:KZ-IDS-008> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-008 .
+
+<urn:kz-timso:check:KZ-SEM-001> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-001 .
+
+<urn:kz-timso:check:KZ-SEM-002> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-002 .
+
+<urn:kz-timso:check:KZ-SEM-003> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-003 .
+
+<urn:kz-timso:check:KZ-SEM-004> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-004 .
+
+<urn:kz-timso:check:KZ-SEM-005> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-005 .
+
+kz:IsExternal kz:dictionaryEntry <urn:kz-timso:property:IsExternal> .
+
+kz:KZ-AR-001 a kz:Requirement ;
+    rdfs:label "При применении пилотного профиля АР стена должна содержать логический признак наружного расположения."@ru ;
+    kz:concerns kz:IsExternal ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCWALL" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:IsExternal> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-002 a kz:Requirement ;
+    rdfs:label "При применении пилотного профиля АР дверь должна содержать общую ширину больше нуля."@ru ;
+    kz:concerns kz:OverallWidth ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCDOOR" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:OverallWidth> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-003 a kz:Requirement ;
+    rdfs:label "При применении пилотного профиля АР дверь должна содержать общую высоту больше нуля."@ru ;
+    kz:concerns kz:OverallHeight ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCDOOR" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:OverallHeight> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-001 a kz:Requirement ;
+    rdfs:label "IFC-файл должен использовать схему IFC4 выбранного пилотного профиля."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:A2G1>,
+        <urn:kz-timso:tkn:D4D26>,
+        <urn:kz-timso:tkn:D4D27> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-002 a kz:Requirement ;
+    rdfs:label "IFC-файл пилотного профиля должен содержать ровно один IfcProject."@ru ;
+    kz:concerns kz:ProjectContext ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D27> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-003 a kz:Requirement ;
+    rdfs:label "Значения GlobalId в пределах IFC-файла должны быть уникальными."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D7> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-004 a kz:Requirement ;
+    rdfs:label "Каждое используемое назначение классификации должно вести к таблице с наименованием, источником и редакцией."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2(3)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-005 a kz:Requirement ;
+    rdfs:label "Основное ссылочное обозначение элемента должно быть уникальным в пределах указанной структуры."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-006 a kz:Requirement ;
+    rdfs:label "IFC-файл пилотного профиля должен содержать хотя бы один элемент IfcElement."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D27> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-007 a kz:Requirement ;
+    rdfs:label "Каждое основное ссылочное обозначение и идентификатор его структуры должны быть переданы на экземпляре элемента."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-008 a kz:Requirement ;
+    rdfs:label "IFC-файл должен проходить проверку обязательных атрибутов и ограничений EXPRESS примененной схемы."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D27>,
+        <urn:kz-timso:tkn:D4D9> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-009 a kz:Requirement ;
+    rdfs:label "IFC-файл должен содержать одну однозначно определенную единицу длины проекта с положительным конечным коэффициентом перевода в метры."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D21>,
+        <urn:kz-timso:tkn:D4D23> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-101 a kz:Requirement ;
+    rdfs:label "Классификационное назначение объекта должно соответствовать определению класса зафиксированной таблицы."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D12>,
+        <urn:kz-timso:tkn:B2D2>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-102 a kz:Requirement ;
+    rdfs:label "Набор ссылочных обозначений должен соответствовать выбранным аспектным структурам."@ru ;
+    kz:concerns kz:AspectStructure ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-103 a kz:Requirement ;
+    rdfs:label "Переданный IFC-контейнер должен иметь прослеживаемую связь с исходной ревизией ЭМСО."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D25>,
+        <urn:kz-timso:tkn:D8D17> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-104 a kz:Requirement ;
+    rdfs:label "Пространственное положение объектов должно соответствовать принятой системе координат и допускам."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D21>,
+        <urn:kz-timso:tkn:D4D23> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-105 a kz:Requirement ;
+    rdfs:label "Результат автоматизированной проверки должен быть оформлен в BCF с привязкой к правилу и ревизии контейнера."@ru ;
+    kz:concerns kz:CheckResult ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D36>,
+        <urn:kz-timso:tkn:B3D12> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-106 a kz:Requirement ;
+    rdfs:label "ИМКВЭ должен содержать применимый комплект контейнеров и записи их проверки."@ru ;
+    kz:concerns kz:InformationContainer ;
+    kz:derivedFrom <urn:kz-timso:tkn:D8D17>,
+        <urn:kz-timso:tkn:D8D19>,
+        <urn:kz-timso:tkn:D8D4> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-107 a kz:Requirement ;
+    rdfs:label "Размещение персональных данных в атрибутах элементов ЭМСО не допускается."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D34> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-108 a kz:Requirement ;
+    rdfs:label "Временный код должен быть связан с отдельным реестром и машиночитаемым признаком временности."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D13>,
+        <urn:kz-timso:tkn:B2D14>,
+        <urn:kz-timso:tkn:B2D15(4)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-IDS-001 a kz:Requirement ;
+    rdfs:label "Контекст проекта должен иметь непустое наименование."@ru ;
+    kz:concerns kz:ProjectContext ;
+    kz:derivedFrom <urn:kz-timso:tkn:B3D11>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCPROJECT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:Name> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-002 a kz:Requirement ;
+    rdfs:label "Каждый экземпляр IfcRoot должен содержать GlobalId в формате IFC."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D7(1)>,
+        <urn:kz-timso:tkn:D4D20(1)> ;
+    kz:ifcApplicability "IFCROOT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:GlobalId> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-003 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен иметь непустое наименование."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B3D11>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:Name> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-004 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен иметь классификационный код со связью с именованной классификационной таблицей."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2(1)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-005 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен содержать основное ссылочное обозначение."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:PrimaryDesignation> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-006 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен содержать идентификатор структуры основного ссылочного обозначения."@ru ;
+    kz:concerns kz:AspectStructure ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:StructureId> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-007 a kz:Requirement ;
+    rdfs:label "Каждый экземпляр IfcSpace должен иметь непустое наименование."@ru ;
+    kz:concerns kz:Space ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:Name> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-008 a kz:Requirement ;
+    rdfs:label "Каждый экземпляр IfcSpace должен иметь классификационный код со связью с именованной таблицей."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2(1)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-001 a kz:Requirement ;
+    rdfs:label "Реестр передачи должен однозначно связывать проверяемый файл с ревизией контейнера и исходными материалами."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D25>,
+        <urn:kz-timso:tkn:D8D17> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-002 a kz:Requirement ;
+    rdfs:label "Классификация объекта должна принадлежать выбранной в реестре передачи таблице и допустимой области IFC-сущностей."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D12>,
+        <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2>,
+        <urn:kz-timso:tkn:B2D9> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-003 a kz:Requirement ;
+    rdfs:label "Каждое вхождение объекта должно соответствовать выбранной аспектной структуре и объявленной грамматике обозначений."@ru ;
+    kz:concerns kz:AspectStructure ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-004 a kz:Requirement ;
+    rdfs:label "Основное ссылочное обозначение объекта IFC должно соответствовать одному вхождению этого объекта в реестре структур."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-005 a kz:Requirement ;
+    rdfs:label "Состав объектов IFC должен соответствовать перечню ожидаемых объектов в реестре передачи."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:OverallHeight kz:dictionaryEntry <urn:kz-timso:property:OverallHeight> .
+
+kz:OverallWidth kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
+
+<urn:kz-timso:property:GlobalId> a kz:PropertyDefinition ;
+    rdfs:label "GlobalId"@ru ;
+    rdfs:comment "Глобальный идентификатор экземпляра IfcRoot по схеме IFC."@ru ;
+    kz:dataType "IfcGloballyUniqueId" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "IfcRoot.GlobalId" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:IsExternal> a kz:PropertyDefinition ;
+    rdfs:label "Признак наружного расположения"@ru ;
+    rdfs:comment "Признак того, что стена предназначена для наружного расположения."@ru ;
+    kz:dataType "IfcBoolean" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "Pset_WallCommon.IsExternal" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 Pset_WallCommon" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:OverallHeight> a kz:PropertyDefinition ;
+    rdfs:label "Общая высота двери"@ru ;
+    rdfs:comment "Высота по оси Z ограничивающего объема дверного проема согласно IfcDoor.OverallHeight; не полная высота обрамления."@ru ;
+    kz:dataType "IfcPositiveLengthMeasure" ;
+    kz:dimension "L" ;
+    kz:ifcPath "IfcDoor.OverallHeight" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcDoor" ;
+    kz:unitPolicy "project-length-unit" .
+
+<urn:kz-timso:property:OverallWidth> a kz:PropertyDefinition ;
+    rdfs:label "Общая ширина двери"@ru ;
+    rdfs:comment "Ширина по оси X ограничивающего объема дверного проема согласно IfcDoor.OverallWidth; не ширина прохода в свету."@ru ;
+    kz:dataType "IfcPositiveLengthMeasure" ;
+    kz:dimension "L" ;
+    kz:ifcPath "IfcDoor.OverallWidth" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcDoor" ;
+    kz:unitPolicy "project-length-unit" .
+
+<urn:kz-timso:property:PrimaryDesignation> a kz:PropertyDefinition ;
+    rdfs:label "Основное ссылочное обозначение"@ru ;
+    rdfs:comment "Выбранное обозначение, однозначно определяющее экземпляр в заданной структуре."@ru ;
+    kz:dataType "IfcIdentifier" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_TIMSO_ReferenceDesignation.PrimaryDesignation" ;
+    kz:revision "0.2.1" ;
+    kz:source "ТКН B2D3, B2D16; проектное поле 0.1" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:StructureId> a kz:PropertyDefinition ;
+    rdfs:label "Идентификатор структуры"@ru ;
+    rdfs:comment "Идентификатор контекста структуры, в которой интерпретируется основное обозначение."@ru ;
+    kz:dataType "IfcIdentifier" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_TIMSO_ReferenceDesignation.StructureId" ;
+    kz:revision "0.2.1" ;
+    kz:source "ТКН B2D3; проектное поле 0.1" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:Name> a kz:PropertyDefinition ;
+    rdfs:label "Name"@ru ;
+    rdfs:comment "Наименование экземпляра сущности IFC; поле не заменяет идентификатор."@ru ;
+    kz:dataType "IfcLabel" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "IfcRoot.Name" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
+    kz:unitPolicy "not-applicable" .
+
+kz:ReferenceDesignation kz:dictionaryEntry <urn:kz-timso:property:PrimaryDesignation>,
+        <urn:kz-timso:property:StructureId> .
+

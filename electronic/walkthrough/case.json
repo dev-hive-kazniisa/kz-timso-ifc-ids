@@ -1,0 +1,52 @@
+{
+  "global_id": "3b4965afjEIeyvbQ2bjNAJ",
+  "width": 0.9,
+  "height": 2.1,
+  "table": {
+    "id": "urn:demo:table:AR",
+    "name": "DEMO_ONLY_Table",
+    "source": "Synthetic test dictionary, NOT a national standard",
+    "revision": "0.2",
+    "status": "educational",
+    "classes": [
+      {
+        "code": "DEMO-W",
+        "rds_letter_code": "W",
+        "definition_ru": "Учебный класс стен для сопоставления ведомости АР",
+        "ifc_entities": [
+          "IfcWall"
+        ]
+      },
+      {
+        "code": "DEMO-D",
+        "rds_letter_code": "D",
+        "definition_ru": "Учебный класс дверных проемов в представлении IfcDoor",
+        "ifc_entities": [
+          "IfcDoor"
+        ]
+      }
+    ]
+  },
+  "occurrences": [
+    {
+      "id": "urn:demo:node:product:3b4965afjEIeyvbQ2bjNAJ",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-D3",
+      "designation": "-D3",
+      "object_global_id": "3b4965afjEIeyvbQ2bjNAJ",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-D"
+    },
+    {
+      "id": "urn:demo:node:function:3b4965afjEIeyvbQ2bjNAJ",
+      "structure": "urn:example:structure:function",
+      "parent": "urn:demo:node:function:root",
+      "segment": "=D3",
+      "designation": "=D3",
+      "object_global_id": "3b4965afjEIeyvbQ2bjNAJ",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-D"
+    }
+  ]
+}

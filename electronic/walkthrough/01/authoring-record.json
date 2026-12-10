@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "revision": "01",
+  "objects": [
+    {
+      "global_id": "3b4965afjEIeyvbQ2bjNAJ",
+      "ifc_entity": "IfcDoor",
+      "name": "Учебный элемент 3"
+    },
+    {
+      "global_id": "0gFaHs4vP0pwsmISOA0cdM",
+      "ifc_entity": "IfcWall",
+      "name": "Учебный элемент 1"
+    },
+    {
+      "global_id": "10g5Rgia94xRXrUTBpQ8l1",
+      "ifc_entity": "IfcWall",
+      "name": "Учебный элемент 2"
+    }
+  ]
+}

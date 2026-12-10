@@ -1,0 +1,1431 @@
+@prefix kz: <urn:kz-timso:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kz:BuiltObject a owl:Class ;
+    rdfs:label "Строительный объект как предмет описания"@ru ;
+    rdfs:subClassOf kz:ObjectOfInterest .
+
+kz:ProductIndividual a owl:Class ;
+    rdfs:label "Отдельный экземпляр изделия реального мира"@ru ;
+    rdfs:subClassOf kz:ObjectOfInterest .
+
+kz:ProjectInformationModel a owl:Class ;
+    rdfs:subClassOf kz:InformationModel .
+
+kz:SourceClause a owl:Class .
+
+kz:acceptedInto a owl:ObjectProperty ;
+    rdfs:domain kz:ContainerRevision ;
+    rdfs:range kz:AIM .
+
+kz:adaptationDecision a owl:ObjectProperty ;
+    rdfs:range kz:SemanticMapping .
+
+kz:aspect a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:assignedClass a owl:ObjectProperty ;
+    rdfs:domain kz:ClassificationAssignment ;
+    rdfs:range kz:ClassificationConcept .
+
+kz:buildId a owl:DatatypeProperty .
+
+kz:checkedRevision a owl:ObjectProperty ;
+    rdfs:domain kz:CheckResult ;
+    rdfs:range kz:ContainerRevision .
+
+kz:code a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:concerns a owl:ObjectProperty .
+
+kz:contentHash a owl:DatatypeProperty .
+
+kz:dataType a owl:DatatypeProperty .
+
+kz:decision a owl:DatatypeProperty .
+
+kz:declaredSourceRevision a owl:ObjectProperty ;
+    rdfs:domain kz:DeliverySnapshot ;
+    rdfs:range kz:ContainerRevision .
+
+kz:definedBy a owl:ObjectProperty ;
+    rdfs:domain kz:PropertyValue ;
+    rdfs:range kz:PropertyDefinition .
+
+kz:derivedFrom a owl:ObjectProperty ;
+    rdfs:domain kz:Requirement ;
+    rdfs:range kz:TKNClause .
+
+kz:describesAsset a owl:ObjectProperty ;
+    rdfs:domain kz:AIM ;
+    rdfs:range kz:Asset .
+
+kz:designationText a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:dictionaryEntry a owl:ObjectProperty ;
+    rdfs:range kz:PropertyDefinition .
+
+kz:dimension a owl:DatatypeProperty .
+
+kz:disposition a owl:DatatypeProperty .
+
+kz:executedRule a owl:ObjectProperty ;
+    rdfs:domain kz:CheckResult ;
+    rdfs:range kz:CheckRule .
+
+kz:exportedFrom a owl:ObjectProperty ;
+    rdfs:range kz:ContainerRevision .
+
+kz:globalId a owl:DatatypeProperty .
+
+kz:hasAssignment a owl:ObjectProperty ;
+    rdfs:domain kz:ModelObject ;
+    rdfs:range kz:ClassificationAssignment .
+
+kz:hasContainer a owl:ObjectProperty ;
+    rdfs:domain kz:InformationModel ;
+    rdfs:range kz:InformationContainer .
+
+kz:hasDesignation a owl:ObjectProperty ;
+    rdfs:domain kz:ModelObject ;
+    rdfs:range kz:ReferenceDesignation .
+
+kz:hasValue a owl:ObjectProperty ;
+    rdfs:domain kz:ModelObject ;
+    rdfs:range kz:PropertyValue .
+
+kz:identifiesOccurrence a owl:ObjectProperty ;
+    rdfs:domain kz:ReferenceDesignation ;
+    rdfs:range kz:ObjectOccurrence .
+
+kz:ifc a owl:DatatypeProperty .
+
+<urn:kz-timso:ifc-object:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%220gFaHs4vP0pwsmISOA0cdM%22%5D> a kz:ModelObject ;
+    kz:globalId "0gFaHs4vP0pwsmISOA0cdM" ;
+    kz:hasAssignment <urn:kz-timso:assignment:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3A0> ;
+    kz:hasDesignation <urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A0gFaHs4vP0pwsmISOA0cdM%22%5D>,
+        <urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> ;
+    kz:hasValue <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AGlobalId>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AIsExternal>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AName>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3APrimaryDesignation>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AStructureId> ;
+    kz:ifcEntity "IfcWall" ;
+    kz:inRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "0gFaHs4vP0pwsmISOA0cdM" ;
+    kz:represents <urn:kz-timso:subject:0gFaHs4vP0pwsmISOA0cdM> .
+
+<urn:kz-timso:ifc-object:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%2210g5Rgia94xRXrUTBpQ8l1%22%5D> a kz:ModelObject ;
+    kz:globalId "10g5Rgia94xRXrUTBpQ8l1" ;
+    kz:hasAssignment <urn:kz-timso:assignment:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3A0> ;
+    kz:hasDesignation <urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A10g5Rgia94xRXrUTBpQ8l1%22%5D>,
+        <urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> ;
+    kz:hasValue <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AGlobalId>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AIsExternal>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AName>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3APrimaryDesignation>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AStructureId> ;
+    kz:ifcEntity "IfcWall" ;
+    kz:inRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "10g5Rgia94xRXrUTBpQ8l1" ;
+    kz:represents <urn:kz-timso:subject:10g5Rgia94xRXrUTBpQ8l1> .
+
+<urn:kz-timso:ifc-object:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%223b4965afjEIeyvbQ2bjNAJ%22%5D> a kz:ModelObject ;
+    kz:globalId "3b4965afjEIeyvbQ2bjNAJ" ;
+    kz:hasAssignment <urn:kz-timso:assignment:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3A0> ;
+    kz:hasDesignation <urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A3b4965afjEIeyvbQ2bjNAJ%22%5D>,
+        <urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> ;
+    kz:hasValue <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AGlobalId>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AName>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AOverallHeight>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3APrimaryDesignation>,
+        <urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AStructureId> ;
+    kz:ifcEntity "IfcDoor" ;
+    kz:inRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "3b4965afjEIeyvbQ2bjNAJ" ;
+    kz:represents <urn:kz-timso:subject:3b4965afjEIeyvbQ2bjNAJ> .
+
+kz:ifcApplicability a owl:DatatypeProperty .
+
+kz:ifcEntity a owl:DatatypeProperty .
+
+kz:ifcPath a owl:DatatypeProperty .
+
+kz:inRevision a owl:ObjectProperty ;
+    rdfs:range kz:ContainerRevision .
+
+kz:inRun a owl:ObjectProperty ;
+    rdfs:range kz:CheckRun .
+
+kz:inSnapshot a owl:ObjectProperty ;
+    rdfs:range kz:DeliverySnapshot .
+
+kz:inStructure a owl:ObjectProperty ;
+    rdfs:domain kz:ReferenceDesignation ;
+    rdfs:range kz:AspectStructure .
+
+kz:inTable a owl:ObjectProperty ;
+    rdfs:domain kz:ClassificationConcept ;
+    rdfs:range kz:ClassificationTable .
+
+kz:includesObject a owl:ObjectProperty ;
+    rdfs:domain kz:EMSO ;
+    rdfs:range kz:ModelObject .
+
+kz:isTemporary a owl:DatatypeProperty ;
+    rdfs:range xsd:boolean .
+
+kz:literalValue a owl:DatatypeProperty .
+
+kz:localIdentifier a owl:DatatypeProperty .
+
+kz:locator a owl:DatatypeProperty .
+
+kz:method a owl:DatatypeProperty .
+
+kz:milestone a owl:DatatypeProperty .
+
+kz:normalizedUnit a owl:ObjectProperty .
+
+kz:normalizedValue a owl:DatatypeProperty .
+
+kz:occurrenceInStructure a owl:ObjectProperty ;
+    rdfs:domain kz:ObjectOccurrence ;
+    rdfs:range kz:AspectStructure .
+
+kz:occurrenceOf a owl:ObjectProperty ;
+    rdfs:domain kz:ObjectOccurrence ;
+    rdfs:range kz:ObjectOfInterest .
+
+kz:ontology a owl:Ontology ;
+    rdfs:comment "Проектная онтология связи ТКН, 81346, IFC и проверок; национальные URI не регистрирует."@ru ;
+    owl:versionInfo "0.2.1" .
+
+kz:parentInStructure a owl:ObjectProperty ;
+    rdfs:domain kz:ReferenceDesignation ;
+    rdfs:range kz:ReferenceDesignation .
+
+kz:parentOccurrence a owl:ObjectProperty ;
+    rdfs:domain kz:ObjectOccurrence ;
+    rdfs:range kz:ObjectOccurrence .
+
+kz:purpose a owl:DatatypeProperty .
+
+kz:referencedRule a owl:ObjectProperty ;
+    rdfs:range kz:CheckRule .
+
+kz:relatesToClause a owl:ObjectProperty ;
+    rdfs:range kz:TKNClause .
+
+kz:relation a owl:DatatypeProperty .
+
+kz:represents a owl:ObjectProperty ;
+    rdfs:domain kz:ModelObject ;
+    rdfs:range kz:ObjectOfInterest .
+
+kz:requiresProperty a owl:ObjectProperty ;
+    rdfs:range kz:PropertyDefinition .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-AR-001> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-AR-001> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-AR-001> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-AR-002> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-AR-002> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-AR-002> ;
+    kz:resultStatus "FAIL" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-AR-003> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-AR-003> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-AR-003> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-001> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-001> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-001> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-002> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-002> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-002> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-003> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-003> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-003> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-004> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-004> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-004> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-005> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-005> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-005> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-006> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-006> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-006> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-007> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-007> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-007> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-008> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-008> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-008> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-009> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-EXT-009> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-009> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-101> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-101> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-102> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-102> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-103> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-103> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-104> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-104> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-105> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-105> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-106> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-106> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-107> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-107> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-EXT-108> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-EXT-108> ;
+    kz:resultStatus "PLANNED" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-001> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-001> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-001> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-002> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-002> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-002> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-003> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-003> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-003> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-004> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-004> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-004> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-005> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-005> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-005> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-006> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-006> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-006> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-007> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-007> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-007> ;
+    kz:resultStatus "NOT_APPLICABLE" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-IDS-008> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-IDS-008> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-IDS-008> ;
+    kz:resultStatus "NOT_APPLICABLE" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-SEM-001> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-SEM-001> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-SEM-001> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-SEM-002> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-SEM-002> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-SEM-002> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-SEM-003> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-SEM-003> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-SEM-003> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-SEM-004> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-SEM-004> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-SEM-004> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+<urn:kz-timso:result:bf860497-6306-4e75-9227-486aa936dbce%3AKZ-SEM-005> a kz:CheckResult ;
+    kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> ;
+    kz:executedRule <urn:kz-timso:check:KZ-SEM-005> ;
+    kz:inRun <urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> ;
+    kz:referencedRule <urn:kz-timso:check:KZ-SEM-005> ;
+    kz:resultStatus "PASS" ;
+    kz:revision "0.2.1" .
+
+kz:resultStatus a owl:DatatypeProperty .
+
+kz:revision a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:revisionOf a owl:ObjectProperty ;
+    rdfs:domain kz:ContainerRevision ;
+    rdfs:range kz:InformationContainer .
+
+kz:scaleToMetre a owl:DatatypeProperty .
+
+kz:source a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:sourcePage a owl:DatatypeProperty .
+
+kz:sourcePath a owl:DatatypeProperty .
+
+kz:sourceUnitName a owl:DatatypeProperty .
+
+kz:sourceUnitPrefix a owl:DatatypeProperty .
+
+kz:storedIn a owl:ObjectProperty ;
+    rdfs:domain kz:EMSO ;
+    rdfs:range kz:ContainerRevision .
+
+kz:structureId a owl:DatatypeProperty .
+
+kz:tableName a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:topNode a owl:ObjectProperty ;
+    rdfs:domain kz:AspectStructure ;
+    rdfs:range kz:ObjectOfInterest .
+
+kz:unitPolicy a owl:DatatypeProperty .
+
+kz:unitStatus a owl:DatatypeProperty .
+
+kz:verificationStatus a owl:DatatypeProperty .
+
+kz:verifies a owl:ObjectProperty ;
+    rdfs:domain kz:CheckRule ;
+    rdfs:range kz:Requirement .
+
+kz:Asset a owl:Class ;
+    rdfs:label "Актив"@ru .
+
+kz:IsExternal a kz:PropertyDefinition ;
+    rdfs:label "Признак наружного расположения стены"@ru ;
+    kz:dictionaryEntry <urn:kz-timso:property:IsExternal> .
+
+kz:KZ-AR-001 a kz:Requirement ;
+    rdfs:label "При применении пилотного профиля АР стена должна содержать логический признак наружного расположения."@ru ;
+    kz:concerns kz:IsExternal ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCWALL" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:IsExternal> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-002 a kz:Requirement ;
+    rdfs:label "При применении пилотного профиля АР дверь должна содержать общую ширину больше нуля."@ru ;
+    kz:concerns kz:OverallWidth ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCDOOR" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:OverallWidth> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-003 a kz:Requirement ;
+    rdfs:label "При применении пилотного профиля АР дверь должна содержать общую высоту больше нуля."@ru ;
+    kz:concerns kz:OverallHeight ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCDOOR" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:OverallHeight> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-001 a kz:Requirement ;
+    rdfs:label "IFC-файл должен использовать схему IFC4 выбранного пилотного профиля."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:A2G1>,
+        <urn:kz-timso:tkn:D4D26>,
+        <urn:kz-timso:tkn:D4D27> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-002 a kz:Requirement ;
+    rdfs:label "IFC-файл пилотного профиля должен содержать ровно один IfcProject."@ru ;
+    kz:concerns kz:ProjectContext ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D27> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-003 a kz:Requirement ;
+    rdfs:label "Значения GlobalId в пределах IFC-файла должны быть уникальными."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D7> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-004 a kz:Requirement ;
+    rdfs:label "Каждое используемое назначение классификации должно вести к таблице с наименованием, источником и редакцией."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2(3)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-005 a kz:Requirement ;
+    rdfs:label "Основное ссылочное обозначение элемента должно быть уникальным в пределах указанной структуры."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-006 a kz:Requirement ;
+    rdfs:label "IFC-файл пилотного профиля должен содержать хотя бы один элемент IfcElement."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D27> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-007 a kz:Requirement ;
+    rdfs:label "Каждое основное ссылочное обозначение и идентификатор его структуры должны быть переданы на экземпляре элемента."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-008 a kz:Requirement ;
+    rdfs:label "IFC-файл должен проходить проверку обязательных атрибутов и ограничений EXPRESS примененной схемы."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D27>,
+        <urn:kz-timso:tkn:D4D9> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-009 a kz:Requirement ;
+    rdfs:label "IFC-файл должен содержать одну однозначно определенную единицу длины проекта с положительным конечным коэффициентом перевода в метры."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D21>,
+        <urn:kz-timso:tkn:D4D23> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-EXT-101 a kz:Requirement ;
+    rdfs:label "Классификационное назначение объекта должно соответствовать определению класса зафиксированной таблицы."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D12>,
+        <urn:kz-timso:tkn:B2D2>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-102 a kz:Requirement ;
+    rdfs:label "Набор ссылочных обозначений должен соответствовать выбранным аспектным структурам."@ru ;
+    kz:concerns kz:AspectStructure ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-103 a kz:Requirement ;
+    rdfs:label "Переданный IFC-контейнер должен иметь прослеживаемую связь с исходной ревизией ЭМСО."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D25>,
+        <urn:kz-timso:tkn:D8D17> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-104 a kz:Requirement ;
+    rdfs:label "Пространственное положение объектов должно соответствовать принятой системе координат и допускам."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D21>,
+        <urn:kz-timso:tkn:D4D23> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-105 a kz:Requirement ;
+    rdfs:label "Результат автоматизированной проверки должен быть оформлен в BCF с привязкой к правилу и ревизии контейнера."@ru ;
+    kz:concerns kz:CheckResult ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D36>,
+        <urn:kz-timso:tkn:B3D12> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-106 a kz:Requirement ;
+    rdfs:label "ИМКВЭ должен содержать применимый комплект контейнеров и записи их проверки."@ru ;
+    kz:concerns kz:InformationContainer ;
+    kz:derivedFrom <urn:kz-timso:tkn:D8D17>,
+        <urn:kz-timso:tkn:D8D19>,
+        <urn:kz-timso:tkn:D8D4> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-107 a kz:Requirement ;
+    rdfs:label "Размещение персональных данных в атрибутах элементов ЭМСО не допускается."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D34> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-EXT-108 a kz:Requirement ;
+    rdfs:label "Временный код должен быть связан с отдельным реестром и машиночитаемым признаком временности."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D13>,
+        <urn:kz-timso:tkn:B2D14>,
+        <urn:kz-timso:tkn:B2D15(4)> ;
+    kz:ifcApplicability "Комплект передачи / IFC-файл" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "planned" .
+
+kz:KZ-IDS-001 a kz:Requirement ;
+    rdfs:label "Контекст проекта должен иметь непустое наименование."@ru ;
+    kz:concerns kz:ProjectContext ;
+    kz:derivedFrom <urn:kz-timso:tkn:B3D11>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCPROJECT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:Name> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-002 a kz:Requirement ;
+    rdfs:label "Каждый экземпляр IfcRoot должен содержать GlobalId в формате IFC."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D7(1)>,
+        <urn:kz-timso:tkn:D4D20(1)> ;
+    kz:ifcApplicability "IFCROOT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:GlobalId> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-003 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен иметь непустое наименование."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B3D11>,
+        <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:Name> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-004 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен иметь классификационный код со связью с именованной классификационной таблицей."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2(1)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-005 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен содержать основное ссылочное обозначение."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:PrimaryDesignation> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-006 a kz:Requirement ;
+    rdfs:label "Каждый элемент IFC должен содержать идентификатор структуры основного ссылочного обозначения."@ru ;
+    kz:concerns kz:AspectStructure ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCELEMENT" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:StructureId> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-007 a kz:Requirement ;
+    rdfs:label "Каждый экземпляр IfcSpace должен иметь непустое наименование."@ru ;
+    kz:concerns kz:Space ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:Name> ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-IDS-008 a kz:Requirement ;
+    rdfs:label "Каждый экземпляр IfcSpace должен иметь классификационный код со связью с именованной таблицей."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2(1)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Подготовка атрибутивной информации ЭМСО к проверке"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-001 a kz:Requirement ;
+    rdfs:label "Реестр передачи должен однозначно связывать проверяемый файл с ревизией контейнера и исходными материалами."@ru ;
+    kz:concerns kz:ContainerRevision ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D25>,
+        <urn:kz-timso:tkn:D8D17> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-002 a kz:Requirement ;
+    rdfs:label "Классификация объекта должна принадлежать выбранной в реестре передачи таблице и допустимой области IFC-сущностей."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D12>,
+        <urn:kz-timso:tkn:B2D15>,
+        <urn:kz-timso:tkn:B2D2>,
+        <urn:kz-timso:tkn:B2D9> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-003 a kz:Requirement ;
+    rdfs:label "Каждое вхождение объекта должно соответствовать выбранной аспектной структуре и объявленной грамматике обозначений."@ru ;
+    kz:concerns kz:AspectStructure ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-004 a kz:Requirement ;
+    rdfs:label "Основное ссылочное обозначение объекта IFC должно соответствовать одному вхождению этого объекта в реестре структур."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-SEM-005 a kz:Requirement ;
+    rdfs:label "Состав объектов IFC должен соответствовать перечню ожидаемых объектов в реестре передачи."@ru ;
+    kz:concerns kz:ModelObject ;
+    kz:derivedFrom <urn:kz-timso:tkn:B1D4>,
+        <urn:kz-timso:tkn:D4D20> ;
+    kz:ifcApplicability "IFC и связанный реестр передачи" ;
+    kz:milestone "Передача на проверку"@ru ;
+    kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
+    kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:Metre a owl:NamedIndividual ;
+    rdfs:label "метр"@ru .
+
+kz:OverallHeight a kz:PropertyDefinition ;
+    rdfs:label "Общая высота двери"@ru ;
+    kz:dictionaryEntry <urn:kz-timso:property:OverallHeight> .
+
+kz:OverallWidth a kz:PropertyDefinition ;
+    rdfs:label "Общая ширина двери"@ru ;
+    kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
+
+kz:SemanticMapping a owl:Class ;
+    rdfs:label "Контекстное сопоставление источников и представлений"@ru .
+
+kz:Space a owl:Class ;
+    rdfs:subClassOf kz:ModelObject .
+
+<urn:kz-timso:assignment:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3A0> a kz:ClassificationAssignment ;
+    kz:assignedClass <urn:kz-timso:class:urn%3Akz-timso%3Atable%3A%255B%2522DEMO_ONLY_Table%2522%252C%2520%2522Synthetic%2520test%2520dictionary%252C%2520NOT%2520a%2520national%2520standard%2522%252C%2520%25220.2%2522%255D%3ADEMO-W> .
+
+<urn:kz-timso:assignment:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3A0> a kz:ClassificationAssignment ;
+    kz:assignedClass <urn:kz-timso:class:urn%3Akz-timso%3Atable%3A%255B%2522DEMO_ONLY_Table%2522%252C%2520%2522Synthetic%2520test%2520dictionary%252C%2520NOT%2520a%2520national%2520standard%2522%252C%2520%25220.2%2522%255D%3ADEMO-W> .
+
+<urn:kz-timso:assignment:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3A0> a kz:ClassificationAssignment ;
+    kz:assignedClass <urn:kz-timso:class:urn%3Akz-timso%3Atable%3A%255B%2522DEMO_ONLY_Table%2522%252C%2520%2522Synthetic%2520test%2520dictionary%252C%2520NOT%2520a%2520national%2520standard%2522%252C%2520%25220.2%2522%255D%3ADEMO-D> .
+
+<urn:kz-timso:check:KZ-EXT-101> a kz:CheckRule ;
+    kz:method "dictionary+expert" ;
+    kz:verifies kz:KZ-EXT-101 .
+
+<urn:kz-timso:check:KZ-EXT-102> a kz:CheckRule ;
+    kz:method "graph+expert" ;
+    kz:verifies kz:KZ-EXT-102 .
+
+<urn:kz-timso:check:KZ-EXT-103> a kz:CheckRule ;
+    kz:method "manifest+comparison" ;
+    kz:verifies kz:KZ-EXT-103 .
+
+<urn:kz-timso:check:KZ-EXT-104> a kz:CheckRule ;
+    kz:method "geometry" ;
+    kz:verifies kz:KZ-EXT-104 .
+
+<urn:kz-timso:check:KZ-EXT-105> a kz:CheckRule ;
+    kz:method "BCF+CDE" ;
+    kz:verifies kz:KZ-EXT-105 .
+
+<urn:kz-timso:check:KZ-EXT-106> a kz:CheckRule ;
+    kz:method "package+expert" ;
+    kz:verifies kz:KZ-EXT-106 .
+
+<urn:kz-timso:check:KZ-EXT-107> a kz:CheckRule ;
+    kz:method "review" ;
+    kz:verifies kz:KZ-EXT-107 .
+
+<urn:kz-timso:check:KZ-EXT-108> a kz:CheckRule ;
+    kz:method "registry+expert" ;
+    kz:verifies kz:KZ-EXT-108 .
+
+<urn:kz-timso:class:urn%3Akz-timso%3Atable%3A%255B%2522DEMO_ONLY_Table%2522%252C%2520%2522Synthetic%2520test%2520dictionary%252C%2520NOT%2520a%2520national%2520standard%2522%252C%2520%25220.2%2522%255D%3ADEMO-D> a kz:ClassificationConcept ;
+    kz:code "DEMO-D" ;
+    kz:inTable <urn:kz-timso:table:%5B%22DEMO_ONLY_Table%22%2C%20%22Synthetic%20test%20dictionary%2C%20NOT%20a%20national%20standard%22%2C%20%220.2%22%5D> .
+
+<urn:kz-timso:container:DEMO-AR-IFC> a kz:InformationContainer .
+
+<urn:kz-timso:container:DEMO-AUTHORING> a kz:InformationContainer .
+
+<urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> a kz:ReferenceDesignation ;
+    kz:designationText "=W1" ;
+    kz:identifiesOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:inStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:localIdentifier "urn:demo:node:function:0gFaHs4vP0pwsmISOA0cdM" .
+
+<urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> a kz:ReferenceDesignation ;
+    kz:designationText "=W2" ;
+    kz:identifiesOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:inStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:localIdentifier "urn:demo:node:function:10g5Rgia94xRXrUTBpQ8l1" .
+
+<urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> a kz:ReferenceDesignation ;
+    kz:designationText "=D3" ;
+    kz:identifiesOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:inStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:localIdentifier "urn:demo:node:function:3b4965afjEIeyvbQ2bjNAJ" .
+
+<urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> a kz:ReferenceDesignation ;
+    kz:designationText "-W1" ;
+    kz:identifiesOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:inStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:localIdentifier "urn:demo:node:product:0gFaHs4vP0pwsmISOA0cdM" .
+
+<urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> a kz:ReferenceDesignation ;
+    kz:designationText "-W2" ;
+    kz:identifiesOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:inStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:localIdentifier "urn:demo:node:product:10g5Rgia94xRXrUTBpQ8l1" .
+
+<urn:kz-timso:designation:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> a kz:ReferenceDesignation ;
+    kz:designationText "-D3" ;
+    kz:identifiesOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:inStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:localIdentifier "urn:demo:node:product:3b4965afjEIeyvbQ2bjNAJ" .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:function:0gFaHs4vP0pwsmISOA0cdM" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:0gFaHs4vP0pwsmISOA0cdM> ;
+    kz:parentOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3Aroot%22%5D> .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:function:10g5Rgia94xRXrUTBpQ8l1" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:10g5Rgia94xRXrUTBpQ8l1> ;
+    kz:parentOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3Aroot%22%5D> .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:function:3b4965afjEIeyvbQ2bjNAJ" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:3b4965afjEIeyvbQ2bjNAJ> ;
+    kz:parentOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3Aroot%22%5D> .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A0gFaHs4vP0pwsmISOA0cdM%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:product:0gFaHs4vP0pwsmISOA0cdM" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:0gFaHs4vP0pwsmISOA0cdM> ;
+    kz:parentOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3Aroot%22%5D> .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A10g5Rgia94xRXrUTBpQ8l1%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:product:10g5Rgia94xRXrUTBpQ8l1" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:10g5Rgia94xRXrUTBpQ8l1> ;
+    kz:parentOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3Aroot%22%5D> .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3A3b4965afjEIeyvbQ2bjNAJ%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:product:3b4965afjEIeyvbQ2bjNAJ" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:3b4965afjEIeyvbQ2bjNAJ> ;
+    kz:parentOccurrence <urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3Aroot%22%5D> .
+
+<urn:kz-timso:source-revision:%5B%22DEMO-AUTHORING%22%2C%20%2201%22%2C%20%22a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601%22%5D> a kz:ContainerRevision ;
+    kz:contentHash "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601" ;
+    kz:revision "01" ;
+    kz:revisionOf <urn:kz-timso:container:DEMO-AUTHORING> .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AGlobalId> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:GlobalId> ;
+    kz:literalValue "0gFaHs4vP0pwsmISOA0cdM" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AIsExternal> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:IsExternal> ;
+    kz:literalValue true .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AName> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:Name> ;
+    kz:literalValue "Учебный элемент 1" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3APrimaryDesignation> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:PrimaryDesignation> ;
+    kz:literalValue "-W1" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25220gFaHs4vP0pwsmISOA0cdM%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AStructureId> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:StructureId> ;
+    kz:literalValue "urn:example:structure:1" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AGlobalId> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:GlobalId> ;
+    kz:literalValue "10g5Rgia94xRXrUTBpQ8l1" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AIsExternal> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:IsExternal> ;
+    kz:literalValue false .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AName> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:Name> ;
+    kz:literalValue "Учебный элемент 2" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3APrimaryDesignation> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:PrimaryDesignation> ;
+    kz:literalValue "-W2" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%252210g5Rgia94xRXrUTBpQ8l1%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AStructureId> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:StructureId> ;
+    kz:literalValue "urn:example:structure:1" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AGlobalId> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:GlobalId> ;
+    kz:literalValue "3b4965afjEIeyvbQ2bjNAJ" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AName> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:Name> ;
+    kz:literalValue "Учебный элемент 3" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AOverallHeight> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:OverallHeight> ;
+    kz:literalValue 2.1e+00 ;
+    kz:normalizedUnit kz:Metre ;
+    kz:normalizedValue 2.1e+00 ;
+    kz:scaleToMetre 1 ;
+    kz:sourceUnitName "METRE" ;
+    kz:sourceUnitPrefix "" ;
+    kz:unitStatus "resolved" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3APrimaryDesignation> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:PrimaryDesignation> ;
+    kz:literalValue "-D3" .
+
+<urn:kz-timso:value:urn%3Akz-timso%3Aifc-object%3A%255B%2522ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%2522%252C%2520%25223b4965afjEIeyvbQ2bjNAJ%2522%255D%3Aurn%3Akz-timso%3Aproperty%3AStructureId> a kz:PropertyValue ;
+    kz:definedBy <urn:kz-timso:property:StructureId> ;
+    kz:literalValue "urn:example:structure:1" .
+
+kz:AIM a owl:Class ;
+    rdfs:label "Информационная модель актива"@ru ;
+    rdfs:subClassOf kz:InformationModel .
+
+kz:CheckRun a owl:Class .
+
+kz:ClassificationTable a owl:Class ;
+    rdfs:label "Таблица классификации заданной редакции"@ru .
+
+kz:EMSO a owl:Class ;
+    rdfs:label "ЭМСО: представление геометрией, свойствами и связями"@ru .
+
+kz:ProjectContext a owl:Class ;
+    rdfs:subClassOf kz:ModelObject .
+
+kz:TKNClause a owl:Class ;
+    rdfs:label "Положение ТКН"@ru .
+
+<urn:kz-timso:check:KZ-AR-001> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-001 .
+
+<urn:kz-timso:check:KZ-AR-002> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-002 .
+
+<urn:kz-timso:check:KZ-AR-003> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-003 .
+
+<urn:kz-timso:check:KZ-EXT-001> a kz:CheckRule ;
+    kz:method "python:schema" ;
+    kz:verifies kz:KZ-EXT-001 .
+
+<urn:kz-timso:check:KZ-EXT-002> a kz:CheckRule ;
+    kz:method "python:project_count" ;
+    kz:verifies kz:KZ-EXT-002 .
+
+<urn:kz-timso:check:KZ-EXT-003> a kz:CheckRule ;
+    kz:method "python:guid_unique" ;
+    kz:verifies kz:KZ-EXT-003 .
+
+<urn:kz-timso:check:KZ-EXT-004> a kz:CheckRule ;
+    kz:method "python:classification_metadata" ;
+    kz:verifies kz:KZ-EXT-004 .
+
+<urn:kz-timso:check:KZ-EXT-005> a kz:CheckRule ;
+    kz:method "python:rds_unique" ;
+    kz:verifies kz:KZ-EXT-005 .
+
+<urn:kz-timso:check:KZ-EXT-006> a kz:CheckRule ;
+    kz:method "python:element_count" ;
+    kz:verifies kz:KZ-EXT-006 .
+
+<urn:kz-timso:check:KZ-EXT-007> a kz:CheckRule ;
+    kz:method "python:rds_occurrence" ;
+    kz:verifies kz:KZ-EXT-007 .
+
+<urn:kz-timso:check:KZ-EXT-008> a kz:CheckRule ;
+    kz:method "python:express" ;
+    kz:verifies kz:KZ-EXT-008 .
+
+<urn:kz-timso:check:KZ-EXT-009> a kz:CheckRule ;
+    kz:method "python:length_units" ;
+    kz:verifies kz:KZ-EXT-009 .
+
+<urn:kz-timso:check:KZ-IDS-001> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-001 .
+
+<urn:kz-timso:check:KZ-IDS-002> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-002 .
+
+<urn:kz-timso:check:KZ-IDS-003> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-003 .
+
+<urn:kz-timso:check:KZ-IDS-004> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-004 .
+
+<urn:kz-timso:check:KZ-IDS-005> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-005 .
+
+<urn:kz-timso:check:KZ-IDS-006> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-006 .
+
+<urn:kz-timso:check:KZ-IDS-007> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-007 .
+
+<urn:kz-timso:check:KZ-IDS-008> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-IDS-008 .
+
+<urn:kz-timso:check:KZ-SEM-001> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-001 .
+
+<urn:kz-timso:check:KZ-SEM-002> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-002 .
+
+<urn:kz-timso:check:KZ-SEM-003> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-003 .
+
+<urn:kz-timso:check:KZ-SEM-004> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-004 .
+
+<urn:kz-timso:check:KZ-SEM-005> a kz:CheckRule ;
+    kz:method "python:semantic" ;
+    kz:verifies kz:KZ-SEM-005 .
+
+<urn:kz-timso:class:urn%3Akz-timso%3Atable%3A%255B%2522DEMO_ONLY_Table%2522%252C%2520%2522Synthetic%2520test%2520dictionary%252C%2520NOT%2520a%2520national%2520standard%2522%252C%2520%25220.2%2522%255D%3ADEMO-W> a kz:ClassificationConcept ;
+    kz:code "DEMO-W" ;
+    kz:inTable <urn:kz-timso:table:%5B%22DEMO_ONLY_Table%22%2C%20%22Synthetic%20test%20dictionary%2C%20NOT%20a%20national%20standard%22%2C%20%220.2%22%5D> .
+
+<urn:kz-timso:property:OverallWidth> a kz:PropertyDefinition ;
+    rdfs:label "Общая ширина двери"@ru ;
+    rdfs:comment "Ширина по оси X ограничивающего объема дверного проема согласно IfcDoor.OverallWidth; не ширина прохода в свету."@ru ;
+    kz:dataType "IfcPositiveLengthMeasure" ;
+    kz:dimension "L" ;
+    kz:ifcPath "IfcDoor.OverallWidth" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcDoor" ;
+    kz:unitPolicy "project-length-unit" .
+
+<urn:kz-timso:subject:urn%3Ademo%3Anode%3Afunction%3Aroot> a kz:ObjectOfInterest .
+
+<urn:kz-timso:subject:urn%3Ademo%3Anode%3Aproduct%3Aroot> a kz:ObjectOfInterest .
+
+<urn:kz-timso:table:%5B%22DEMO_ONLY_Table%22%2C%20%22Synthetic%20test%20dictionary%2C%20NOT%20a%20national%20standard%22%2C%20%220.2%22%5D> a kz:ClassificationTable ;
+    kz:revision "0.2" ;
+    kz:source "Synthetic test dictionary, NOT a national standard" ;
+    kz:tableName "DEMO_ONLY_Table" .
+
+kz:DeliverySnapshot a owl:Class ;
+    rdfs:label "Состояние передачи с зафиксированными IFC и метаданными"@ru .
+
+kz:InformationModel a owl:Class ;
+    rdfs:label "Информационная модель"@ru .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Afunction%3Aroot%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:function:root" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:urn%3Ademo%3Anode%3Afunction%3Aroot> .
+
+<urn:kz-timso:occurrence:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Ademo%3Anode%3Aproduct%3Aroot%22%5D> a kz:ObjectOccurrence ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:demo:node:product:root" ;
+    kz:occurrenceInStructure <urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> ;
+    kz:occurrenceOf <urn:kz-timso:subject:urn%3Ademo%3Anode%3Aproduct%3Aroot> .
+
+<urn:kz-timso:property:OverallHeight> a kz:PropertyDefinition ;
+    rdfs:label "Общая высота двери"@ru ;
+    rdfs:comment "Высота по оси Z ограничивающего объема дверного проема согласно IfcDoor.OverallHeight; не полная высота обрамления."@ru ;
+    kz:dataType "IfcPositiveLengthMeasure" ;
+    kz:dimension "L" ;
+    kz:ifcPath "IfcDoor.OverallHeight" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcDoor" ;
+    kz:unitPolicy "project-length-unit" .
+
+<urn:kz-timso:subject:0gFaHs4vP0pwsmISOA0cdM> a kz:ObjectOfInterest .
+
+<urn:kz-timso:subject:10g5Rgia94xRXrUTBpQ8l1> a kz:ObjectOfInterest .
+
+<urn:kz-timso:subject:3b4965afjEIeyvbQ2bjNAJ> a kz:ObjectOfInterest .
+
+kz:ClassificationConcept a owl:Class ;
+    rdfs:subClassOf skos:Concept .
+
+<urn:kz-timso:property:GlobalId> a kz:PropertyDefinition ;
+    rdfs:label "GlobalId"@ru ;
+    rdfs:comment "Глобальный идентификатор экземпляра IfcRoot по схеме IFC."@ru ;
+    kz:dataType "IfcGloballyUniqueId" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "IfcRoot.GlobalId" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:IsExternal> a kz:PropertyDefinition ;
+    rdfs:label "Признак наружного расположения"@ru ;
+    rdfs:comment "Признак того, что стена предназначена для наружного расположения."@ru ;
+    kz:dataType "IfcBoolean" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "Pset_WallCommon.IsExternal" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 Pset_WallCommon" ;
+    kz:unitPolicy "not-applicable" .
+
+kz:InformationContainer a owl:Class ;
+    rdfs:label "Информационный контейнер"@ru .
+
+<urn:kz-timso:property:PrimaryDesignation> a kz:PropertyDefinition ;
+    rdfs:label "Основное ссылочное обозначение"@ru ;
+    rdfs:comment "Выбранное обозначение, однозначно определяющее экземпляр в заданной структуре."@ru ;
+    kz:dataType "IfcIdentifier" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_TIMSO_ReferenceDesignation.PrimaryDesignation" ;
+    kz:revision "0.2.1" ;
+    kz:source "ТКН B2D3, B2D16; проектное поле 0.1" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:StructureId> a kz:PropertyDefinition ;
+    rdfs:label "Идентификатор структуры"@ru ;
+    rdfs:comment "Идентификатор контекста структуры, в которой интерпретируется основное обозначение."@ru ;
+    kz:dataType "IfcIdentifier" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_TIMSO_ReferenceDesignation.StructureId" ;
+    kz:revision "0.2.1" ;
+    kz:source "ТКН B2D3; проектное поле 0.1" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:Name> a kz:PropertyDefinition ;
+    rdfs:label "Name"@ru ;
+    rdfs:comment "Наименование экземпляра сущности IFC; поле не заменяет идентификатор."@ru ;
+    kz:dataType "IfcLabel" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "IfcRoot.Name" ;
+    kz:revision "0.2.1" ;
+    kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3A1%22%5D> a kz:AspectStructure ;
+    kz:aspect "product" ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:example:structure:1" ;
+    kz:structureId "urn:example:structure:1" ;
+    kz:topNode <urn:kz-timso:subject:urn%3Ademo%3Anode%3Aproduct%3Aroot> .
+
+<urn:kz-timso:structure:%5B%22ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35%22%2C%20%22urn%3Aexample%3Astructure%3Afunction%22%5D> a kz:AspectStructure ;
+    kz:aspect "function" ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> ;
+    kz:localIdentifier "urn:example:structure:function" ;
+    kz:structureId "urn:example:structure:function" ;
+    kz:topNode <urn:kz-timso:subject:urn%3Ademo%3Anode%3Afunction%3Aroot> .
+
+kz:AspectStructure a owl:Class ;
+    rdfs:label "Структура выбранного аспекта"@ru .
+
+kz:ObjectOfInterest a owl:Class ;
+    rdfs:label "Рассматриваемый физический или абстрактный объект"@ru .
+
+kz:ClassificationAssignment a owl:Class ;
+    rdfs:label "Назначение класса объекту"@ru .
+
+kz:ObjectOccurrence a owl:Class ;
+    rdfs:label "Вхождение объекта в структуру выбранного аспекта"@ru .
+
+kz:PropertyDefinition a owl:Class ;
+    rdfs:label "Определение свойства"@ru .
+
+kz:ContainerRevision a owl:Class ;
+    rdfs:label "Ревизия контейнера"@ru .
+
+kz:ReferenceDesignation a owl:Class ;
+    rdfs:label "Ссылочное обозначение в контексте структуры"@ru ;
+    kz:dictionaryEntry <urn:kz-timso:property:PrimaryDesignation>,
+        <urn:kz-timso:property:StructureId> .
+
+kz:ModelObject a owl:Class ;
+    rdfs:label "Объект информационной модели"@ru .
+
+kz:PropertyValue a owl:Class ;
+    rdfs:label "Значение свойства объекта"@ru .
+
+<urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> a kz:DeliverySnapshot ;
+    kz:declaredSourceRevision <urn:kz-timso:source-revision:%5B%22DEMO-AUTHORING%22%2C%20%2201%22%2C%20%22a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601%22%5D> ;
+    kz:inRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> .
+
+<urn:kz-timso:run:bf860497-6306-4e75-9227-486aa936dbce> a kz:CheckRun ;
+    kz:buildId "sha256:459c7d8cdfe45db51098537ddb2dcccae0626896c8c8a66aefcf15bf5a5ef711" ;
+    kz:inSnapshot <urn:kz-timso:delivery-snapshot:ead274ae2f7d16d72154697c4e32319669d1289c36112ff1d1b7eca2859c5f35> .
+
+kz:Requirement a owl:Class ;
+    rdfs:label "Требование профиля"@ru .
+
+kz:CheckResult a owl:Class ;
+    rdfs:label "Результат проверки"@ru .
+
+kz:CheckRule a owl:Class ;
+    rdfs:label "Правило проверки"@ru .
+
+<urn:kz-timso:revision:DEMO-AR-IFC%3A01%3A7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2> a kz:ContainerRevision ;
+    kz:contentHash "7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2" ;
+    kz:revision "01" ;
+    kz:revisionOf <urn:kz-timso:container:DEMO-AR-IFC> .
+

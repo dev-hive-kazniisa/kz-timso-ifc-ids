@@ -1,0 +1,25 @@
+{
+  "id": "urn:demo:table:AR",
+  "name": "DEMO_ONLY_Table",
+  "source": "Synthetic test dictionary, NOT a national standard",
+  "revision": "0.2",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "DEMO-W",
+      "rds_letter_code": "W",
+      "definition_ru": "Учебный класс стен для сопоставления ведомости АР",
+      "ifc_entities": [
+        "IfcWall"
+      ]
+    },
+    {
+      "code": "DEMO-D",
+      "rds_letter_code": "D",
+      "definition_ru": "Учебный класс дверных проемов в представлении IfcDoor",
+      "ifc_entities": [
+        "IfcDoor"
+      ]
+    }
+  ]
+}

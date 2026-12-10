@@ -1,0 +1,167 @@
+{
+  "id": "DEMO-DELIVERY",
+  "revision": "02",
+  "mode": "demo",
+  "profile_revision": "0.2.1",
+  "profiles": [
+    "core",
+    "ar-pilot",
+    "semantic"
+  ],
+  "purpose": "Сопоставление состава объектов и данных стен/дверей с ведомостью АР",
+  "milestone": "До передачи ИМКВЭ",
+  "decision_ref": "DEMO-DECISION-01 (учебный пример, не реальное согласование)",
+  "information_requirements": {
+    "id": "DEMO-IR",
+    "revision": "01"
+  },
+  "loin": {
+    "id": "DEMO-LOIN-AR",
+    "revision": "01"
+  },
+  "issue_policy": {
+    "assigned_to": "DEMO-AR-REVIEWER",
+    "due_date": "2026-12-15T00:00:00Z"
+  },
+  "container": {
+    "id": "DEMO-AR-IFC",
+    "revision": "02",
+    "path": "pass.ifc",
+    "sha256": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
+    "ifc_publication": "IFC4 ADD2 TC1",
+    "source_containers": [
+      {
+        "id": "DEMO-AUTHORING",
+        "revision": "01",
+        "path": "authoring-record.json",
+        "sha256": "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601"
+      }
+    ],
+    "documentation": [
+      {
+        "id": "DEMO-AR-SCHEDULE",
+        "revision": "01",
+        "path": "ar-schedule.csv",
+        "sha256": "69ec969ae5fc9ddec45f13cc2244c28594312e740095d29d0c681276a4d1fefc"
+      }
+    ],
+    "export": {
+      "tool": "Synthetic fixture generator",
+      "version": "0.2.1",
+      "settings_reference": "scripts/create_fixtures.py"
+    }
+  },
+  "tables": [
+    {
+      "path": "classification.json",
+      "sha256": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
+      "decision_ref": "DEMO-DECISION-01"
+    }
+  ],
+  "structures": [
+    {
+      "id": "urn:example:structure:1",
+      "aspect": "product",
+      "prefix": "-",
+      "grammar": "explicit-prefix-letter-number-v1",
+      "top_node": "urn:demo:node:product:root"
+    },
+    {
+      "id": "urn:example:structure:function",
+      "aspect": "function",
+      "prefix": "=",
+      "grammar": "explicit-prefix-letter-number-v1",
+      "top_node": "urn:demo:node:function:root"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "urn:demo:node:product:root",
+      "structure": "urn:example:structure:1",
+      "parent": null,
+      "segment": "",
+      "designation": ""
+    },
+    {
+      "id": "urn:demo:node:product:3b4965afjEIeyvbQ2bjNAJ",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-D3",
+      "designation": "-D3",
+      "object_global_id": "3b4965afjEIeyvbQ2bjNAJ",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-D"
+    },
+    {
+      "id": "urn:demo:node:product:0gFaHs4vP0pwsmISOA0cdM",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-W1",
+      "designation": "-W1",
+      "object_global_id": "0gFaHs4vP0pwsmISOA0cdM",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-W"
+    },
+    {
+      "id": "urn:demo:node:product:10g5Rgia94xRXrUTBpQ8l1",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-W2",
+      "designation": "-W2",
+      "object_global_id": "10g5Rgia94xRXrUTBpQ8l1",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-W"
+    },
+    {
+      "id": "urn:demo:node:function:root",
+      "structure": "urn:example:structure:function",
+      "parent": null,
+      "segment": "",
+      "designation": ""
+    },
+    {
+      "id": "urn:demo:node:function:3b4965afjEIeyvbQ2bjNAJ",
+      "structure": "urn:example:structure:function",
+      "parent": "urn:demo:node:function:root",
+      "segment": "=D3",
+      "designation": "=D3",
+      "object_global_id": "3b4965afjEIeyvbQ2bjNAJ",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-D"
+    },
+    {
+      "id": "urn:demo:node:function:0gFaHs4vP0pwsmISOA0cdM",
+      "structure": "urn:example:structure:function",
+      "parent": "urn:demo:node:function:root",
+      "segment": "=W1",
+      "designation": "=W1",
+      "object_global_id": "0gFaHs4vP0pwsmISOA0cdM",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-W"
+    },
+    {
+      "id": "urn:demo:node:function:10g5Rgia94xRXrUTBpQ8l1",
+      "structure": "urn:example:structure:function",
+      "parent": "urn:demo:node:function:root",
+      "segment": "=W2",
+      "designation": "=W2",
+      "object_global_id": "10g5Rgia94xRXrUTBpQ8l1",
+      "table": "urn:demo:table:AR",
+      "class_code": "DEMO-W"
+    }
+  ],
+  "expected_objects": [
+    {
+      "global_id": "3b4965afjEIeyvbQ2bjNAJ",
+      "ifc_entity": "IfcDoor"
+    },
+    {
+      "global_id": "0gFaHs4vP0pwsmISOA0cdM",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "10g5Rgia94xRXrUTBpQ8l1",
+      "ifc_entity": "IfcWall"
+    }
+  ]
+}

@@ -1,0 +1,1077 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>KZ TIMSO core — проект</title>
+        <version>0.2.1</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-01</date>
+        <purpose>Проверка данных перед передачей</purpose>
+        <milestone>Передача на проверку</milestone>
+    </info>
+    <specifications>
+        <specification name="Контекст проекта должен иметь непустое наименование." ifcVersion="IFC4" identifier="KZ-IDS-001" description="ТКН: D4D20(2), B3D11" instructions="Выполнить требование выбранного профиля.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCPROJECT</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Name</simpleValue>
+                    </name>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+        <specification name="Каждый экземпляр IfcRoot должен содержать GlobalId в формате IFC." ifcVersion="IFC4" identifier="KZ-IDS-002" description="ТКН: B1D7(1), D4D20(1)" instructions="Только форма значения; уникальность и сохранность между ревизиями проверяются отдельно.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCACTIONREQUEST" />
+                            <xs:enumeration value="IFCACTOR" />
+                            <xs:enumeration value="IFCACTUATOR" />
+                            <xs:enumeration value="IFCACTUATORTYPE" />
+                            <xs:enumeration value="IFCAIRTERMINAL" />
+                            <xs:enumeration value="IFCAIRTERMINALBOX" />
+                            <xs:enumeration value="IFCAIRTERMINALBOXTYPE" />
+                            <xs:enumeration value="IFCAIRTERMINALTYPE" />
+                            <xs:enumeration value="IFCAIRTOAIRHEATRECOVERY" />
+                            <xs:enumeration value="IFCAIRTOAIRHEATRECOVERYTYPE" />
+                            <xs:enumeration value="IFCALARM" />
+                            <xs:enumeration value="IFCALARMTYPE" />
+                            <xs:enumeration value="IFCANNOTATION" />
+                            <xs:enumeration value="IFCASSET" />
+                            <xs:enumeration value="IFCAUDIOVISUALAPPLIANCE" />
+                            <xs:enumeration value="IFCAUDIOVISUALAPPLIANCETYPE" />
+                            <xs:enumeration value="IFCBEAM" />
+                            <xs:enumeration value="IFCBEAMSTANDARDCASE" />
+                            <xs:enumeration value="IFCBEAMTYPE" />
+                            <xs:enumeration value="IFCBOILER" />
+                            <xs:enumeration value="IFCBOILERTYPE" />
+                            <xs:enumeration value="IFCBUILDING" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPART" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPARTTYPE" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXY" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXYTYPE" />
+                            <xs:enumeration value="IFCBUILDINGSTOREY" />
+                            <xs:enumeration value="IFCBUILDINGSYSTEM" />
+                            <xs:enumeration value="IFCBURNER" />
+                            <xs:enumeration value="IFCBURNERTYPE" />
+                            <xs:enumeration value="IFCCABLECARRIERFITTING" />
+                            <xs:enumeration value="IFCCABLECARRIERFITTINGTYPE" />
+                            <xs:enumeration value="IFCCABLECARRIERSEGMENT" />
+                            <xs:enumeration value="IFCCABLECARRIERSEGMENTTYPE" />
+                            <xs:enumeration value="IFCCABLEFITTING" />
+                            <xs:enumeration value="IFCCABLEFITTINGTYPE" />
+                            <xs:enumeration value="IFCCABLESEGMENT" />
+                            <xs:enumeration value="IFCCABLESEGMENTTYPE" />
+                            <xs:enumeration value="IFCCHILLER" />
+                            <xs:enumeration value="IFCCHILLERTYPE" />
+                            <xs:enumeration value="IFCCHIMNEY" />
+                            <xs:enumeration value="IFCCHIMNEYTYPE" />
+                            <xs:enumeration value="IFCCIVILELEMENT" />
+                            <xs:enumeration value="IFCCIVILELEMENTTYPE" />
+                            <xs:enumeration value="IFCCOIL" />
+                            <xs:enumeration value="IFCCOILTYPE" />
+                            <xs:enumeration value="IFCCOLUMN" />
+                            <xs:enumeration value="IFCCOLUMNSTANDARDCASE" />
+                            <xs:enumeration value="IFCCOLUMNTYPE" />
+                            <xs:enumeration value="IFCCOMMUNICATIONSAPPLIANCE" />
+                            <xs:enumeration value="IFCCOMMUNICATIONSAPPLIANCETYPE" />
+                            <xs:enumeration value="IFCCOMPLEXPROPERTYTEMPLATE" />
+                            <xs:enumeration value="IFCCOMPRESSOR" />
+                            <xs:enumeration value="IFCCOMPRESSORTYPE" />
+                            <xs:enumeration value="IFCCONDENSER" />
+                            <xs:enumeration value="IFCCONDENSERTYPE" />
+                            <xs:enumeration value="IFCCONSTRUCTIONEQUIPMENTRESOURCE" />
+                            <xs:enumeration value="IFCCONSTRUCTIONEQUIPMENTRESOURCETYPE" />
+                            <xs:enumeration value="IFCCONSTRUCTIONMATERIALRESOURCE" />
+                            <xs:enumeration value="IFCCONSTRUCTIONMATERIALRESOURCETYPE" />
+                            <xs:enumeration value="IFCCONSTRUCTIONPRODUCTRESOURCE" />
+                            <xs:enumeration value="IFCCONSTRUCTIONPRODUCTRESOURCETYPE" />
+                            <xs:enumeration value="IFCCONTROLLER" />
+                            <xs:enumeration value="IFCCONTROLLERTYPE" />
+                            <xs:enumeration value="IFCCOOLEDBEAM" />
+                            <xs:enumeration value="IFCCOOLEDBEAMTYPE" />
+                            <xs:enumeration value="IFCCOOLINGTOWER" />
+                            <xs:enumeration value="IFCCOOLINGTOWERTYPE" />
+                            <xs:enumeration value="IFCCOSTITEM" />
+                            <xs:enumeration value="IFCCOSTSCHEDULE" />
+                            <xs:enumeration value="IFCCOVERING" />
+                            <xs:enumeration value="IFCCOVERINGTYPE" />
+                            <xs:enumeration value="IFCCREWRESOURCE" />
+                            <xs:enumeration value="IFCCREWRESOURCETYPE" />
+                            <xs:enumeration value="IFCCURTAINWALL" />
+                            <xs:enumeration value="IFCCURTAINWALLTYPE" />
+                            <xs:enumeration value="IFCDAMPER" />
+                            <xs:enumeration value="IFCDAMPERTYPE" />
+                            <xs:enumeration value="IFCDISCRETEACCESSORY" />
+                            <xs:enumeration value="IFCDISCRETEACCESSORYTYPE" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCHAMBERELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCHAMBERELEMENTTYPE" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCIRCUIT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCONTROLELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONELEMENTTYPE" />
+                            <xs:enumeration value="IFCDISTRIBUTIONFLOWELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONPORT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONSYSTEM" />
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORLININGPROPERTIES" />
+                            <xs:enumeration value="IFCDOORPANELPROPERTIES" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                            <xs:enumeration value="IFCDOORSTYLE" />
+                            <xs:enumeration value="IFCDOORTYPE" />
+                            <xs:enumeration value="IFCDUCTFITTING" />
+                            <xs:enumeration value="IFCDUCTFITTINGTYPE" />
+                            <xs:enumeration value="IFCDUCTSEGMENT" />
+                            <xs:enumeration value="IFCDUCTSEGMENTTYPE" />
+                            <xs:enumeration value="IFCDUCTSILENCER" />
+                            <xs:enumeration value="IFCDUCTSILENCERTYPE" />
+                            <xs:enumeration value="IFCELECTRICAPPLIANCE" />
+                            <xs:enumeration value="IFCELECTRICAPPLIANCETYPE" />
+                            <xs:enumeration value="IFCELECTRICDISTRIBUTIONBOARD" />
+                            <xs:enumeration value="IFCELECTRICDISTRIBUTIONBOARDTYPE" />
+                            <xs:enumeration value="IFCELECTRICFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCELECTRICFLOWSTORAGEDEVICETYPE" />
+                            <xs:enumeration value="IFCELECTRICGENERATOR" />
+                            <xs:enumeration value="IFCELECTRICGENERATORTYPE" />
+                            <xs:enumeration value="IFCELECTRICMOTOR" />
+                            <xs:enumeration value="IFCELECTRICMOTORTYPE" />
+                            <xs:enumeration value="IFCELECTRICTIMECONTROL" />
+                            <xs:enumeration value="IFCELECTRICTIMECONTROLTYPE" />
+                            <xs:enumeration value="IFCELEMENTASSEMBLY" />
+                            <xs:enumeration value="IFCELEMENTASSEMBLYTYPE" />
+                            <xs:enumeration value="IFCELEMENTQUANTITY" />
+                            <xs:enumeration value="IFCENERGYCONVERSIONDEVICE" />
+                            <xs:enumeration value="IFCENGINE" />
+                            <xs:enumeration value="IFCENGINETYPE" />
+                            <xs:enumeration value="IFCEVAPORATIVECOOLER" />
+                            <xs:enumeration value="IFCEVAPORATIVECOOLERTYPE" />
+                            <xs:enumeration value="IFCEVAPORATOR" />
+                            <xs:enumeration value="IFCEVAPORATORTYPE" />
+                            <xs:enumeration value="IFCEVENT" />
+                            <xs:enumeration value="IFCEVENTTYPE" />
+                            <xs:enumeration value="IFCEXTERNALSPATIALELEMENT" />
+                            <xs:enumeration value="IFCFAN" />
+                            <xs:enumeration value="IFCFANTYPE" />
+                            <xs:enumeration value="IFCFASTENER" />
+                            <xs:enumeration value="IFCFASTENERTYPE" />
+                            <xs:enumeration value="IFCFILTER" />
+                            <xs:enumeration value="IFCFILTERTYPE" />
+                            <xs:enumeration value="IFCFIRESUPPRESSIONTERMINAL" />
+                            <xs:enumeration value="IFCFIRESUPPRESSIONTERMINALTYPE" />
+                            <xs:enumeration value="IFCFLOWCONTROLLER" />
+                            <xs:enumeration value="IFCFLOWFITTING" />
+                            <xs:enumeration value="IFCFLOWINSTRUMENT" />
+                            <xs:enumeration value="IFCFLOWINSTRUMENTTYPE" />
+                            <xs:enumeration value="IFCFLOWMETER" />
+                            <xs:enumeration value="IFCFLOWMETERTYPE" />
+                            <xs:enumeration value="IFCFLOWMOVINGDEVICE" />
+                            <xs:enumeration value="IFCFLOWSEGMENT" />
+                            <xs:enumeration value="IFCFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCFLOWTERMINAL" />
+                            <xs:enumeration value="IFCFLOWTREATMENTDEVICE" />
+                            <xs:enumeration value="IFCFOOTING" />
+                            <xs:enumeration value="IFCFOOTINGTYPE" />
+                            <xs:enumeration value="IFCFURNISHINGELEMENT" />
+                            <xs:enumeration value="IFCFURNISHINGELEMENTTYPE" />
+                            <xs:enumeration value="IFCFURNITURE" />
+                            <xs:enumeration value="IFCFURNITURETYPE" />
+                            <xs:enumeration value="IFCGEOGRAPHICELEMENT" />
+                            <xs:enumeration value="IFCGEOGRAPHICELEMENTTYPE" />
+                            <xs:enumeration value="IFCGRID" />
+                            <xs:enumeration value="IFCGROUP" />
+                            <xs:enumeration value="IFCHEATEXCHANGER" />
+                            <xs:enumeration value="IFCHEATEXCHANGERTYPE" />
+                            <xs:enumeration value="IFCHUMIDIFIER" />
+                            <xs:enumeration value="IFCHUMIDIFIERTYPE" />
+                            <xs:enumeration value="IFCINTERCEPTOR" />
+                            <xs:enumeration value="IFCINTERCEPTORTYPE" />
+                            <xs:enumeration value="IFCINVENTORY" />
+                            <xs:enumeration value="IFCJUNCTIONBOX" />
+                            <xs:enumeration value="IFCJUNCTIONBOXTYPE" />
+                            <xs:enumeration value="IFCLABORRESOURCE" />
+                            <xs:enumeration value="IFCLABORRESOURCETYPE" />
+                            <xs:enumeration value="IFCLAMP" />
+                            <xs:enumeration value="IFCLAMPTYPE" />
+                            <xs:enumeration value="IFCLIGHTFIXTURE" />
+                            <xs:enumeration value="IFCLIGHTFIXTURETYPE" />
+                            <xs:enumeration value="IFCMECHANICALFASTENER" />
+                            <xs:enumeration value="IFCMECHANICALFASTENERTYPE" />
+                            <xs:enumeration value="IFCMEDICALDEVICE" />
+                            <xs:enumeration value="IFCMEDICALDEVICETYPE" />
+                            <xs:enumeration value="IFCMEMBER" />
+                            <xs:enumeration value="IFCMEMBERSTANDARDCASE" />
+                            <xs:enumeration value="IFCMEMBERTYPE" />
+                            <xs:enumeration value="IFCMOTORCONNECTION" />
+                            <xs:enumeration value="IFCMOTORCONNECTIONTYPE" />
+                            <xs:enumeration value="IFCOCCUPANT" />
+                            <xs:enumeration value="IFCOPENINGELEMENT" />
+                            <xs:enumeration value="IFCOPENINGSTANDARDCASE" />
+                            <xs:enumeration value="IFCOUTLET" />
+                            <xs:enumeration value="IFCOUTLETTYPE" />
+                            <xs:enumeration value="IFCPERFORMANCEHISTORY" />
+                            <xs:enumeration value="IFCPERMEABLECOVERINGPROPERTIES" />
+                            <xs:enumeration value="IFCPERMIT" />
+                            <xs:enumeration value="IFCPILE" />
+                            <xs:enumeration value="IFCPILETYPE" />
+                            <xs:enumeration value="IFCPIPEFITTING" />
+                            <xs:enumeration value="IFCPIPEFITTINGTYPE" />
+                            <xs:enumeration value="IFCPIPESEGMENT" />
+                            <xs:enumeration value="IFCPIPESEGMENTTYPE" />
+                            <xs:enumeration value="IFCPLATE" />
+                            <xs:enumeration value="IFCPLATESTANDARDCASE" />
+                            <xs:enumeration value="IFCPLATETYPE" />
+                            <xs:enumeration value="IFCPROCEDURE" />
+                            <xs:enumeration value="IFCPROCEDURETYPE" />
+                            <xs:enumeration value="IFCPROJECT" />
+                            <xs:enumeration value="IFCPROJECTIONELEMENT" />
+                            <xs:enumeration value="IFCPROJECTLIBRARY" />
+                            <xs:enumeration value="IFCPROJECTORDER" />
+                            <xs:enumeration value="IFCPROPERTYSET" />
+                            <xs:enumeration value="IFCPROPERTYSETTEMPLATE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETRIPPINGUNIT" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETRIPPINGUNITTYPE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETYPE" />
+                            <xs:enumeration value="IFCPROXY" />
+                            <xs:enumeration value="IFCPUMP" />
+                            <xs:enumeration value="IFCPUMPTYPE" />
+                            <xs:enumeration value="IFCRAILING" />
+                            <xs:enumeration value="IFCRAILINGTYPE" />
+                            <xs:enumeration value="IFCRAMP" />
+                            <xs:enumeration value="IFCRAMPFLIGHT" />
+                            <xs:enumeration value="IFCRAMPFLIGHTTYPE" />
+                            <xs:enumeration value="IFCRAMPTYPE" />
+                            <xs:enumeration value="IFCREINFORCEMENTDEFINITIONPROPERTIES" />
+                            <xs:enumeration value="IFCREINFORCINGBAR" />
+                            <xs:enumeration value="IFCREINFORCINGBARTYPE" />
+                            <xs:enumeration value="IFCREINFORCINGMESH" />
+                            <xs:enumeration value="IFCREINFORCINGMESHTYPE" />
+                            <xs:enumeration value="IFCRELAGGREGATES" />
+                            <xs:enumeration value="IFCRELASSIGNSTOACTOR" />
+                            <xs:enumeration value="IFCRELASSIGNSTOCONTROL" />
+                            <xs:enumeration value="IFCRELASSIGNSTOGROUP" />
+                            <xs:enumeration value="IFCRELASSIGNSTOGROUPBYFACTOR" />
+                            <xs:enumeration value="IFCRELASSIGNSTOPROCESS" />
+                            <xs:enumeration value="IFCRELASSIGNSTOPRODUCT" />
+                            <xs:enumeration value="IFCRELASSIGNSTORESOURCE" />
+                            <xs:enumeration value="IFCRELASSOCIATESAPPROVAL" />
+                            <xs:enumeration value="IFCRELASSOCIATESCLASSIFICATION" />
+                            <xs:enumeration value="IFCRELASSOCIATESCONSTRAINT" />
+                            <xs:enumeration value="IFCRELASSOCIATESDOCUMENT" />
+                            <xs:enumeration value="IFCRELASSOCIATESLIBRARY" />
+                            <xs:enumeration value="IFCRELASSOCIATESMATERIAL" />
+                            <xs:enumeration value="IFCRELCONNECTSELEMENTS" />
+                            <xs:enumeration value="IFCRELCONNECTSPATHELEMENTS" />
+                            <xs:enumeration value="IFCRELCONNECTSPORTS" />
+                            <xs:enumeration value="IFCRELCONNECTSPORTTOELEMENT" />
+                            <xs:enumeration value="IFCRELCONNECTSSTRUCTURALACTIVITY" />
+                            <xs:enumeration value="IFCRELCONNECTSSTRUCTURALMEMBER" />
+                            <xs:enumeration value="IFCRELCONNECTSWITHECCENTRICITY" />
+                            <xs:enumeration value="IFCRELCONNECTSWITHREALIZINGELEMENTS" />
+                            <xs:enumeration value="IFCRELCONTAINEDINSPATIALSTRUCTURE" />
+                            <xs:enumeration value="IFCRELCOVERSBLDGELEMENTS" />
+                            <xs:enumeration value="IFCRELCOVERSSPACES" />
+                            <xs:enumeration value="IFCRELDECLARES" />
+                            <xs:enumeration value="IFCRELDEFINESBYOBJECT" />
+                            <xs:enumeration value="IFCRELDEFINESBYPROPERTIES" />
+                            <xs:enumeration value="IFCRELDEFINESBYTEMPLATE" />
+                            <xs:enumeration value="IFCRELDEFINESBYTYPE" />
+                            <xs:enumeration value="IFCRELFILLSELEMENT" />
+                            <xs:enumeration value="IFCRELFLOWCONTROLELEMENTS" />
+                            <xs:enumeration value="IFCRELINTERFERESELEMENTS" />
+                            <xs:enumeration value="IFCRELNESTS" />
+                            <xs:enumeration value="IFCRELPROJECTSELEMENT" />
+                            <xs:enumeration value="IFCRELREFERENCEDINSPATIALSTRUCTURE" />
+                            <xs:enumeration value="IFCRELSEQUENCE" />
+                            <xs:enumeration value="IFCRELSERVICESBUILDINGS" />
+                            <xs:enumeration value="IFCRELSPACEBOUNDARY" />
+                            <xs:enumeration value="IFCRELSPACEBOUNDARY1STLEVEL" />
+                            <xs:enumeration value="IFCRELSPACEBOUNDARY2NDLEVEL" />
+                            <xs:enumeration value="IFCRELVOIDSELEMENT" />
+                            <xs:enumeration value="IFCROOF" />
+                            <xs:enumeration value="IFCROOFTYPE" />
+                            <xs:enumeration value="IFCSANITARYTERMINAL" />
+                            <xs:enumeration value="IFCSANITARYTERMINALTYPE" />
+                            <xs:enumeration value="IFCSENSOR" />
+                            <xs:enumeration value="IFCSENSORTYPE" />
+                            <xs:enumeration value="IFCSHADINGDEVICE" />
+                            <xs:enumeration value="IFCSHADINGDEVICETYPE" />
+                            <xs:enumeration value="IFCSIMPLEPROPERTYTEMPLATE" />
+                            <xs:enumeration value="IFCSITE" />
+                            <xs:enumeration value="IFCSLAB" />
+                            <xs:enumeration value="IFCSLABELEMENTEDCASE" />
+                            <xs:enumeration value="IFCSLABSTANDARDCASE" />
+                            <xs:enumeration value="IFCSLABTYPE" />
+                            <xs:enumeration value="IFCSOLARDEVICE" />
+                            <xs:enumeration value="IFCSOLARDEVICETYPE" />
+                            <xs:enumeration value="IFCSPACE" />
+                            <xs:enumeration value="IFCSPACEHEATER" />
+                            <xs:enumeration value="IFCSPACEHEATERTYPE" />
+                            <xs:enumeration value="IFCSPACETYPE" />
+                            <xs:enumeration value="IFCSPATIALZONE" />
+                            <xs:enumeration value="IFCSPATIALZONETYPE" />
+                            <xs:enumeration value="IFCSTACKTERMINAL" />
+                            <xs:enumeration value="IFCSTACKTERMINALTYPE" />
+                            <xs:enumeration value="IFCSTAIR" />
+                            <xs:enumeration value="IFCSTAIRFLIGHT" />
+                            <xs:enumeration value="IFCSTAIRFLIGHTTYPE" />
+                            <xs:enumeration value="IFCSTAIRTYPE" />
+                            <xs:enumeration value="IFCSTRUCTURALANALYSISMODEL" />
+                            <xs:enumeration value="IFCSTRUCTURALCURVEACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALCURVECONNECTION" />
+                            <xs:enumeration value="IFCSTRUCTURALCURVEMEMBER" />
+                            <xs:enumeration value="IFCSTRUCTURALCURVEMEMBERVARYING" />
+                            <xs:enumeration value="IFCSTRUCTURALCURVEREACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALLINEARACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALLOADCASE" />
+                            <xs:enumeration value="IFCSTRUCTURALLOADGROUP" />
+                            <xs:enumeration value="IFCSTRUCTURALPLANARACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALPOINTACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALPOINTCONNECTION" />
+                            <xs:enumeration value="IFCSTRUCTURALPOINTREACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALRESULTGROUP" />
+                            <xs:enumeration value="IFCSTRUCTURALSURFACEACTION" />
+                            <xs:enumeration value="IFCSTRUCTURALSURFACECONNECTION" />
+                            <xs:enumeration value="IFCSTRUCTURALSURFACEMEMBER" />
+                            <xs:enumeration value="IFCSTRUCTURALSURFACEMEMBERVARYING" />
+                            <xs:enumeration value="IFCSTRUCTURALSURFACEREACTION" />
+                            <xs:enumeration value="IFCSUBCONTRACTRESOURCE" />
+                            <xs:enumeration value="IFCSUBCONTRACTRESOURCETYPE" />
+                            <xs:enumeration value="IFCSURFACEFEATURE" />
+                            <xs:enumeration value="IFCSWITCHINGDEVICE" />
+                            <xs:enumeration value="IFCSWITCHINGDEVICETYPE" />
+                            <xs:enumeration value="IFCSYSTEM" />
+                            <xs:enumeration value="IFCSYSTEMFURNITUREELEMENT" />
+                            <xs:enumeration value="IFCSYSTEMFURNITUREELEMENTTYPE" />
+                            <xs:enumeration value="IFCTANK" />
+                            <xs:enumeration value="IFCTANKTYPE" />
+                            <xs:enumeration value="IFCTASK" />
+                            <xs:enumeration value="IFCTASKTYPE" />
+                            <xs:enumeration value="IFCTENDON" />
+                            <xs:enumeration value="IFCTENDONANCHOR" />
+                            <xs:enumeration value="IFCTENDONANCHORTYPE" />
+                            <xs:enumeration value="IFCTENDONTYPE" />
+                            <xs:enumeration value="IFCTRANSFORMER" />
+                            <xs:enumeration value="IFCTRANSFORMERTYPE" />
+                            <xs:enumeration value="IFCTRANSPORTELEMENT" />
+                            <xs:enumeration value="IFCTRANSPORTELEMENTTYPE" />
+                            <xs:enumeration value="IFCTUBEBUNDLE" />
+                            <xs:enumeration value="IFCTUBEBUNDLETYPE" />
+                            <xs:enumeration value="IFCTYPEOBJECT" />
+                            <xs:enumeration value="IFCTYPEPRODUCT" />
+                            <xs:enumeration value="IFCUNITARYCONTROLELEMENT" />
+                            <xs:enumeration value="IFCUNITARYCONTROLELEMENTTYPE" />
+                            <xs:enumeration value="IFCUNITARYEQUIPMENT" />
+                            <xs:enumeration value="IFCUNITARYEQUIPMENTTYPE" />
+                            <xs:enumeration value="IFCVALVE" />
+                            <xs:enumeration value="IFCVALVETYPE" />
+                            <xs:enumeration value="IFCVIBRATIONISOLATOR" />
+                            <xs:enumeration value="IFCVIBRATIONISOLATORTYPE" />
+                            <xs:enumeration value="IFCVIRTUALELEMENT" />
+                            <xs:enumeration value="IFCVOIDINGFEATURE" />
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                            <xs:enumeration value="IFCWALLTYPE" />
+                            <xs:enumeration value="IFCWASTETERMINAL" />
+                            <xs:enumeration value="IFCWASTETERMINALTYPE" />
+                            <xs:enumeration value="IFCWINDOW" />
+                            <xs:enumeration value="IFCWINDOWLININGPROPERTIES" />
+                            <xs:enumeration value="IFCWINDOWPANELPROPERTIES" />
+                            <xs:enumeration value="IFCWINDOWSTANDARDCASE" />
+                            <xs:enumeration value="IFCWINDOWSTYLE" />
+                            <xs:enumeration value="IFCWINDOWTYPE" />
+                            <xs:enumeration value="IFCWORKCALENDAR" />
+                            <xs:enumeration value="IFCWORKPLAN" />
+                            <xs:enumeration value="IFCWORKSCHEDULE" />
+                            <xs:enumeration value="IFCZONE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>GlobalId</simpleValue>
+                    </name>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[0-3][0-9A-Za-z_$]{21}" />
+                        </xs:restriction>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+        <specification name="Каждый элемент IFC должен иметь непустое наименование." ifcVersion="IFC4" identifier="KZ-IDS-003" description="ТКН: D4D20(2), B3D11" instructions="Наименование — соглашение пилотного профиля; правильность описания проверяется специалистом.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCACTUATOR" />
+                            <xs:enumeration value="IFCAIRTERMINAL" />
+                            <xs:enumeration value="IFCAIRTERMINALBOX" />
+                            <xs:enumeration value="IFCAIRTOAIRHEATRECOVERY" />
+                            <xs:enumeration value="IFCALARM" />
+                            <xs:enumeration value="IFCAUDIOVISUALAPPLIANCE" />
+                            <xs:enumeration value="IFCBEAM" />
+                            <xs:enumeration value="IFCBEAMSTANDARDCASE" />
+                            <xs:enumeration value="IFCBOILER" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPART" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXY" />
+                            <xs:enumeration value="IFCBURNER" />
+                            <xs:enumeration value="IFCCABLECARRIERFITTING" />
+                            <xs:enumeration value="IFCCABLECARRIERSEGMENT" />
+                            <xs:enumeration value="IFCCABLEFITTING" />
+                            <xs:enumeration value="IFCCABLESEGMENT" />
+                            <xs:enumeration value="IFCCHILLER" />
+                            <xs:enumeration value="IFCCHIMNEY" />
+                            <xs:enumeration value="IFCCIVILELEMENT" />
+                            <xs:enumeration value="IFCCOIL" />
+                            <xs:enumeration value="IFCCOLUMN" />
+                            <xs:enumeration value="IFCCOLUMNSTANDARDCASE" />
+                            <xs:enumeration value="IFCCOMMUNICATIONSAPPLIANCE" />
+                            <xs:enumeration value="IFCCOMPRESSOR" />
+                            <xs:enumeration value="IFCCONDENSER" />
+                            <xs:enumeration value="IFCCONTROLLER" />
+                            <xs:enumeration value="IFCCOOLEDBEAM" />
+                            <xs:enumeration value="IFCCOOLINGTOWER" />
+                            <xs:enumeration value="IFCCOVERING" />
+                            <xs:enumeration value="IFCCURTAINWALL" />
+                            <xs:enumeration value="IFCDAMPER" />
+                            <xs:enumeration value="IFCDISCRETEACCESSORY" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCHAMBERELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCONTROLELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONFLOWELEMENT" />
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                            <xs:enumeration value="IFCDUCTFITTING" />
+                            <xs:enumeration value="IFCDUCTSEGMENT" />
+                            <xs:enumeration value="IFCDUCTSILENCER" />
+                            <xs:enumeration value="IFCELECTRICAPPLIANCE" />
+                            <xs:enumeration value="IFCELECTRICDISTRIBUTIONBOARD" />
+                            <xs:enumeration value="IFCELECTRICFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCELECTRICGENERATOR" />
+                            <xs:enumeration value="IFCELECTRICMOTOR" />
+                            <xs:enumeration value="IFCELECTRICTIMECONTROL" />
+                            <xs:enumeration value="IFCELEMENTASSEMBLY" />
+                            <xs:enumeration value="IFCENERGYCONVERSIONDEVICE" />
+                            <xs:enumeration value="IFCENGINE" />
+                            <xs:enumeration value="IFCEVAPORATIVECOOLER" />
+                            <xs:enumeration value="IFCEVAPORATOR" />
+                            <xs:enumeration value="IFCFAN" />
+                            <xs:enumeration value="IFCFASTENER" />
+                            <xs:enumeration value="IFCFILTER" />
+                            <xs:enumeration value="IFCFIRESUPPRESSIONTERMINAL" />
+                            <xs:enumeration value="IFCFLOWCONTROLLER" />
+                            <xs:enumeration value="IFCFLOWFITTING" />
+                            <xs:enumeration value="IFCFLOWINSTRUMENT" />
+                            <xs:enumeration value="IFCFLOWMETER" />
+                            <xs:enumeration value="IFCFLOWMOVINGDEVICE" />
+                            <xs:enumeration value="IFCFLOWSEGMENT" />
+                            <xs:enumeration value="IFCFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCFLOWTERMINAL" />
+                            <xs:enumeration value="IFCFLOWTREATMENTDEVICE" />
+                            <xs:enumeration value="IFCFOOTING" />
+                            <xs:enumeration value="IFCFURNISHINGELEMENT" />
+                            <xs:enumeration value="IFCFURNITURE" />
+                            <xs:enumeration value="IFCGEOGRAPHICELEMENT" />
+                            <xs:enumeration value="IFCHEATEXCHANGER" />
+                            <xs:enumeration value="IFCHUMIDIFIER" />
+                            <xs:enumeration value="IFCINTERCEPTOR" />
+                            <xs:enumeration value="IFCJUNCTIONBOX" />
+                            <xs:enumeration value="IFCLAMP" />
+                            <xs:enumeration value="IFCLIGHTFIXTURE" />
+                            <xs:enumeration value="IFCMECHANICALFASTENER" />
+                            <xs:enumeration value="IFCMEDICALDEVICE" />
+                            <xs:enumeration value="IFCMEMBER" />
+                            <xs:enumeration value="IFCMEMBERSTANDARDCASE" />
+                            <xs:enumeration value="IFCMOTORCONNECTION" />
+                            <xs:enumeration value="IFCOPENINGELEMENT" />
+                            <xs:enumeration value="IFCOPENINGSTANDARDCASE" />
+                            <xs:enumeration value="IFCOUTLET" />
+                            <xs:enumeration value="IFCPILE" />
+                            <xs:enumeration value="IFCPIPEFITTING" />
+                            <xs:enumeration value="IFCPIPESEGMENT" />
+                            <xs:enumeration value="IFCPLATE" />
+                            <xs:enumeration value="IFCPLATESTANDARDCASE" />
+                            <xs:enumeration value="IFCPROJECTIONELEMENT" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETRIPPINGUNIT" />
+                            <xs:enumeration value="IFCPUMP" />
+                            <xs:enumeration value="IFCRAILING" />
+                            <xs:enumeration value="IFCRAMP" />
+                            <xs:enumeration value="IFCRAMPFLIGHT" />
+                            <xs:enumeration value="IFCREINFORCINGBAR" />
+                            <xs:enumeration value="IFCREINFORCINGMESH" />
+                            <xs:enumeration value="IFCROOF" />
+                            <xs:enumeration value="IFCSANITARYTERMINAL" />
+                            <xs:enumeration value="IFCSENSOR" />
+                            <xs:enumeration value="IFCSHADINGDEVICE" />
+                            <xs:enumeration value="IFCSLAB" />
+                            <xs:enumeration value="IFCSLABELEMENTEDCASE" />
+                            <xs:enumeration value="IFCSLABSTANDARDCASE" />
+                            <xs:enumeration value="IFCSOLARDEVICE" />
+                            <xs:enumeration value="IFCSPACEHEATER" />
+                            <xs:enumeration value="IFCSTACKTERMINAL" />
+                            <xs:enumeration value="IFCSTAIR" />
+                            <xs:enumeration value="IFCSTAIRFLIGHT" />
+                            <xs:enumeration value="IFCSURFACEFEATURE" />
+                            <xs:enumeration value="IFCSWITCHINGDEVICE" />
+                            <xs:enumeration value="IFCSYSTEMFURNITUREELEMENT" />
+                            <xs:enumeration value="IFCTANK" />
+                            <xs:enumeration value="IFCTENDON" />
+                            <xs:enumeration value="IFCTENDONANCHOR" />
+                            <xs:enumeration value="IFCTRANSFORMER" />
+                            <xs:enumeration value="IFCTRANSPORTELEMENT" />
+                            <xs:enumeration value="IFCTUBEBUNDLE" />
+                            <xs:enumeration value="IFCUNITARYCONTROLELEMENT" />
+                            <xs:enumeration value="IFCUNITARYEQUIPMENT" />
+                            <xs:enumeration value="IFCVALVE" />
+                            <xs:enumeration value="IFCVIBRATIONISOLATOR" />
+                            <xs:enumeration value="IFCVIRTUALELEMENT" />
+                            <xs:enumeration value="IFCVOIDINGFEATURE" />
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                            <xs:enumeration value="IFCWASTETERMINAL" />
+                            <xs:enumeration value="IFCWINDOW" />
+                            <xs:enumeration value="IFCWINDOWSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Name</simpleValue>
+                    </name>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+        <specification name="Каждый элемент IFC должен иметь классификационный код со связью с именованной классификационной таблицей." ifcVersion="IFC4" identifier="KZ-IDS-004" description="ТКН: B2D2(1), B2D15" instructions="Проверяется наличие кода и системы, включая назначение типу; правильность кода, источник и редакция требуют других проверок.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCACTUATOR" />
+                            <xs:enumeration value="IFCAIRTERMINAL" />
+                            <xs:enumeration value="IFCAIRTERMINALBOX" />
+                            <xs:enumeration value="IFCAIRTOAIRHEATRECOVERY" />
+                            <xs:enumeration value="IFCALARM" />
+                            <xs:enumeration value="IFCAUDIOVISUALAPPLIANCE" />
+                            <xs:enumeration value="IFCBEAM" />
+                            <xs:enumeration value="IFCBEAMSTANDARDCASE" />
+                            <xs:enumeration value="IFCBOILER" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPART" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXY" />
+                            <xs:enumeration value="IFCBURNER" />
+                            <xs:enumeration value="IFCCABLECARRIERFITTING" />
+                            <xs:enumeration value="IFCCABLECARRIERSEGMENT" />
+                            <xs:enumeration value="IFCCABLEFITTING" />
+                            <xs:enumeration value="IFCCABLESEGMENT" />
+                            <xs:enumeration value="IFCCHILLER" />
+                            <xs:enumeration value="IFCCHIMNEY" />
+                            <xs:enumeration value="IFCCIVILELEMENT" />
+                            <xs:enumeration value="IFCCOIL" />
+                            <xs:enumeration value="IFCCOLUMN" />
+                            <xs:enumeration value="IFCCOLUMNSTANDARDCASE" />
+                            <xs:enumeration value="IFCCOMMUNICATIONSAPPLIANCE" />
+                            <xs:enumeration value="IFCCOMPRESSOR" />
+                            <xs:enumeration value="IFCCONDENSER" />
+                            <xs:enumeration value="IFCCONTROLLER" />
+                            <xs:enumeration value="IFCCOOLEDBEAM" />
+                            <xs:enumeration value="IFCCOOLINGTOWER" />
+                            <xs:enumeration value="IFCCOVERING" />
+                            <xs:enumeration value="IFCCURTAINWALL" />
+                            <xs:enumeration value="IFCDAMPER" />
+                            <xs:enumeration value="IFCDISCRETEACCESSORY" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCHAMBERELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCONTROLELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONFLOWELEMENT" />
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                            <xs:enumeration value="IFCDUCTFITTING" />
+                            <xs:enumeration value="IFCDUCTSEGMENT" />
+                            <xs:enumeration value="IFCDUCTSILENCER" />
+                            <xs:enumeration value="IFCELECTRICAPPLIANCE" />
+                            <xs:enumeration value="IFCELECTRICDISTRIBUTIONBOARD" />
+                            <xs:enumeration value="IFCELECTRICFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCELECTRICGENERATOR" />
+                            <xs:enumeration value="IFCELECTRICMOTOR" />
+                            <xs:enumeration value="IFCELECTRICTIMECONTROL" />
+                            <xs:enumeration value="IFCELEMENTASSEMBLY" />
+                            <xs:enumeration value="IFCENERGYCONVERSIONDEVICE" />
+                            <xs:enumeration value="IFCENGINE" />
+                            <xs:enumeration value="IFCEVAPORATIVECOOLER" />
+                            <xs:enumeration value="IFCEVAPORATOR" />
+                            <xs:enumeration value="IFCFAN" />
+                            <xs:enumeration value="IFCFASTENER" />
+                            <xs:enumeration value="IFCFILTER" />
+                            <xs:enumeration value="IFCFIRESUPPRESSIONTERMINAL" />
+                            <xs:enumeration value="IFCFLOWCONTROLLER" />
+                            <xs:enumeration value="IFCFLOWFITTING" />
+                            <xs:enumeration value="IFCFLOWINSTRUMENT" />
+                            <xs:enumeration value="IFCFLOWMETER" />
+                            <xs:enumeration value="IFCFLOWMOVINGDEVICE" />
+                            <xs:enumeration value="IFCFLOWSEGMENT" />
+                            <xs:enumeration value="IFCFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCFLOWTERMINAL" />
+                            <xs:enumeration value="IFCFLOWTREATMENTDEVICE" />
+                            <xs:enumeration value="IFCFOOTING" />
+                            <xs:enumeration value="IFCFURNISHINGELEMENT" />
+                            <xs:enumeration value="IFCFURNITURE" />
+                            <xs:enumeration value="IFCGEOGRAPHICELEMENT" />
+                            <xs:enumeration value="IFCHEATEXCHANGER" />
+                            <xs:enumeration value="IFCHUMIDIFIER" />
+                            <xs:enumeration value="IFCINTERCEPTOR" />
+                            <xs:enumeration value="IFCJUNCTIONBOX" />
+                            <xs:enumeration value="IFCLAMP" />
+                            <xs:enumeration value="IFCLIGHTFIXTURE" />
+                            <xs:enumeration value="IFCMECHANICALFASTENER" />
+                            <xs:enumeration value="IFCMEDICALDEVICE" />
+                            <xs:enumeration value="IFCMEMBER" />
+                            <xs:enumeration value="IFCMEMBERSTANDARDCASE" />
+                            <xs:enumeration value="IFCMOTORCONNECTION" />
+                            <xs:enumeration value="IFCOPENINGELEMENT" />
+                            <xs:enumeration value="IFCOPENINGSTANDARDCASE" />
+                            <xs:enumeration value="IFCOUTLET" />
+                            <xs:enumeration value="IFCPILE" />
+                            <xs:enumeration value="IFCPIPEFITTING" />
+                            <xs:enumeration value="IFCPIPESEGMENT" />
+                            <xs:enumeration value="IFCPLATE" />
+                            <xs:enumeration value="IFCPLATESTANDARDCASE" />
+                            <xs:enumeration value="IFCPROJECTIONELEMENT" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETRIPPINGUNIT" />
+                            <xs:enumeration value="IFCPUMP" />
+                            <xs:enumeration value="IFCRAILING" />
+                            <xs:enumeration value="IFCRAMP" />
+                            <xs:enumeration value="IFCRAMPFLIGHT" />
+                            <xs:enumeration value="IFCREINFORCINGBAR" />
+                            <xs:enumeration value="IFCREINFORCINGMESH" />
+                            <xs:enumeration value="IFCROOF" />
+                            <xs:enumeration value="IFCSANITARYTERMINAL" />
+                            <xs:enumeration value="IFCSENSOR" />
+                            <xs:enumeration value="IFCSHADINGDEVICE" />
+                            <xs:enumeration value="IFCSLAB" />
+                            <xs:enumeration value="IFCSLABELEMENTEDCASE" />
+                            <xs:enumeration value="IFCSLABSTANDARDCASE" />
+                            <xs:enumeration value="IFCSOLARDEVICE" />
+                            <xs:enumeration value="IFCSPACEHEATER" />
+                            <xs:enumeration value="IFCSTACKTERMINAL" />
+                            <xs:enumeration value="IFCSTAIR" />
+                            <xs:enumeration value="IFCSTAIRFLIGHT" />
+                            <xs:enumeration value="IFCSURFACEFEATURE" />
+                            <xs:enumeration value="IFCSWITCHINGDEVICE" />
+                            <xs:enumeration value="IFCSYSTEMFURNITUREELEMENT" />
+                            <xs:enumeration value="IFCTANK" />
+                            <xs:enumeration value="IFCTENDON" />
+                            <xs:enumeration value="IFCTENDONANCHOR" />
+                            <xs:enumeration value="IFCTRANSFORMER" />
+                            <xs:enumeration value="IFCTRANSPORTELEMENT" />
+                            <xs:enumeration value="IFCTUBEBUNDLE" />
+                            <xs:enumeration value="IFCUNITARYCONTROLELEMENT" />
+                            <xs:enumeration value="IFCUNITARYEQUIPMENT" />
+                            <xs:enumeration value="IFCVALVE" />
+                            <xs:enumeration value="IFCVIBRATIONISOLATOR" />
+                            <xs:enumeration value="IFCVIRTUALELEMENT" />
+                            <xs:enumeration value="IFCVOIDINGFEATURE" />
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                            <xs:enumeration value="IFCWASTETERMINAL" />
+                            <xs:enumeration value="IFCWINDOW" />
+                            <xs:enumeration value="IFCWINDOWSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                    <system>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Каждый элемент IFC должен содержать основное ссылочное обозначение." ifcVersion="IFC4" identifier="KZ-IDS-005" description="ТКН: B2D3(3), B2D16" instructions="Минимальная проекция набора обозначений; грамматика 81346 не проверяется IDS.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCACTUATOR" />
+                            <xs:enumeration value="IFCAIRTERMINAL" />
+                            <xs:enumeration value="IFCAIRTERMINALBOX" />
+                            <xs:enumeration value="IFCAIRTOAIRHEATRECOVERY" />
+                            <xs:enumeration value="IFCALARM" />
+                            <xs:enumeration value="IFCAUDIOVISUALAPPLIANCE" />
+                            <xs:enumeration value="IFCBEAM" />
+                            <xs:enumeration value="IFCBEAMSTANDARDCASE" />
+                            <xs:enumeration value="IFCBOILER" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPART" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXY" />
+                            <xs:enumeration value="IFCBURNER" />
+                            <xs:enumeration value="IFCCABLECARRIERFITTING" />
+                            <xs:enumeration value="IFCCABLECARRIERSEGMENT" />
+                            <xs:enumeration value="IFCCABLEFITTING" />
+                            <xs:enumeration value="IFCCABLESEGMENT" />
+                            <xs:enumeration value="IFCCHILLER" />
+                            <xs:enumeration value="IFCCHIMNEY" />
+                            <xs:enumeration value="IFCCIVILELEMENT" />
+                            <xs:enumeration value="IFCCOIL" />
+                            <xs:enumeration value="IFCCOLUMN" />
+                            <xs:enumeration value="IFCCOLUMNSTANDARDCASE" />
+                            <xs:enumeration value="IFCCOMMUNICATIONSAPPLIANCE" />
+                            <xs:enumeration value="IFCCOMPRESSOR" />
+                            <xs:enumeration value="IFCCONDENSER" />
+                            <xs:enumeration value="IFCCONTROLLER" />
+                            <xs:enumeration value="IFCCOOLEDBEAM" />
+                            <xs:enumeration value="IFCCOOLINGTOWER" />
+                            <xs:enumeration value="IFCCOVERING" />
+                            <xs:enumeration value="IFCCURTAINWALL" />
+                            <xs:enumeration value="IFCDAMPER" />
+                            <xs:enumeration value="IFCDISCRETEACCESSORY" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCHAMBERELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCONTROLELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONFLOWELEMENT" />
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                            <xs:enumeration value="IFCDUCTFITTING" />
+                            <xs:enumeration value="IFCDUCTSEGMENT" />
+                            <xs:enumeration value="IFCDUCTSILENCER" />
+                            <xs:enumeration value="IFCELECTRICAPPLIANCE" />
+                            <xs:enumeration value="IFCELECTRICDISTRIBUTIONBOARD" />
+                            <xs:enumeration value="IFCELECTRICFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCELECTRICGENERATOR" />
+                            <xs:enumeration value="IFCELECTRICMOTOR" />
+                            <xs:enumeration value="IFCELECTRICTIMECONTROL" />
+                            <xs:enumeration value="IFCELEMENTASSEMBLY" />
+                            <xs:enumeration value="IFCENERGYCONVERSIONDEVICE" />
+                            <xs:enumeration value="IFCENGINE" />
+                            <xs:enumeration value="IFCEVAPORATIVECOOLER" />
+                            <xs:enumeration value="IFCEVAPORATOR" />
+                            <xs:enumeration value="IFCFAN" />
+                            <xs:enumeration value="IFCFASTENER" />
+                            <xs:enumeration value="IFCFILTER" />
+                            <xs:enumeration value="IFCFIRESUPPRESSIONTERMINAL" />
+                            <xs:enumeration value="IFCFLOWCONTROLLER" />
+                            <xs:enumeration value="IFCFLOWFITTING" />
+                            <xs:enumeration value="IFCFLOWINSTRUMENT" />
+                            <xs:enumeration value="IFCFLOWMETER" />
+                            <xs:enumeration value="IFCFLOWMOVINGDEVICE" />
+                            <xs:enumeration value="IFCFLOWSEGMENT" />
+                            <xs:enumeration value="IFCFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCFLOWTERMINAL" />
+                            <xs:enumeration value="IFCFLOWTREATMENTDEVICE" />
+                            <xs:enumeration value="IFCFOOTING" />
+                            <xs:enumeration value="IFCFURNISHINGELEMENT" />
+                            <xs:enumeration value="IFCFURNITURE" />
+                            <xs:enumeration value="IFCGEOGRAPHICELEMENT" />
+                            <xs:enumeration value="IFCHEATEXCHANGER" />
+                            <xs:enumeration value="IFCHUMIDIFIER" />
+                            <xs:enumeration value="IFCINTERCEPTOR" />
+                            <xs:enumeration value="IFCJUNCTIONBOX" />
+                            <xs:enumeration value="IFCLAMP" />
+                            <xs:enumeration value="IFCLIGHTFIXTURE" />
+                            <xs:enumeration value="IFCMECHANICALFASTENER" />
+                            <xs:enumeration value="IFCMEDICALDEVICE" />
+                            <xs:enumeration value="IFCMEMBER" />
+                            <xs:enumeration value="IFCMEMBERSTANDARDCASE" />
+                            <xs:enumeration value="IFCMOTORCONNECTION" />
+                            <xs:enumeration value="IFCOPENINGELEMENT" />
+                            <xs:enumeration value="IFCOPENINGSTANDARDCASE" />
+                            <xs:enumeration value="IFCOUTLET" />
+                            <xs:enumeration value="IFCPILE" />
+                            <xs:enumeration value="IFCPIPEFITTING" />
+                            <xs:enumeration value="IFCPIPESEGMENT" />
+                            <xs:enumeration value="IFCPLATE" />
+                            <xs:enumeration value="IFCPLATESTANDARDCASE" />
+                            <xs:enumeration value="IFCPROJECTIONELEMENT" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETRIPPINGUNIT" />
+                            <xs:enumeration value="IFCPUMP" />
+                            <xs:enumeration value="IFCRAILING" />
+                            <xs:enumeration value="IFCRAMP" />
+                            <xs:enumeration value="IFCRAMPFLIGHT" />
+                            <xs:enumeration value="IFCREINFORCINGBAR" />
+                            <xs:enumeration value="IFCREINFORCINGMESH" />
+                            <xs:enumeration value="IFCROOF" />
+                            <xs:enumeration value="IFCSANITARYTERMINAL" />
+                            <xs:enumeration value="IFCSENSOR" />
+                            <xs:enumeration value="IFCSHADINGDEVICE" />
+                            <xs:enumeration value="IFCSLAB" />
+                            <xs:enumeration value="IFCSLABELEMENTEDCASE" />
+                            <xs:enumeration value="IFCSLABSTANDARDCASE" />
+                            <xs:enumeration value="IFCSOLARDEVICE" />
+                            <xs:enumeration value="IFCSPACEHEATER" />
+                            <xs:enumeration value="IFCSTACKTERMINAL" />
+                            <xs:enumeration value="IFCSTAIR" />
+                            <xs:enumeration value="IFCSTAIRFLIGHT" />
+                            <xs:enumeration value="IFCSURFACEFEATURE" />
+                            <xs:enumeration value="IFCSWITCHINGDEVICE" />
+                            <xs:enumeration value="IFCSYSTEMFURNITUREELEMENT" />
+                            <xs:enumeration value="IFCTANK" />
+                            <xs:enumeration value="IFCTENDON" />
+                            <xs:enumeration value="IFCTENDONANCHOR" />
+                            <xs:enumeration value="IFCTRANSFORMER" />
+                            <xs:enumeration value="IFCTRANSPORTELEMENT" />
+                            <xs:enumeration value="IFCTUBEBUNDLE" />
+                            <xs:enumeration value="IFCUNITARYCONTROLELEMENT" />
+                            <xs:enumeration value="IFCUNITARYEQUIPMENT" />
+                            <xs:enumeration value="IFCVALVE" />
+                            <xs:enumeration value="IFCVIBRATIONISOLATOR" />
+                            <xs:enumeration value="IFCVIRTUALELEMENT" />
+                            <xs:enumeration value="IFCVOIDINGFEATURE" />
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                            <xs:enumeration value="IFCWASTETERMINAL" />
+                            <xs:enumeration value="IFCWINDOW" />
+                            <xs:enumeration value="IFCWINDOWSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_TIMSO_ReferenceDesignation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>PrimaryDesignation</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Каждый элемент IFC должен содержать идентификатор структуры основного ссылочного обозначения." ifcVersion="IFC4" identifier="KZ-IDS-006" description="ТКН: B2D3(2), B2D3(3)" instructions="Имя поля — соглашение профиля; наличие структуры и отношения проверяются отдельно.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCACTUATOR" />
+                            <xs:enumeration value="IFCAIRTERMINAL" />
+                            <xs:enumeration value="IFCAIRTERMINALBOX" />
+                            <xs:enumeration value="IFCAIRTOAIRHEATRECOVERY" />
+                            <xs:enumeration value="IFCALARM" />
+                            <xs:enumeration value="IFCAUDIOVISUALAPPLIANCE" />
+                            <xs:enumeration value="IFCBEAM" />
+                            <xs:enumeration value="IFCBEAMSTANDARDCASE" />
+                            <xs:enumeration value="IFCBOILER" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPART" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXY" />
+                            <xs:enumeration value="IFCBURNER" />
+                            <xs:enumeration value="IFCCABLECARRIERFITTING" />
+                            <xs:enumeration value="IFCCABLECARRIERSEGMENT" />
+                            <xs:enumeration value="IFCCABLEFITTING" />
+                            <xs:enumeration value="IFCCABLESEGMENT" />
+                            <xs:enumeration value="IFCCHILLER" />
+                            <xs:enumeration value="IFCCHIMNEY" />
+                            <xs:enumeration value="IFCCIVILELEMENT" />
+                            <xs:enumeration value="IFCCOIL" />
+                            <xs:enumeration value="IFCCOLUMN" />
+                            <xs:enumeration value="IFCCOLUMNSTANDARDCASE" />
+                            <xs:enumeration value="IFCCOMMUNICATIONSAPPLIANCE" />
+                            <xs:enumeration value="IFCCOMPRESSOR" />
+                            <xs:enumeration value="IFCCONDENSER" />
+                            <xs:enumeration value="IFCCONTROLLER" />
+                            <xs:enumeration value="IFCCOOLEDBEAM" />
+                            <xs:enumeration value="IFCCOOLINGTOWER" />
+                            <xs:enumeration value="IFCCOVERING" />
+                            <xs:enumeration value="IFCCURTAINWALL" />
+                            <xs:enumeration value="IFCDAMPER" />
+                            <xs:enumeration value="IFCDISCRETEACCESSORY" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCHAMBERELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCONTROLELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONELEMENT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONFLOWELEMENT" />
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                            <xs:enumeration value="IFCDUCTFITTING" />
+                            <xs:enumeration value="IFCDUCTSEGMENT" />
+                            <xs:enumeration value="IFCDUCTSILENCER" />
+                            <xs:enumeration value="IFCELECTRICAPPLIANCE" />
+                            <xs:enumeration value="IFCELECTRICDISTRIBUTIONBOARD" />
+                            <xs:enumeration value="IFCELECTRICFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCELECTRICGENERATOR" />
+                            <xs:enumeration value="IFCELECTRICMOTOR" />
+                            <xs:enumeration value="IFCELECTRICTIMECONTROL" />
+                            <xs:enumeration value="IFCELEMENTASSEMBLY" />
+                            <xs:enumeration value="IFCENERGYCONVERSIONDEVICE" />
+                            <xs:enumeration value="IFCENGINE" />
+                            <xs:enumeration value="IFCEVAPORATIVECOOLER" />
+                            <xs:enumeration value="IFCEVAPORATOR" />
+                            <xs:enumeration value="IFCFAN" />
+                            <xs:enumeration value="IFCFASTENER" />
+                            <xs:enumeration value="IFCFILTER" />
+                            <xs:enumeration value="IFCFIRESUPPRESSIONTERMINAL" />
+                            <xs:enumeration value="IFCFLOWCONTROLLER" />
+                            <xs:enumeration value="IFCFLOWFITTING" />
+                            <xs:enumeration value="IFCFLOWINSTRUMENT" />
+                            <xs:enumeration value="IFCFLOWMETER" />
+                            <xs:enumeration value="IFCFLOWMOVINGDEVICE" />
+                            <xs:enumeration value="IFCFLOWSEGMENT" />
+                            <xs:enumeration value="IFCFLOWSTORAGEDEVICE" />
+                            <xs:enumeration value="IFCFLOWTERMINAL" />
+                            <xs:enumeration value="IFCFLOWTREATMENTDEVICE" />
+                            <xs:enumeration value="IFCFOOTING" />
+                            <xs:enumeration value="IFCFURNISHINGELEMENT" />
+                            <xs:enumeration value="IFCFURNITURE" />
+                            <xs:enumeration value="IFCGEOGRAPHICELEMENT" />
+                            <xs:enumeration value="IFCHEATEXCHANGER" />
+                            <xs:enumeration value="IFCHUMIDIFIER" />
+                            <xs:enumeration value="IFCINTERCEPTOR" />
+                            <xs:enumeration value="IFCJUNCTIONBOX" />
+                            <xs:enumeration value="IFCLAMP" />
+                            <xs:enumeration value="IFCLIGHTFIXTURE" />
+                            <xs:enumeration value="IFCMECHANICALFASTENER" />
+                            <xs:enumeration value="IFCMEDICALDEVICE" />
+                            <xs:enumeration value="IFCMEMBER" />
+                            <xs:enumeration value="IFCMEMBERSTANDARDCASE" />
+                            <xs:enumeration value="IFCMOTORCONNECTION" />
+                            <xs:enumeration value="IFCOPENINGELEMENT" />
+                            <xs:enumeration value="IFCOPENINGSTANDARDCASE" />
+                            <xs:enumeration value="IFCOUTLET" />
+                            <xs:enumeration value="IFCPILE" />
+                            <xs:enumeration value="IFCPIPEFITTING" />
+                            <xs:enumeration value="IFCPIPESEGMENT" />
+                            <xs:enumeration value="IFCPLATE" />
+                            <xs:enumeration value="IFCPLATESTANDARDCASE" />
+                            <xs:enumeration value="IFCPROJECTIONELEMENT" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICE" />
+                            <xs:enumeration value="IFCPROTECTIVEDEVICETRIPPINGUNIT" />
+                            <xs:enumeration value="IFCPUMP" />
+                            <xs:enumeration value="IFCRAILING" />
+                            <xs:enumeration value="IFCRAMP" />
+                            <xs:enumeration value="IFCRAMPFLIGHT" />
+                            <xs:enumeration value="IFCREINFORCINGBAR" />
+                            <xs:enumeration value="IFCREINFORCINGMESH" />
+                            <xs:enumeration value="IFCROOF" />
+                            <xs:enumeration value="IFCSANITARYTERMINAL" />
+                            <xs:enumeration value="IFCSENSOR" />
+                            <xs:enumeration value="IFCSHADINGDEVICE" />
+                            <xs:enumeration value="IFCSLAB" />
+                            <xs:enumeration value="IFCSLABELEMENTEDCASE" />
+                            <xs:enumeration value="IFCSLABSTANDARDCASE" />
+                            <xs:enumeration value="IFCSOLARDEVICE" />
+                            <xs:enumeration value="IFCSPACEHEATER" />
+                            <xs:enumeration value="IFCSTACKTERMINAL" />
+                            <xs:enumeration value="IFCSTAIR" />
+                            <xs:enumeration value="IFCSTAIRFLIGHT" />
+                            <xs:enumeration value="IFCSURFACEFEATURE" />
+                            <xs:enumeration value="IFCSWITCHINGDEVICE" />
+                            <xs:enumeration value="IFCSYSTEMFURNITUREELEMENT" />
+                            <xs:enumeration value="IFCTANK" />
+                            <xs:enumeration value="IFCTENDON" />
+                            <xs:enumeration value="IFCTENDONANCHOR" />
+                            <xs:enumeration value="IFCTRANSFORMER" />
+                            <xs:enumeration value="IFCTRANSPORTELEMENT" />
+                            <xs:enumeration value="IFCTUBEBUNDLE" />
+                            <xs:enumeration value="IFCUNITARYCONTROLELEMENT" />
+                            <xs:enumeration value="IFCUNITARYEQUIPMENT" />
+                            <xs:enumeration value="IFCVALVE" />
+                            <xs:enumeration value="IFCVIBRATIONISOLATOR" />
+                            <xs:enumeration value="IFCVIRTUALELEMENT" />
+                            <xs:enumeration value="IFCVOIDINGFEATURE" />
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                            <xs:enumeration value="IFCWASTETERMINAL" />
+                            <xs:enumeration value="IFCWINDOW" />
+                            <xs:enumeration value="IFCWINDOWSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_TIMSO_ReferenceDesignation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>StructureId</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Каждый экземпляр IfcSpace должен иметь непустое наименование." ifcVersion="IFC4" identifier="KZ-IDS-007" description="ТКН: D4D20(2)" instructions="Выполнить требование выбранного профиля.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Name</simpleValue>
+                    </name>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+        <specification name="Каждый экземпляр IfcSpace должен иметь классификационный код со связью с именованной таблицей." ifcVersion="IFC4" identifier="KZ-IDS-008" description="ТКН: B2D2(1), B2D15" instructions="Выполнить требование выбранного профиля.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                    <system>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

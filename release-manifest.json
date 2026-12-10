@@ -1,0 +1,112 @@
+{
+  "project": "KZ-TIMSO-EXPERTISE",
+  "profile_version": "0.2.1",
+  "publication_revision": "0.2.1-doc.2",
+  "date": "2026-12-10",
+  "profile_build_id": "sha256:459c7d8cdfe45db51098537ddb2dcccae0626896c8c8a66aefcf15bf5a5ef711",
+  "documents": [
+    {
+      "document": "01_Guide",
+      "pages": 17,
+      "docx_sha256": "43ee7eb3821f3acaca0f5392b5d9e40b30127f5a98e44bfa969a08760b4b101f",
+      "pdf_sha256": "9f6606ea79b01663803e69f6e9174790d1ec70a791ede9e44fb859c53143f7e2"
+    },
+    {
+      "document": "02_Requirements",
+      "pages": 25,
+      "docx_sha256": "b18a82889de7c04368615a2873627b7f170f406afa424c2e84cbc9744de14c93",
+      "pdf_sha256": "c15b7c933a888980dadd1908e947164c28696bdc83a03c93327fd275ae860aa5"
+    },
+    {
+      "document": "03_Adaptation",
+      "pages": 8,
+      "docx_sha256": "964b4774a9abdeff859c196ea4fbcb711268d1de8def7b09e08ca867a5abb7fb",
+      "pdf_sha256": "d54fc86bbcea401ed0b227b30a63e838f3d28bda4f9289cfa2db91482652259c"
+    }
+  ],
+  "rdf_projection": {
+    "purpose": "Reader-facing graphs without research SourceClause/SemanticMapping instances",
+    "transformed_files": [
+      {
+        "file": "electronic/ontology/requirements.ttl",
+        "removed_research_triples": 9469
+      },
+      {
+        "file": "electronic/walkthrough/01/result.ttl",
+        "removed_research_triples": 9469
+      },
+      {
+        "file": "electronic/walkthrough/02/result.ttl",
+        "removed_research_triples": 9469
+      }
+    ]
+  },
+  "files": {
+    ".gitignore": "a51d1ed87ddc784a6ffbfe4c46b7b452ddf1f992980e686a058a4090d5f398a3",
+    "README.md": "5f0edd308e0b76d1d53686032ed4cee2e6a49753b47c7816bff1b2cce8684e66",
+    "documents/01_Guide.docx": "43ee7eb3821f3acaca0f5392b5d9e40b30127f5a98e44bfa969a08760b4b101f",
+    "documents/01_Guide.pdf": "9f6606ea79b01663803e69f6e9174790d1ec70a791ede9e44fb859c53143f7e2",
+    "documents/02_Requirements.docx": "b18a82889de7c04368615a2873627b7f170f406afa424c2e84cbc9744de14c93",
+    "documents/02_Requirements.pdf": "c15b7c933a888980dadd1908e947164c28696bdc83a03c93327fd275ae860aa5",
+    "documents/03_Adaptation.docx": "964b4774a9abdeff859c196ea4fbcb711268d1de8def7b09e08ca867a5abb7fb",
+    "documents/03_Adaptation.pdf": "d54fc86bbcea401ed0b227b30a63e838f3d28bda4f9289cfa2db91482652259c",
+    "electronic/README.txt": "c8223a6c4bbe7b8f25cdd3857500a52efce72bffd45a93d7e0fc65e4c8867c23",
+    "electronic/ids/ar-pilot.ids": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
+    "electronic/ids/core.ids": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+    "electronic/ontology/example.ttl": "9fe3df64de91be1228f188502d32550c19fead813cb181316df8bb9c445db2c3",
+    "electronic/ontology/requirements.ttl": "7eacee443867e85b4a6c36a2b0edb9f9dbd7e5490d8e313674a32ecc040dfd36",
+    "electronic/ontology/timso.ttl": "2276659cc2384d4e98c19819e14127cda7dca358c98e42cd7d53432822d4cc47",
+    "electronic/properties.json": "fcf6faac0c819856e8813fffda52a5ec5c09dcb6c72771a6e105fc01566a3f96",
+    "electronic/requirements.json": "5941a0cf4d2c932071c865166c001f6134eea35383d2005fd83498080ccd20ed",
+    "electronic/walkthrough/01/ar-schedule.csv": "69ec969ae5fc9ddec45f13cc2244c28594312e740095d29d0c681276a4d1fefc",
+    "electronic/walkthrough/01/authoring-record.json": "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601",
+    "electronic/walkthrough/01/classification.json": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
+    "electronic/walkthrough/01/delivery.json": "2f1e8d38c4c524da99ed298b7b52146bf9246d96d7f4a50150c38080507b564d",
+    "electronic/walkthrough/01/pass.ifc": "7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2",
+    "electronic/walkthrough/01/result.bcf": "375ba5e0644e243bc34139c481820db246fdbabdd5895ca62753e92fa83cce7b",
+    "electronic/walkthrough/01/result.json": "30fda528a5afd86b94e2a78667d45a9886fea45b11fe41dfa1f69feece2c2911",
+    "electronic/walkthrough/01/result.ttl": "5da418f06a21257d871fd4d5af83ba49962591a6ceb8a76f6cf89426b227dd94",
+    "electronic/walkthrough/02/ar-schedule.csv": "69ec969ae5fc9ddec45f13cc2244c28594312e740095d29d0c681276a4d1fefc",
+    "electronic/walkthrough/02/authoring-record.json": "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601",
+    "electronic/walkthrough/02/classification.json": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
+    "electronic/walkthrough/02/delivery.json": "721011ddc947c68c4d07bf14568102445017f96966d142a5d88203d1d3fa5c25",
+    "electronic/walkthrough/02/pass.ifc": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
+    "electronic/walkthrough/02/result.bcf": "65d5748b6aedecd6f72aed72091c32d7a170fac1c3345ae6e2fa09bd97172b39",
+    "electronic/walkthrough/02/result.json": "01db44f7b25acec08babd3ba7e3cfd633f66e96150de179b634657c09115b054",
+    "electronic/walkthrough/02/result.ttl": "9e79389207266214c5152ee88da0caa1b25f31f90f1883da5645760a069e0055",
+    "electronic/walkthrough/case.json": "9e31553247d7e9dabc464b0fc21af865c09ec910c96c1245362f1a02c32fab4c"
+  },
+  "validation": {
+    "profile_tests_passed": 48,
+    "profile_evidence_date": "2026-12-02",
+    "visual_review": {
+      "publication_revision": "0.2.1-doc.2",
+      "timestamp": "2026-12-10T08:04:24.373379+00:00",
+      "status": "selected_pages_reviewed",
+      "full_visual_review": false,
+      "reviewed_pages": {
+        "01_Guide": [
+          1,
+          2,
+          17
+        ],
+        "02_Requirements": [
+          1,
+          2,
+          25
+        ],
+        "03_Adaptation": [
+          1,
+          2,
+          8
+        ]
+      },
+      "note": "Просмотрены титулы, оглавления и последние страницы трех документов: 9 из 50 страниц. Проверены новые название и дата, состав электронных приложений и библиографическая ссылка. Обрезаний на выбранных страницах не обнаружено; полная корректура не заявляется.",
+      "pdf_hashes": {
+        "01_Guide": "9f6606ea79b01663803e69f6e9174790d1ec70a791ede9e44fb859c53143f7e2",
+        "02_Requirements": "c15b7c933a888980dadd1908e947164c28696bdc83a03c93327fd275ae860aa5",
+        "03_Adaptation": "d54fc86bbcea401ed0b227b30a63e838f3d28bda4f9289cfa2db91482652259c"
+      }
+    }
+  }
+}

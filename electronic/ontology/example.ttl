@@ -1,0 +1,28 @@
+@prefix kz: <urn:kz-timso:> .
+@prefix ex: <urn:example:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Синтетический пример отношений. Коды и обозначения не взяты из национального стандарта.
+ex:asset a kz:Asset .
+ex:building a kz:BuiltObject .
+ex:wall a kz:ObjectOfInterest ; rdfs:label "Рассматриваемая стена"@ru .
+ex:aim a kz:AIM ; kz:describesAsset ex:asset ; kz:hasContainer ex:container .
+ex:projectModel a kz:ProjectInformationModel ; kz:hasContainer ex:container .
+ex:container a kz:InformationContainer .
+ex:revision01 a kz:ContainerRevision ; kz:revisionOf ex:container ; kz:revision "01" ; kz:acceptedInto ex:aim .
+ex:emso a kz:EMSO ; kz:storedIn ex:revision01 ; kz:includesObject ex:wallRepresentation .
+ex:wallRepresentation a kz:ModelObject ; kz:represents ex:wall ;
+    kz:hasAssignment ex:assignment ; kz:hasDesignation ex:productDesignation, ex:functionDesignation .
+ex:assignment a kz:ClassificationAssignment ; kz:assignedClass ex:demoWallClass .
+ex:demoWallClass a kz:ClassificationConcept ; kz:code "DEMO-W" ; kz:inTable ex:table .
+ex:table a kz:ClassificationTable ; kz:tableName "DEMO_ONLY_Table" ; kz:revision "0.1" ;
+    kz:source "Учебный справочник, не национальный стандарт" .
+ex:productStructure a kz:AspectStructure ; kz:aspect "product" ; kz:topNode ex:building .
+ex:functionStructure a kz:AspectStructure ; kz:aspect "function" ; kz:topNode ex:building .
+ex:productOccurrence a kz:ObjectOccurrence ; kz:occurrenceOf ex:wall ; kz:occurrenceInStructure ex:productStructure .
+ex:functionOccurrence a kz:ObjectOccurrence ; kz:occurrenceOf ex:wall ; kz:occurrenceInStructure ex:functionStructure .
+ex:productDesignation a kz:ReferenceDesignation ; kz:designationText "-TEST1" ;
+    kz:inStructure ex:productStructure ; kz:identifiesOccurrence ex:productOccurrence .
+ex:functionDesignation a kz:ReferenceDesignation ; kz:designationText "=TEST1" ;
+    kz:inStructure ex:functionStructure ; kz:identifiesOccurrence ex:functionOccurrence .
+# Два аспекта, одно представление стены; дополнительная геометрическая копия не создается.
