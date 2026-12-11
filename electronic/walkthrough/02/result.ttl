@@ -235,258 +235,258 @@ kz:represents a owl:ObjectProperty ;
 kz:requiresProperty a owl:ObjectProperty ;
     rdfs:range kz:PropertyDefinition .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-AR-001> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-AR-001> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-AR-001> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-AR-001> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-AR-002> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-AR-002> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-AR-002> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-AR-002> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-AR-003> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-AR-003> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-AR-003> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-AR-003> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-001> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-001> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-001> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-001> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-002> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-002> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-002> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-002> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-003> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-003> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-003> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-003> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-004> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-004> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-004> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-004> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-005> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-005> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-005> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-005> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-006> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-006> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-006> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-006> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-007> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-007> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-007> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-007> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-008> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-008> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-008> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-008> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-009> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-009> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-EXT-009> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-009> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-101> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-101> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-101> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-102> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-102> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-102> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-103> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-103> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-103> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-104> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-104> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-104> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-105> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-105> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-105> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-106> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-106> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-106> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-107> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-107> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-107> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-EXT-108> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-EXT-108> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-EXT-108> ;
     kz:resultStatus "PLANNED" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-001> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-001> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-001> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-001> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-002> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-002> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-002> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-002> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-003> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-003> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-003> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-003> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-004> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-004> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-004> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-004> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-005> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-005> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-005> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-005> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-006> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-006> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-006> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-006> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-007> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-007> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-007> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-007> ;
     kz:resultStatus "NOT_APPLICABLE" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-IDS-008> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-IDS-008> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-IDS-008> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-IDS-008> ;
     kz:resultStatus "NOT_APPLICABLE" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-SEM-001> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-SEM-001> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-SEM-001> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-SEM-001> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-SEM-002> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-SEM-002> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-SEM-002> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-SEM-002> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-SEM-003> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-SEM-003> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-SEM-003> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-SEM-003> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-SEM-004> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-SEM-004> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-SEM-004> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-SEM-004> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
 
-<urn:kz-timso:result:2c78976a-7441-4d85-8d2b-b446a0523491%3AKZ-SEM-005> a kz:CheckResult ;
+<urn:kz-timso:result:d25d63fb-2f94-4ac7-90b1-564b9c79fc42%3AKZ-SEM-005> a kz:CheckResult ;
     kz:checkedRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> ;
     kz:executedRule <urn:kz-timso:check:KZ-SEM-005> ;
-    kz:inRun <urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> ;
+    kz:inRun <urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> ;
     kz:referencedRule <urn:kz-timso:check:KZ-SEM-005> ;
     kz:resultStatus "PASS" ;
     kz:revision "0.2.1" .
@@ -1422,8 +1422,8 @@ kz:PropertyValue a owl:Class ;
     kz:declaredSourceRevision <urn:kz-timso:source-revision:%5B%22DEMO-AUTHORING%22%2C%20%2201%22%2C%20%22a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601%22%5D> ;
     kz:inRevision <urn:kz-timso:revision:DEMO-AR-IFC%3A02%3Aa48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c> .
 
-<urn:kz-timso:run:2c78976a-7441-4d85-8d2b-b446a0523491> a kz:CheckRun ;
-    kz:buildId "sha256:459c7d8cdfe45db51098537ddb2dcccae0626896c8c8a66aefcf15bf5a5ef711" ;
+<urn:kz-timso:run:d25d63fb-2f94-4ac7-90b1-564b9c79fc42> a kz:CheckRun ;
+    kz:buildId "sha256:0f418b4889ff50ae549cc296b407aff859f7ac65279999166266b4ee4f7bfbd6" ;
     kz:inSnapshot <urn:kz-timso:delivery-snapshot:37f2bef7eeab44afded7ac06e65cb89502ffb6a8e54617c3b74c9242bde1802f> .
 
 kz:Requirement a owl:Class ;

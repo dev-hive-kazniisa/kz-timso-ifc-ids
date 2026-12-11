@@ -6,15 +6,15 @@
     "core",
     "semantic"
   ],
-  "run_id": "2c78976a-7441-4d85-8d2b-b446a0523491",
-  "timestamp_utc": "2026-12-02T04:33:34.997338+00:00",
-  "container": "/mnt/g/tkn2026/kazexpertiza/evidence/publication-fixed/walkthrough/02/pass.ifc",
+  "run_id": "d25d63fb-2f94-4ac7-90b1-564b9c79fc42",
+  "timestamp_utc": "2026-12-11T06:46:48.196979+00:00",
+  "container": "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/pass.ifc",
   "container_sha256": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
   "ifc_schema": "IFC4",
   "container_id": "DEMO-AR-IFC",
   "container_revision": "02",
   "manifest_sha256": "721011ddc947c68c4d07bf14568102445017f96966d142a5d88203d1d3fa5c25",
-  "manifest_path": "/mnt/g/tkn2026/kazexpertiza/evidence/publication-fixed/walkthrough/02/delivery.json",
+  "manifest_path": "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/delivery.json",
   "tool_versions": {
     "ifcopenshell": "0.9.0.post1",
     "ifctester": "0.9.0",
@@ -22,7 +22,7 @@
     "rdflib": "7.6.0"
   },
   "build": {
-    "id": "sha256:459c7d8cdfe45db51098537ddb2dcccae0626896c8c8a66aefcf15bf5a5ef711",
+    "id": "sha256:0f418b4889ff50ae549cc296b407aff859f7ac65279999166266b4ee4f7bfbd6",
     "files": {
       "data/adaptation-decisions.json": "e339339756959d67b18833c99a3a8fede69d24b9e3b8b9dfc11a007b452cf3c0",
       "data/delivery-manifest.example.json": "0882e886e5f47568d731e49fffd33ab3d8890445a0d4f6a78223c26975eb4081",
@@ -39,13 +39,15 @@
       "requirements.lock.txt": "0d233ca9ae9bcc4decc1069ad5c52ea0a58ba719a7ff3e1ef0bae0298fd7be50",
       "requirements.txt": "dbccb2a22e2fc56d276353c5a5bad23153d90f716d5e178409b4869e08ee0b29",
       "scripts/build.py": "69b8df747b3e6d3ddfa43be208c4f4be7093dcf3e931cfc33686ea71ffcc5627",
-      "scripts/check_package.py": "9beda1edd93252d12c4340aebebb2c34905d52fe01cfffb669ae1174ede83412",
+      "scripts/check_door_widths.py": "88d5112359891b1acad842024724570fc9ff2fb38743e41fd746909787b68ebf",
+      "scripts/check_package.py": "1a6ba33515e6f86640a02aeb1428174574d9845f170cb91d66a6566266bfd072",
       "scripts/contract.py": "4c4d2cf4c92c421dded8bad471a9c785a4c0ed62f0d9cf3262ccd37b4175cc42",
       "scripts/create_fixtures.py": "0e5417b0fa77f018739770366d45ea5c9f55fa6ca516249fb88f04e087992835",
       "scripts/length_units.py": "d5068a4bd20adcb3dd35e7adf6468292222b262267649a6f231e92b5be7984ce",
+      "scripts/project_paths.py": "5d23cb1ddf1c72c01eb14bfdee123342877053ed25e45e60d5ce1db7f1f72736",
       "scripts/reporting.py": "eac400eb25ff3de2cf26c3d230d18753efb759b16ee9cf114486fb577777ac9f",
       "scripts/semantic.py": "7993960dcbfc61a699c08355a68bfe66d62759add2609e63cab30a9521fcacf8",
-      "scripts/source_matrix.py": "99c8a10ec516291ef962baafcfdbe5a3de22bfdb2888b1f909877b55b094764c",
+      "scripts/source_matrix.py": "e1e86cb596f8d9bb5328e5e1cdb1ce3e6330618c2982a6bb80598d591803cf83",
       "scripts/validate_ifc.py": "5efab6b7222873c263edef8cc800147fa8e0804166b56c9ac3ca4dd960760cd7",
       "vendor/bcf-2.1/markup.xsd": "15e9af22065870d93ad45431147748adc5b32ef830d6dfe7b4eb10cf5e6c4441",
       "vendor/bcf-2.1/project.xsd": "a1b45e394cadf076209f22ec9f2225039932f580a50cd898c14c4cb9b1c9d5d2",
@@ -338,7 +340,7 @@
   "acceptance": false,
   "decision": "Technical checks only; national class semantics, design safety and human acceptance remain outside this result.",
   "artifacts": {
-    "/mnt/g/tkn2026/kazexpertiza/evidence/publication-fixed/walkthrough/02/result.ttl": "b17c28072cdab454e379141fdff1ad9e0dad51f976e8d385b8f2bcd99f5ce46a",
-    "/mnt/g/tkn2026/kazexpertiza/evidence/publication-fixed/walkthrough/02/result.bcf": "65d5748b6aedecd6f72aed72091c32d7a170fac1c3345ae6e2fa09bd97172b39"
+    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.ttl": "0ab9a3fddfd08aaf0f387a0505b699e21e8dc383caffabbe62953d59924f8fe1",
+    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.bcf": "6cb587f095a659d1813e81c23868a12f37e7c4bc8b2f5f01b63f27700348441d"
   }
 }

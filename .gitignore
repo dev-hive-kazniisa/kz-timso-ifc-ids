@@ -1,9 +1,11 @@
-# Только явно включенные файлы выпуска. Рабочие исходники не публикуются.
+# Только файлы выпуска; рабочие исходники не публикуются.
 /*
 !/documents/
 /documents/*
 !/electronic/
 /electronic/*
+!/electronic/door-widths/
+/electronic/door-widths/*
 !/electronic/ids/
 /electronic/ids/*
 !/electronic/ontology/
@@ -22,6 +24,9 @@
 !/documents/03_Adaptation.docx
 !/documents/03_Adaptation.pdf
 !/electronic/README.txt
+!/electronic/door-widths/comparison.json
+!/electronic/door-widths/door.ifc
+!/electronic/door-widths/schedule-row.json
 !/electronic/ids/ar-pilot.ids
 !/electronic/ids/core.ids
 !/electronic/ontology/example.ttl
@@ -48,4 +53,4 @@
 !/electronic/walkthrough/case.json
 !/.gitignore
 !/release-manifest.json
-!/KZ_TIMSO_0.2.1-doc.2.zip
+!/KZ_TIMSO_0.2.1-doc.3.zip
