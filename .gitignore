@@ -10,6 +10,8 @@
 /electronic/ids/*
 !/electronic/ontology/
 /electronic/ontology/*
+!/electronic/space-schedule/
+/electronic/space-schedule/*
 !/electronic/walkthrough/
 /electronic/walkthrough/*
 !/electronic/walkthrough/01/
@@ -34,6 +36,11 @@
 !/electronic/ontology/timso.ttl
 !/electronic/properties.json
 !/electronic/requirements.json
+!/electronic/space-schedule/floor-comparison.json
+!/electronic/space-schedule/floor-errors-comparison.json
+!/electronic/space-schedule/floor-errors.ifc
+!/electronic/space-schedule/floor.ifc
+!/electronic/space-schedule/schedule.json
 !/electronic/walkthrough/01/ar-schedule.csv
 !/electronic/walkthrough/01/authoring-record.json
 !/electronic/walkthrough/01/classification.json
@@ -53,4 +60,4 @@
 !/electronic/walkthrough/case.json
 !/.gitignore
 !/release-manifest.json
-!/KZ_TIMSO_0.2.1-doc.3.zip
+!/KZ_TIMSO_0.2.1-doc.4.zip

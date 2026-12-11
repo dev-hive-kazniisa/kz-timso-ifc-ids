@@ -1,0 +1,35 @@
+{
+  "revision": "01",
+  "storey_global_id": "11Rg9iLk175hAWLmw$IDlH",
+  "classification": {
+    "name": "IEC 81346-2, Table 4",
+    "source": "IEC",
+    "edition": "2019"
+  },
+  "spaces": [
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB001",
+      "number": "101",
+      "name": "Рабочий кабинет",
+      "code": "BAA"
+    },
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB002",
+      "number": "102",
+      "name": "Серверная",
+      "code": "DAB"
+    },
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB003",
+      "number": "103",
+      "name": "Кабинет руководителя",
+      "code": "BAA"
+    },
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB004",
+      "number": "104",
+      "name": "Рабочий кабинет группы",
+      "code": "BAA"
+    }
+  ]
+}
