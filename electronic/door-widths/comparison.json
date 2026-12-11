@@ -1,0 +1,12 @@
+{
+  "OverallWidth": {
+    "expected_m": 0.9,
+    "actual_m": 0.9,
+    "pass": true
+  },
+  "EffectiveClearWidth": {
+    "expected_m": 0.82,
+    "actual_m": 0.82,
+    "pass": true
+  }
+}

@@ -1,27 +1,30 @@
 {
   "project": "KZ-TIMSO-EXPERTISE",
   "profile_version": "0.2.1",
-  "publication_revision": "0.2.1-doc.2",
-  "date": "2026-12-10",
-  "profile_build_id": "sha256:459c7d8cdfe45db51098537ddb2dcccae0626896c8c8a66aefcf15bf5a5ef711",
+  "publication_revision": "0.2.1-doc.3",
+  "date": "2026-12-11",
+  "stage": "pilot",
+  "release_status": "ready",
+  "archive_name": "KZ_TIMSO_0.2.1-doc.3.zip",
+  "profile_build_id": "sha256:0f418b4889ff50ae549cc296b407aff859f7ac65279999166266b4ee4f7bfbd6",
   "documents": [
     {
       "document": "01_Guide",
-      "pages": 17,
-      "docx_sha256": "43ee7eb3821f3acaca0f5392b5d9e40b30127f5a98e44bfa969a08760b4b101f",
-      "pdf_sha256": "9f6606ea79b01663803e69f6e9174790d1ec70a791ede9e44fb859c53143f7e2"
+      "pages": 18,
+      "docx_sha256": "d5446cd0834ec44c3314bd1feb7d1fe82d59253acc8c96cf84547177bdd67ad6",
+      "pdf_sha256": "57556a2ddb7d6ada67e52244cd1dbbac6806e8c7db647778b7775c39c5a9a568"
     },
     {
       "document": "02_Requirements",
       "pages": 25,
-      "docx_sha256": "b18a82889de7c04368615a2873627b7f170f406afa424c2e84cbc9744de14c93",
-      "pdf_sha256": "c15b7c933a888980dadd1908e947164c28696bdc83a03c93327fd275ae860aa5"
+      "docx_sha256": "55c4798625a01cf1f9ed2f99235d968ae29a55d5604dd4d83d58e3e93ef678d1",
+      "pdf_sha256": "e726622efc6c5183b56189e542ebc83b0f3a3744dff5b2b7610cda8694c993e2"
     },
     {
       "document": "03_Adaptation",
       "pages": 8,
-      "docx_sha256": "964b4774a9abdeff859c196ea4fbcb711268d1de8def7b09e08ca867a5abb7fb",
-      "pdf_sha256": "d54fc86bbcea401ed0b227b30a63e838f3d28bda4f9289cfa2db91482652259c"
+      "docx_sha256": "e0d62698b9b6a68b060efdddd5626e353846e84dce5977e4c7a6974efb8ba983",
+      "pdf_sha256": "31f38e4201cd87083761a66ea22b70cd435acc1b09619048cf3fb78509269bdc"
     }
   ],
   "rdf_projection": {
@@ -41,16 +44,56 @@
       }
     ]
   },
+  "validation": {
+    "source_commit": "c368eb4fb91e8997d69171ff5814ca35b62cd9e7",
+    "publication_tests_passed": 14,
+    "release_policy_tests_passed": 4,
+    "profile_tests_passed": 63,
+    "profile_evidence_date": "2026-12-11T06:46:51.015481+00:00",
+    "visual_review": {
+      "publication_revision": "0.2.1-doc.3",
+      "timestamp": "2026-12-11T06:49:00.580975+00:00",
+      "status": "selected_pages_reviewed",
+      "full_visual_review": false,
+      "reviewed_pages": {
+        "01_Guide": [
+          1,
+          2,
+          13,
+          14
+        ],
+        "02_Requirements": [
+          1,
+          2,
+          6
+        ],
+        "03_Adaptation": [
+          1,
+          2,
+          3
+        ]
+      },
+      "note": "Просмотрены титулы, оглавления, страницы нового примера сверки дверей и выбранные страницы каталога и оснований. На этих страницах текст и таблицы помещаются в границах страниц.",
+      "pdf_hashes": {
+        "01_Guide": "57556a2ddb7d6ada67e52244cd1dbbac6806e8c7db647778b7775c39c5a9a568",
+        "02_Requirements": "e726622efc6c5183b56189e542ebc83b0f3a3744dff5b2b7610cda8694c993e2",
+        "03_Adaptation": "31f38e4201cd87083761a66ea22b70cd435acc1b09619048cf3fb78509269bdc"
+      }
+    }
+  },
   "files": {
-    ".gitignore": "a51d1ed87ddc784a6ffbfe4c46b7b452ddf1f992980e686a058a4090d5f398a3",
-    "README.md": "5f0edd308e0b76d1d53686032ed4cee2e6a49753b47c7816bff1b2cce8684e66",
-    "documents/01_Guide.docx": "43ee7eb3821f3acaca0f5392b5d9e40b30127f5a98e44bfa969a08760b4b101f",
-    "documents/01_Guide.pdf": "9f6606ea79b01663803e69f6e9174790d1ec70a791ede9e44fb859c53143f7e2",
-    "documents/02_Requirements.docx": "b18a82889de7c04368615a2873627b7f170f406afa424c2e84cbc9744de14c93",
-    "documents/02_Requirements.pdf": "c15b7c933a888980dadd1908e947164c28696bdc83a03c93327fd275ae860aa5",
-    "documents/03_Adaptation.docx": "964b4774a9abdeff859c196ea4fbcb711268d1de8def7b09e08ca867a5abb7fb",
-    "documents/03_Adaptation.pdf": "d54fc86bbcea401ed0b227b30a63e838f3d28bda4f9289cfa2db91482652259c",
+    ".gitignore": "355f9b765ae7ee3833d31431bb2cbe64fb7c4d05ebe2adc9584ec7109e589a38",
+    "README.md": "a714c54d6064fc28e7eddeb8104b2621c7f8991c0146e92fc073f6aa66994492",
+    "documents/01_Guide.docx": "d5446cd0834ec44c3314bd1feb7d1fe82d59253acc8c96cf84547177bdd67ad6",
+    "documents/01_Guide.pdf": "57556a2ddb7d6ada67e52244cd1dbbac6806e8c7db647778b7775c39c5a9a568",
+    "documents/02_Requirements.docx": "55c4798625a01cf1f9ed2f99235d968ae29a55d5604dd4d83d58e3e93ef678d1",
+    "documents/02_Requirements.pdf": "e726622efc6c5183b56189e542ebc83b0f3a3744dff5b2b7610cda8694c993e2",
+    "documents/03_Adaptation.docx": "e0d62698b9b6a68b060efdddd5626e353846e84dce5977e4c7a6974efb8ba983",
+    "documents/03_Adaptation.pdf": "31f38e4201cd87083761a66ea22b70cd435acc1b09619048cf3fb78509269bdc",
     "electronic/README.txt": "c8223a6c4bbe7b8f25cdd3857500a52efce72bffd45a93d7e0fc65e4c8867c23",
+    "electronic/door-widths/comparison.json": "57ca3c39adbc6ed1491706b594a19102a4d737f89d6cc1d0016535d0fdd37e67",
+    "electronic/door-widths/door.ifc": "d499a870993b42267c9384150971890f7df41bcfbe747216572c4061bb753e18",
+    "electronic/door-widths/schedule-row.json": "b920b3dccb2d785cade52d8c50d58a20fceb2108db3a537762c812ce960408fa",
     "electronic/ids/ar-pilot.ids": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
     "electronic/ids/core.ids": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
     "electronic/ontology/example.ttl": "9fe3df64de91be1228f188502d32550c19fead813cb181316df8bb9c445db2c3",
@@ -63,50 +106,17 @@
     "electronic/walkthrough/01/classification.json": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
     "electronic/walkthrough/01/delivery.json": "2f1e8d38c4c524da99ed298b7b52146bf9246d96d7f4a50150c38080507b564d",
     "electronic/walkthrough/01/pass.ifc": "7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2",
-    "electronic/walkthrough/01/result.bcf": "375ba5e0644e243bc34139c481820db246fdbabdd5895ca62753e92fa83cce7b",
-    "electronic/walkthrough/01/result.json": "30fda528a5afd86b94e2a78667d45a9886fea45b11fe41dfa1f69feece2c2911",
-    "electronic/walkthrough/01/result.ttl": "5da418f06a21257d871fd4d5af83ba49962591a6ceb8a76f6cf89426b227dd94",
+    "electronic/walkthrough/01/result.bcf": "fd3e659fcae0f013ac446c7b5e53ba62325bfa1039ed3d724cc5bd76a6603bcb",
+    "electronic/walkthrough/01/result.json": "ad9825bd21c601ccc1a13488a642c80bb9149498ce375098acbee6fb684d916c",
+    "electronic/walkthrough/01/result.ttl": "d38f63f2025d1cffd4e1df664222418223de8c170e04826fcd20db590cc138e7",
     "electronic/walkthrough/02/ar-schedule.csv": "69ec969ae5fc9ddec45f13cc2244c28594312e740095d29d0c681276a4d1fefc",
     "electronic/walkthrough/02/authoring-record.json": "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601",
     "electronic/walkthrough/02/classification.json": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
     "electronic/walkthrough/02/delivery.json": "721011ddc947c68c4d07bf14568102445017f96966d142a5d88203d1d3fa5c25",
     "electronic/walkthrough/02/pass.ifc": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
-    "electronic/walkthrough/02/result.bcf": "65d5748b6aedecd6f72aed72091c32d7a170fac1c3345ae6e2fa09bd97172b39",
-    "electronic/walkthrough/02/result.json": "01db44f7b25acec08babd3ba7e3cfd633f66e96150de179b634657c09115b054",
-    "electronic/walkthrough/02/result.ttl": "9e79389207266214c5152ee88da0caa1b25f31f90f1883da5645760a069e0055",
+    "electronic/walkthrough/02/result.bcf": "6cb587f095a659d1813e81c23868a12f37e7c4bc8b2f5f01b63f27700348441d",
+    "electronic/walkthrough/02/result.json": "31bb986df552e7ce8b5c816172e8f567a1eeb2fea86e59082326f4b2d7eb92fd",
+    "electronic/walkthrough/02/result.ttl": "a90429896ad220bd2356c780d1df0af73a08c5ec711dafb68497fee0954062b2",
     "electronic/walkthrough/case.json": "9e31553247d7e9dabc464b0fc21af865c09ec910c96c1245362f1a02c32fab4c"
-  },
-  "validation": {
-    "profile_tests_passed": 48,
-    "profile_evidence_date": "2026-12-02",
-    "visual_review": {
-      "publication_revision": "0.2.1-doc.2",
-      "timestamp": "2026-12-10T08:04:24.373379+00:00",
-      "status": "selected_pages_reviewed",
-      "full_visual_review": false,
-      "reviewed_pages": {
-        "01_Guide": [
-          1,
-          2,
-          17
-        ],
-        "02_Requirements": [
-          1,
-          2,
-          25
-        ],
-        "03_Adaptation": [
-          1,
-          2,
-          8
-        ]
-      },
-      "note": "Просмотрены титулы, оглавления и последние страницы трех документов: 9 из 50 страниц. Проверены новые название и дата, состав электронных приложений и библиографическая ссылка. Обрезаний на выбранных страницах не обнаружено; полная корректура не заявляется.",
-      "pdf_hashes": {
-        "01_Guide": "9f6606ea79b01663803e69f6e9174790d1ec70a791ede9e44fb859c53143f7e2",
-        "02_Requirements": "c15b7c933a888980dadd1908e947164c28696bdc83a03c93327fd275ae860aa5",
-        "03_Adaptation": "d54fc86bbcea401ed0b227b30a63e838f3d28bda4f9289cfa2db91482652259c"
-      }
-    }
   }
 }
