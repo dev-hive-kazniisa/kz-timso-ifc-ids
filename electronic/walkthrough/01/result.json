@@ -6,8 +6,8 @@
     "core",
     "semantic"
   ],
-  "run_id": "b8febff0-8afc-4a08-a31b-cdae2b95b2a1",
-  "timestamp_utc": "2026-12-11T06:46:34.328037+00:00",
+  "run_id": "02d146c6-33b3-4de6-b81b-43bc340039c5",
+  "timestamp_utc": "2026-12-11T11:54:41.556375+00:00",
   "container": "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/01/pass.ifc",
   "container_sha256": "7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2",
   "ifc_schema": "IFC4",
@@ -22,7 +22,7 @@
     "rdflib": "7.6.0"
   },
   "build": {
-    "id": "sha256:0f418b4889ff50ae549cc296b407aff859f7ac65279999166266b4ee4f7bfbd6",
+    "id": "sha256:fdd74399e619da1fac16a682dd077529af58e84cbb063cb3f8de7fd83959a317",
     "files": {
       "data/adaptation-decisions.json": "e339339756959d67b18833c99a3a8fede69d24b9e3b8b9dfc11a007b452cf3c0",
       "data/delivery-manifest.example.json": "0882e886e5f47568d731e49fffd33ab3d8890445a0d4f6a78223c26975eb4081",
@@ -30,24 +30,25 @@
       "data/properties.json": "fcf6faac0c819856e8813fffda52a5ec5c09dcb6c72771a6e105fc01566a3f96",
       "data/requirements.json": "5941a0cf4d2c932071c865166c001f6134eea35383d2005fd83498080ccd20ed",
       "data/semantic-crosswalk.json": "b97e44686279bff444fb8372204b52f30caf7d97a508011935cc695f08ce63b1",
-      "data/source-matrix.json": "98b9c08abec3e241b177c4e6822eba141c5792f2bde52d5ea45da5781c498d85",
+      "data/source-matrix.json": "7267ba6647b8a918efe986c328bae5f41097709e82da7922245360dcf2200490",
       "ids/ar-pilot.ids": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
       "ids/core.ids": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
       "ontology/example.ttl": "9fe3df64de91be1228f188502d32550c19fead813cb181316df8bb9c445db2c3",
-      "ontology/requirements.ttl": "99bb8fbe59c4e3a348f6156203bbf1d3d4b2961deeb2f6c0c9753e70a1e113ee",
+      "ontology/requirements.ttl": "0b122a96e38bb3add28fe0bca82d96983fb2e83bb425d6d891f9a7a80424b050",
       "ontology/timso.ttl": "2276659cc2384d4e98c19819e14127cda7dca358c98e42cd7d53432822d4cc47",
       "requirements.lock.txt": "0d233ca9ae9bcc4decc1069ad5c52ea0a58ba719a7ff3e1ef0bae0298fd7be50",
       "requirements.txt": "dbccb2a22e2fc56d276353c5a5bad23153d90f716d5e178409b4869e08ee0b29",
       "scripts/build.py": "69b8df747b3e6d3ddfa43be208c4f4be7093dcf3e931cfc33686ea71ffcc5627",
       "scripts/check_door_widths.py": "88d5112359891b1acad842024724570fc9ff2fb38743e41fd746909787b68ebf",
-      "scripts/check_package.py": "1a6ba33515e6f86640a02aeb1428174574d9845f170cb91d66a6566266bfd072",
+      "scripts/check_package.py": "c78ff7164c192a425580e2c80f840098f025fc2affef6bcdc47d0c32c3328423",
+      "scripts/check_space_schedule.py": "636466f03f4721d183b5b0411e78511f6433640cdfc0051fd2fe30b385e6e7e9",
       "scripts/contract.py": "4c4d2cf4c92c421dded8bad471a9c785a4c0ed62f0d9cf3262ccd37b4175cc42",
       "scripts/create_fixtures.py": "0e5417b0fa77f018739770366d45ea5c9f55fa6ca516249fb88f04e087992835",
       "scripts/length_units.py": "d5068a4bd20adcb3dd35e7adf6468292222b262267649a6f231e92b5be7984ce",
-      "scripts/project_paths.py": "5d23cb1ddf1c72c01eb14bfdee123342877053ed25e45e60d5ce1db7f1f72736",
+      "scripts/project_paths.py": "84c8ba7ba18546f7b53cedd0b9edec14e1575f5ccb2707598c76535f4ec58a0e",
       "scripts/reporting.py": "eac400eb25ff3de2cf26c3d230d18753efb759b16ee9cf114486fb577777ac9f",
       "scripts/semantic.py": "7993960dcbfc61a699c08355a68bfe66d62759add2609e63cab30a9521fcacf8",
-      "scripts/source_matrix.py": "e1e86cb596f8d9bb5328e5e1cdb1ce3e6330618c2982a6bb80598d591803cf83",
+      "scripts/source_matrix.py": "8cd30122f3b3e44c665ea1d28da3f6624b2ea6900dff5240dbe440a70fe66cd2",
       "scripts/validate_ifc.py": "5efab6b7222873c263edef8cc800147fa8e0804166b56c9ac3ca4dd960760cd7",
       "vendor/bcf-2.1/markup.xsd": "15e9af22065870d93ad45431147748adc5b32ef830d6dfe7b4eb10cf5e6c4441",
       "vendor/bcf-2.1/project.xsd": "a1b45e394cadf076209f22ec9f2225039932f580a50cd898c14c4cb9b1c9d5d2",
@@ -347,7 +348,7 @@
   "acceptance": false,
   "decision": "Technical checks only; national class semantics, design safety and human acceptance remain outside this result.",
   "artifacts": {
-    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/01/result.ttl": "b9cf37c44a38ea5318f91e8f7ca482816f9e707b20a1fd9e5f94a1b45e22c353",
-    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/01/result.bcf": "fd3e659fcae0f013ac446c7b5e53ba62325bfa1039ed3d724cc5bd76a6603bcb"
+    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/01/result.ttl": "acc845e1c0584ed09aecfec06ad372fc131f60cc8be6ac7355faf2a6e8e8d8ce",
+    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/01/result.bcf": "e1ca7892f07798dbe11838784c36cc573c9dc94084ba359211deb0d61d642334"
   }
 }

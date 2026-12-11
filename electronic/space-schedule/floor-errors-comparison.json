@@ -1,0 +1,42 @@
+{
+  "schedule_revision": "01",
+  "expected_spaces": 4,
+  "exported_spaces": 3,
+  "findings": [
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB001",
+      "issue": "number",
+      "expected": "101",
+      "actual": null
+    },
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB002",
+      "issue": "classification",
+      "expected": [
+        "DAB"
+      ],
+      "actual": [],
+      "assignments": []
+    },
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB003",
+      "issue": "classification",
+      "expected": [
+        "BAA"
+      ],
+      "actual": [],
+      "assignments": [
+        [
+          "DEMO - local codes",
+          "Project",
+          "01",
+          "BAA"
+        ]
+      ]
+    },
+    {
+      "global_id": "1ZCzWaZTb5rPfB1yvEB004",
+      "issue": "missing_space"
+    }
+  ]
+}
