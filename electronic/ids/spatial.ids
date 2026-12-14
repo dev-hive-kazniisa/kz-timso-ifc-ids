@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>KZ TIMSO spatial — проект</title>
+        <version>0.3.1</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-14</date>
+        <purpose>Проверка данных перед передачей</purpose>
+        <milestone>Передача на проверку</milestone>
+    </info>
+    <specifications>
+        <specification name="Участок должен иметь пространственный адрес в формате профиля spatial, например ++1." ifcVersion="IFC4" identifier="KZ-LOC-001" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSITE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_TIMSO_ReferenceDesignation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>SiteOfInstallation</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[+][+][1-9][0-9]*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Здание должно иметь пространственный адрес в формате профиля spatial, например ++1.1." ifcVersion="IFC4" identifier="KZ-LOC-002" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCBUILDING</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_TIMSO_ReferenceDesignation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>SiteOfInstallation</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[+][+][1-9][0-9]*[.][1-9][0-9]*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Этаж должен иметь пространственный адрес в формате профиля spatial, например ++1.1.1." ifcVersion="IFC4" identifier="KZ-LOC-003" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCBUILDINGSTOREY</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_TIMSO_ReferenceDesignation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>SiteOfInstallation</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[+][+][1-9][0-9]*[.][1-9][0-9]*[.][1-9][0-9]*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Помещение должно иметь пространственный адрес в формате профиля spatial, например ++1.1.1.DAB102." ifcVersion="IFC4" identifier="KZ-LOC-004" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_TIMSO_ReferenceDesignation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>SiteOfInstallation</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[+][+][1-9][0-9]*[.][1-9][0-9]*[.][1-9][0-9]*[.][A-HJ-NP-Z]{3}[1-9][0-9]*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Для IFCBUILDING в цепочке IfcRelAggregates должен присутствовать IFCSITE." ifcVersion="IFC4" identifier="KZ-LOC-005" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCBUILDING</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <partOf relation="IFCRELAGGREGATES" cardinality="required">
+                    <entity>
+                        <name>
+                            <simpleValue>IFCSITE</simpleValue>
+                        </name>
+                    </entity>
+                </partOf>
+            </requirements>
+        </specification>
+        <specification name="Для IFCBUILDINGSTOREY в цепочке IfcRelAggregates должен присутствовать IFCBUILDING." ifcVersion="IFC4" identifier="KZ-LOC-006" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCBUILDINGSTOREY</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <partOf relation="IFCRELAGGREGATES" cardinality="required">
+                    <entity>
+                        <name>
+                            <simpleValue>IFCBUILDING</simpleValue>
+                        </name>
+                    </entity>
+                </partOf>
+            </requirements>
+        </specification>
+        <specification name="Для IFCSPACE в цепочке IfcRelAggregates должен присутствовать IFCBUILDINGSTOREY." ifcVersion="IFC4" identifier="KZ-LOC-007" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <partOf relation="IFCRELAGGREGATES" cardinality="required">
+                    <entity>
+                        <name>
+                            <simpleValue>IFCBUILDINGSTOREY</simpleValue>
+                        </name>
+                    </entity>
+                </partOf>
+            </requirements>
+        </specification>
+        <specification name="Помещение должно иметь трёхбуквенный код в системе IEC 81346-2, Table 4." ifcVersion="IFC4" identifier="KZ-LOC-008" description="ТКН: B2D2(3), B2D3(2), B2D3(3), B2D3(4), B2D16" instructions="Источник, редакцию и согласованность с адресом проверяют дополнительно.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[A-HJ-NP-Z]{3}" />
+                        </xs:restriction>
+                    </value>
+                    <system>
+                        <simpleValue>IEC 81346-2, Table 4</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Строительный элемент должен быть связан с этажом через IfcRelContainedInSpatialStructure." ifcVersion="IFC4" identifier="KZ-LOC-009" description="ТКН: B2D3(2), B2D3(3), B2D16" instructions="Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCBEAM" />
+                            <xs:enumeration value="IFCBEAMSTANDARDCASE" />
+                            <xs:enumeration value="IFCBUILDINGELEMENTPROXY" />
+                            <xs:enumeration value="IFCCHIMNEY" />
+                            <xs:enumeration value="IFCCOLUMN" />
+                            <xs:enumeration value="IFCCOLUMNSTANDARDCASE" />
+                            <xs:enumeration value="IFCCOVERING" />
+                            <xs:enumeration value="IFCCURTAINWALL" />
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                            <xs:enumeration value="IFCFOOTING" />
+                            <xs:enumeration value="IFCMEMBER" />
+                            <xs:enumeration value="IFCMEMBERSTANDARDCASE" />
+                            <xs:enumeration value="IFCPILE" />
+                            <xs:enumeration value="IFCPLATE" />
+                            <xs:enumeration value="IFCPLATESTANDARDCASE" />
+                            <xs:enumeration value="IFCRAILING" />
+                            <xs:enumeration value="IFCRAMP" />
+                            <xs:enumeration value="IFCRAMPFLIGHT" />
+                            <xs:enumeration value="IFCROOF" />
+                            <xs:enumeration value="IFCSHADINGDEVICE" />
+                            <xs:enumeration value="IFCSLAB" />
+                            <xs:enumeration value="IFCSLABELEMENTEDCASE" />
+                            <xs:enumeration value="IFCSLABSTANDARDCASE" />
+                            <xs:enumeration value="IFCSTAIR" />
+                            <xs:enumeration value="IFCSTAIRFLIGHT" />
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                            <xs:enumeration value="IFCWINDOW" />
+                            <xs:enumeration value="IFCWINDOWSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" cardinality="required">
+                    <entity>
+                        <name>
+                            <simpleValue>IFCBUILDINGSTOREY</simpleValue>
+                        </name>
+                    </entity>
+                </partOf>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

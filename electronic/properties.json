@@ -103,5 +103,20 @@
     "dynamic_parameters": [],
     "ifc_path": "IfcRoot.GlobalId",
     "definition_source": "buildingSMART IFC4 ADD2 TC1 IfcRoot"
+  },
+  {
+    "id": "urn:kz-timso:property:SiteOfInstallation",
+    "local_name": "SiteOfInstallation",
+    "label_ru": "Пространственный адрес объекта",
+    "definition_ru": "Путь от участка до объекта в структуре местоположения. В профиле spatial используются префикс ++ и точка между уровнями. Последний сегмент помещения объединяет класс и номер.",
+    "version": "0.3.0",
+    "ifc_data_type": "IfcIdentifier",
+    "physical_quantity": "not-applicable",
+    "dimension": "not-applicable",
+    "unit": null,
+    "dynamic": false,
+    "dynamic_parameters": [],
+    "ifc_path": "KZ_TIMSO_ReferenceDesignation.SiteOfInstallation",
+    "definition_source": "ISO 81346-12:2018, 5.5.3, таблица 5. Имя поля и форма записи приняты в пилоте."
   }
 ]

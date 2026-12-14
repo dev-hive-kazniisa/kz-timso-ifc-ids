@@ -113,6 +113,46 @@
     kz:method "IDS" ;
     kz:verifies kz:KZ-IDS-008 .
 
+<urn:kz-timso:check:KZ-LOC-001> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-001 .
+
+<urn:kz-timso:check:KZ-LOC-002> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-002 .
+
+<urn:kz-timso:check:KZ-LOC-003> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-003 .
+
+<urn:kz-timso:check:KZ-LOC-004> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-004 .
+
+<urn:kz-timso:check:KZ-LOC-005> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-005 .
+
+<urn:kz-timso:check:KZ-LOC-006> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-006 .
+
+<urn:kz-timso:check:KZ-LOC-007> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-007 .
+
+<urn:kz-timso:check:KZ-LOC-008> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-008 .
+
+<urn:kz-timso:check:KZ-LOC-009> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-LOC-009 .
+
+<urn:kz-timso:check:KZ-LOC-010> a kz:CheckRule ;
+    kz:method "python:spatial" ;
+    kz:verifies kz:KZ-LOC-010 .
+
 <urn:kz-timso:check:KZ-SEM-001> a kz:CheckRule ;
     kz:method "python:semantic" ;
     kz:verifies kz:KZ-SEM-001 .
@@ -449,6 +489,134 @@ kz:KZ-IDS-008 a kz:Requirement ;
     kz:revision "0.2.1" ;
     kz:verificationStatus "implemented" .
 
+kz:KZ-LOC-001 a kz:Requirement ;
+    rdfs:label "Участок должен иметь пространственный адрес в формате профиля spatial, например ++1."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCSITE" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:SiteOfInstallation> ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-002 a kz:Requirement ;
+    rdfs:label "Здание должно иметь пространственный адрес в формате профиля spatial, например ++1.1."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCBUILDING" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:SiteOfInstallation> ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-003 a kz:Requirement ;
+    rdfs:label "Этаж должен иметь пространственный адрес в формате профиля spatial, например ++1.1.1."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCBUILDINGSTOREY" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:SiteOfInstallation> ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-004 a kz:Requirement ;
+    rdfs:label "Помещение должно иметь пространственный адрес в формате профиля spatial, например ++1.1.1.DAB102."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:SiteOfInstallation> ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-005 a kz:Requirement ;
+    rdfs:label "Для IFCBUILDING в цепочке IfcRelAggregates должен присутствовать IFCSITE."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCBUILDING" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-006 a kz:Requirement ;
+    rdfs:label "Для IFCBUILDINGSTOREY в цепочке IfcRelAggregates должен присутствовать IFCBUILDING."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCBUILDINGSTOREY" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-007 a kz:Requirement ;
+    rdfs:label "Для IFCSPACE в цепочке IfcRelAggregates должен присутствовать IFCBUILDINGSTOREY."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-008 a kz:Requirement ;
+    rdfs:label "Помещение должно иметь трёхбуквенный код в системе IEC 81346-2, Table 4."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D2(3)>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:revision "0.3.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-009 a kz:Requirement ;
+    rdfs:label "Строительный элемент должен быть связан с этажом через IfcRelContainedInSpatialStructure."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)> ;
+    kz:ifcApplicability "IFCBUILDINGELEMENT" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:revision "0.3.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-LOC-010 a kz:Requirement ;
+    rdfs:label "Пространственный адрес должен совпадать с путём в манифесте, классом и номером помещения. Родитель узла и этаж строительного элемента должны соответствовать согласованным GlobalId."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D2(3)>,
+        <urn:kz-timso:tkn:B2D3(2)>,
+        <urn:kz-timso:tkn:B2D3(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IfcSite, IfcBuilding, IfcBuildingStorey, IfcSpace, IfcBuildingElement" ;
+    kz:milestone "Предварительная проверка АР"@ru ;
+    kz:purpose "Сверка пространственного адреса при передаче здания с помещениями"@ru ;
+    kz:revision "0.3.1" ;
+    kz:verificationStatus "implemented" .
+
 kz:KZ-SEM-001 a kz:Requirement ;
     rdfs:label "Реестр передачи должен однозначно связывать проверяемый файл с ревизией контейнера и исходными материалами."@ru ;
     kz:concerns kz:ContainerRevision ;
@@ -457,7 +625,7 @@ kz:KZ-SEM-001 a kz:Requirement ;
     kz:ifcApplicability "IFC и связанный реестр передачи" ;
     kz:milestone "Передача на проверку"@ru ;
     kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
-    kz:revision "0.2.1" ;
+    kz:revision "0.3.1" ;
     kz:verificationStatus "implemented" .
 
 kz:KZ-SEM-002 a kz:Requirement ;
@@ -470,7 +638,7 @@ kz:KZ-SEM-002 a kz:Requirement ;
     kz:ifcApplicability "IFC и связанный реестр передачи" ;
     kz:milestone "Передача на проверку"@ru ;
     kz:purpose "Сопоставление объектов и ведомости АР по идентификаторам, классификации и аспектным структурам"@ru ;
-    kz:revision "0.2.1" ;
+    kz:revision "0.3.1" ;
     kz:verificationStatus "implemented" .
 
 kz:KZ-SEM-003 a kz:Requirement ;
@@ -579,6 +747,17 @@ kz:OverallWidth kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
     kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
     kz:unitPolicy "not-applicable" .
 
+<urn:kz-timso:property:SiteOfInstallation> a kz:PropertyDefinition ;
+    rdfs:label "Пространственный адрес объекта"@ru ;
+    rdfs:comment "Путь от участка до объекта в структуре местоположения. В профиле spatial используются префикс ++ и точка между уровнями. Последний сегмент помещения объединяет класс и номер."@ru ;
+    kz:dataType "IfcIdentifier" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_TIMSO_ReferenceDesignation.SiteOfInstallation" ;
+    kz:revision "0.3.0" ;
+    kz:source "ISO 81346-12:2018, 5.5.3, таблица 5. Имя поля и форма записи приняты в пилоте." ;
+    kz:unitPolicy "not-applicable" .
+
 kz:ReferenceDesignation kz:dictionaryEntry <urn:kz-timso:property:PrimaryDesignation>,
+        <urn:kz-timso:property:SiteOfInstallation>,
         <urn:kz-timso:property:StructureId> .
 

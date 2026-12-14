@@ -1,0 +1,526 @@
+{
+  "run_id": "948b8d0e-60a6-4ed6-959e-34e79b31ad1a",
+  "container_sha256": "35bd841dadae59b76620a2d153991ed6f7f60a01df7b3871c43ddbcdb2642b02",
+  "manifest_sha256": "d5c276dc3d365d113b00966137bd469f83742bf76a617ff86d7d761b8cea3806",
+  "revision": "0.3.1",
+  "tool_versions": {
+    "ifcopenshell": "0.9.0.post1",
+    "ifctester": "0.9.0",
+    "xmlschema": "4.3.2",
+    "rdflib": "7.6.0"
+  },
+  "results": [
+    {
+      "rule_id": "KZ-LOC-001",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-002",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-003",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-004",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-005",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-006",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-007",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-008",
+      "rule_revision": "0.3.1",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-009",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 26,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_version": "1.0",
+      "specification_version": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-010",
+      "status": "FAIL",
+      "findings": [
+        {
+          "global_id": "1tksEm7r55yRF_02TVf4lx",
+          "issue": "parent",
+          "expected": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ],
+          "actual": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "2xDzwkU9D6rvO7Oi4YhNtZ",
+          "issue": "address",
+          "expected": "++1.1.1.DAB102",
+          "actual": "++1.1.2.DAB102"
+        },
+        {
+          "global_id": "38EQdbnc90KAUWbrRse39Q",
+          "issue": "address",
+          "expected": "++1.1.2.BAA201",
+          "actual": "++1.1.2.DAB201"
+        },
+        {
+          "global_id": "0JkvUcf6XBQPmtk0DoXHDP",
+          "issue": "address",
+          "expected": "++1.1.2.BAA202",
+          "actual": "++1.1.2.DAB201"
+        },
+        {
+          "issue": "duplicate_address",
+          "address": "++1.1.2.DAB201",
+          "global_ids": [
+            "0JkvUcf6XBQPmtk0DoXHDP",
+            "38EQdbnc90KAUWbrRse39Q"
+          ]
+        },
+        {
+          "global_id": "32phWYHYb2I92HAjyKCRMs",
+          "issue": "element_storey",
+          "expected": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ],
+          "actual": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        }
+      ],
+      "checked_count": 34,
+      "addresses": [
+        {
+          "global_id": "2tLL$fC_z8xQMvl6lqpxtw",
+          "entity": "IfcSite",
+          "name": "Участок",
+          "expected": "++1",
+          "actual": "++1",
+          "expected_parents": [
+            "3qm76vpTf9g82abhe5kFQW"
+          ],
+          "parents": [
+            "3qm76vpTf9g82abhe5kFQW"
+          ]
+        },
+        {
+          "global_id": "1t3EbtQKX8UOh26oNd4hh0",
+          "entity": "IfcBuilding",
+          "name": "Офис",
+          "expected": "++1.1",
+          "actual": "++1.1",
+          "expected_parents": [
+            "2tLL$fC_z8xQMvl6lqpxtw"
+          ],
+          "parents": [
+            "2tLL$fC_z8xQMvl6lqpxtw"
+          ]
+        },
+        {
+          "global_id": "38jTghjZzAsBLDgxL32GMr",
+          "entity": "IfcBuildingStorey",
+          "name": "Этаж 1",
+          "expected": "++1.1.1",
+          "actual": "++1.1.1",
+          "expected_parents": [
+            "1t3EbtQKX8UOh26oNd4hh0"
+          ],
+          "parents": [
+            "1t3EbtQKX8UOh26oNd4hh0"
+          ]
+        },
+        {
+          "global_id": "0cGcy6T8z7WuAmNepYhFkA",
+          "entity": "IfcBuildingStorey",
+          "name": "Этаж 2",
+          "expected": "++1.1.2",
+          "actual": "++1.1.2",
+          "expected_parents": [
+            "1t3EbtQKX8UOh26oNd4hh0"
+          ],
+          "parents": [
+            "1t3EbtQKX8UOh26oNd4hh0"
+          ]
+        },
+        {
+          "global_id": "1tksEm7r55yRF_02TVf4lx",
+          "entity": "IfcSpace",
+          "name": "101",
+          "expected": "++1.1.1.BAA101",
+          "actual": "++1.1.1.BAA101",
+          "expected_parents": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ],
+          "parents": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ],
+          "codes": [
+            "BAA"
+          ],
+          "expected_class": "BAA"
+        },
+        {
+          "global_id": "2xDzwkU9D6rvO7Oi4YhNtZ",
+          "entity": "IfcSpace",
+          "name": "102",
+          "expected": "++1.1.1.DAB102",
+          "actual": "++1.1.2.DAB102",
+          "expected_parents": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ],
+          "parents": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ],
+          "codes": [
+            "DAB"
+          ],
+          "expected_class": "DAB"
+        },
+        {
+          "global_id": "38EQdbnc90KAUWbrRse39Q",
+          "entity": "IfcSpace",
+          "name": "201",
+          "expected": "++1.1.2.BAA201",
+          "actual": "++1.1.2.DAB201",
+          "expected_parents": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ],
+          "parents": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ],
+          "codes": [
+            "BAA"
+          ],
+          "expected_class": "BAA"
+        },
+        {
+          "global_id": "0JkvUcf6XBQPmtk0DoXHDP",
+          "entity": "IfcSpace",
+          "name": "202",
+          "expected": "++1.1.2.BAA202",
+          "actual": "++1.1.2.DAB201",
+          "expected_parents": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ],
+          "parents": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ],
+          "codes": [
+            "BAA"
+          ],
+          "expected_class": "BAA"
+        }
+      ],
+      "elements": [
+        {
+          "global_id": "32phWYHYb2I92HAjyKCRMs",
+          "entity": "IfcDoor",
+          "name": "Д-101",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "2EEnFYUf90U8PNhliklPYc",
+          "entity": "IfcDoor",
+          "name": "Д-102",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "2v1xEZUML56Prlq61Bz$mr",
+          "entity": "IfcDoor",
+          "name": "Д-201",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "0s187H6H12cvwdHxUzYDs7",
+          "entity": "IfcDoor",
+          "name": "Д-202",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "1zxMZx1BbB$vsMa1wPUZ5R",
+          "entity": "IfcSlab",
+          "name": "Плита 1",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "1u4rvWgsb879wT7nLGUFPa",
+          "entity": "IfcSlab",
+          "name": "Плита 2",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "2ogNALP0v4H8ZfYeV1ntDw",
+          "entity": "IfcSlab",
+          "name": "Покрытие",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "1EGROD1wrAbBED4wVL0$XI",
+          "entity": "IfcStairFlight",
+          "name": "Наружный марш",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "027W2do8TEleyFJOnhe_mW",
+          "entity": "IfcWall",
+          "name": "Стена 1-0",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "2mdC$cIIb55vWKlXk0XvZx",
+          "entity": "IfcWall",
+          "name": "Стена 1-1",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "3U5fCeDar5YxOCNO0RWRt4",
+          "entity": "IfcWall",
+          "name": "Стена 1-2",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "2$FJ7S65z39ObrhUIJFsIr",
+          "entity": "IfcWall",
+          "name": "Фасад 101",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "38VVlzuy5ELv7ehUx1UIA9",
+          "entity": "IfcWall",
+          "name": "Тыльная стена 101",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "0anhOX3l1B3R7NbZbMPVjd",
+          "entity": "IfcWall",
+          "name": "Фасад 102",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "2VqU8sd8zElANdcwqgxGc$",
+          "entity": "IfcWall",
+          "name": "Тыльная стена 102",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "3THtqH7$92LhIXKCj33K03",
+          "entity": "IfcWall",
+          "name": "Стена 2-0",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "1sscelJqv3ZvBHr0VMQJVQ",
+          "entity": "IfcWall",
+          "name": "Стена 2-1",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "0YSTfq4IHBuveo0FilBpM0",
+          "entity": "IfcWall",
+          "name": "Стена 2-2",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "3xXDvEdqbAhu_bdOMogucI",
+          "entity": "IfcWall",
+          "name": "Фасад 201",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "2hqFIzA7D0bBWUUE0XtPQi",
+          "entity": "IfcWall",
+          "name": "Тыльная стена 201",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "04VCpC7uD2nPJ0O6T38zEh",
+          "entity": "IfcWall",
+          "name": "Фасад 202",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "3qU7978Pn3Au6MvzfAjkqJ",
+          "entity": "IfcWall",
+          "name": "Тыльная стена 202",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "3peTFO1694QPfVuM$PaSdn",
+          "entity": "IfcWindow",
+          "name": "О-101",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "0$KP1LyQDD$hIQvh5fd6ei",
+          "entity": "IfcWindow",
+          "name": "О-102",
+          "expected_storey": "38jTghjZzAsBLDgxL32GMr",
+          "storeys": [
+            "38jTghjZzAsBLDgxL32GMr"
+          ]
+        },
+        {
+          "global_id": "2kPgugtY5DNwqi5ukQ_Bvt",
+          "entity": "IfcWindow",
+          "name": "О-201",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        },
+        {
+          "global_id": "0RRuL2FgjBZxobDDTh8Fo$",
+          "entity": "IfcWindow",
+          "name": "О-202",
+          "expected_storey": "0cGcy6T8z7WuAmNepYhFkA",
+          "storeys": [
+            "0cGcy6T8z7WuAmNepYhFkA"
+          ]
+        }
+      ],
+      "rule_revision": "0.3.1"
+    }
+  ],
+  "acceptance": false
+}

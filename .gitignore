@@ -12,6 +12,8 @@
 /electronic/ontology/*
 !/electronic/space-schedule/
 /electronic/space-schedule/*
+!/electronic/spatial/
+/electronic/spatial/*
 !/electronic/walkthrough/
 /electronic/walkthrough/*
 !/electronic/walkthrough/01/
@@ -31,6 +33,7 @@
 !/electronic/door-widths/schedule-row.json
 !/electronic/ids/ar-pilot.ids
 !/electronic/ids/core.ids
+!/electronic/ids/spatial.ids
 !/electronic/ontology/example.ttl
 !/electronic/ontology/requirements.ttl
 !/electronic/ontology/timso.ttl
@@ -41,6 +44,20 @@
 !/electronic/space-schedule/floor-errors.ifc
 !/electronic/space-schedule/floor.ifc
 !/electronic/space-schedule/schedule.json
+!/electronic/spatial/graph-errors-result.json
+!/electronic/spatial/graph-errors.ifc
+!/electronic/spatial/graph-errors.json
+!/electronic/spatial/ids-errors-result.json
+!/electronic/spatial/ids-errors.ifc
+!/electronic/spatial/ids-errors.json
+!/electronic/spatial/index.html
+!/electronic/spatial/schedule.json
+!/electronic/spatial/source.json
+!/electronic/spatial/table-3.json
+!/electronic/spatial/table-4.json
+!/electronic/spatial/valid-result.json
+!/electronic/spatial/valid.ifc
+!/electronic/spatial/valid.json
 !/electronic/walkthrough/01/ar-schedule.csv
 !/electronic/walkthrough/01/authoring-record.json
 !/electronic/walkthrough/01/classification.json
@@ -60,4 +77,4 @@
 !/electronic/walkthrough/case.json
 !/.gitignore
 !/release-manifest.json
-!/KZ_TIMSO_0.2.1-doc.4.zip
+!/KZ_TIMSO_0.3.1-doc.1.zip
