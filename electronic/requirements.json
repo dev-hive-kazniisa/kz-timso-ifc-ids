@@ -1,6 +1,6 @@
 {
   "id": "KZ-TIMSO-EXPERTISE",
-  "version": "0.2.1",
+  "version": "0.3.1",
   "status": "draft-pilot",
   "ids_version": "1.0",
   "ifc_schema": "IFC4",
@@ -663,7 +663,7 @@
     },
     {
       "id": "KZ-SEM-001",
-      "revision": "0.2.1",
+      "revision": "0.3.1",
       "text": "Реестр передачи должен однозначно связывать проверяемый файл с ревизией контейнера и исходными материалами.",
       "tkn": [
         "D4D25",
@@ -684,7 +684,7 @@
     },
     {
       "id": "KZ-SEM-002",
-      "revision": "0.2.1",
+      "revision": "0.3.1",
       "text": "Классификация объекта должна принадлежать выбранной в реестре передачи таблице и допустимой области IFC-сущностей.",
       "tkn": [
         "B2D2",
@@ -766,6 +766,276 @@
       "facet": null,
       "limit": "Проверка относительно выбранных таблиц и ограниченной грамматики проекта; не подтверждает достоверность источника, национальный статус или правильность проектного решения.",
       "rationale": "Замыкает техническую прослеживаемость на выбранной задаче."
+    },
+    {
+      "id": "KZ-LOC-001",
+      "revision": "0.3.0",
+      "text": "Участок должен иметь пространственный адрес в формате профиля spatial, например ++1.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCSITE",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:SiteOfInstallation",
+        "value": {
+          "pattern": "[+][+][1-9][0-9]*"
+        }
+      },
+      "limit": "IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-002",
+      "revision": "0.3.0",
+      "text": "Здание должно иметь пространственный адрес в формате профиля spatial, например ++1.1.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCBUILDING",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:SiteOfInstallation",
+        "value": {
+          "pattern": "[+][+][1-9][0-9]*[.][1-9][0-9]*"
+        }
+      },
+      "limit": "IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-003",
+      "revision": "0.3.0",
+      "text": "Этаж должен иметь пространственный адрес в формате профиля spatial, например ++1.1.1.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCBUILDINGSTOREY",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:SiteOfInstallation",
+        "value": {
+          "pattern": "[+][+][1-9][0-9]*[.][1-9][0-9]*[.][1-9][0-9]*"
+        }
+      },
+      "limit": "IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-004",
+      "revision": "0.3.0",
+      "text": "Помещение должно иметь пространственный адрес в формате профиля spatial, например ++1.1.1.DAB102.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCSPACE",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:SiteOfInstallation",
+        "value": {
+          "pattern": "[+][+][1-9][0-9]*[.][1-9][0-9]*[.][1-9][0-9]*[.][A-HJ-NP-Z]{3}[1-9][0-9]*"
+        }
+      },
+      "limit": "IDS проверяет формат. Фактического родителя и уникальность адреса проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-005",
+      "revision": "0.3.0",
+      "text": "Для IFCBUILDING в цепочке IfcRelAggregates должен присутствовать IFCSITE.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCBUILDING",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "partOf",
+        "relation": "IFCRELAGGREGATES",
+        "entity": "IFCSITE"
+      },
+      "limit": "Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-006",
+      "revision": "0.3.0",
+      "text": "Для IFCBUILDINGSTOREY в цепочке IfcRelAggregates должен присутствовать IFCBUILDING.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCBUILDINGSTOREY",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "partOf",
+        "relation": "IFCRELAGGREGATES",
+        "entity": "IFCBUILDING"
+      },
+      "limit": "Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-007",
+      "revision": "0.3.0",
+      "text": "Для IFCSPACE в цепочке IfcRelAggregates должен присутствовать IFCBUILDINGSTOREY.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCSPACE",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "partOf",
+        "relation": "IFCRELAGGREGATES",
+        "entity": "IFCBUILDINGSTOREY"
+      },
+      "limit": "Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-008",
+      "revision": "0.3.1",
+      "text": "Помещение должно иметь трёхбуквенный код в системе IEC 81346-2, Table 4.",
+      "tkn": [
+        "B2D2(3)",
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D3(4)",
+        "B2D16"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCSPACE",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "IEC 81346-2, Table 4",
+        "value": {
+          "pattern": "[A-HJ-NP-Z]{3}"
+        }
+      },
+      "limit": "Источник, редакцию и согласованность с адресом проверяют дополнительно.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-LOC-009",
+      "revision": "0.3.0",
+      "text": "Строительный элемент должен быть связан с этажом через IfcRelContainedInSpatialStructure.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IFCBUILDINGELEMENT",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "partOf",
+        "relation": "IFCRELCONTAINEDINSPATIALSTRUCTURE",
+        "entity": "IFCBUILDINGSTOREY"
+      },
+      "limit": "Выбор конкретного родителя по GlobalId проверяет KZ-LOC-010.",
+      "rationale": "В учебной передаче элементы размещают непосредственно на этажах. Для вложенных сборок или размещения в помещениях нужны другие условия применимости."
+    },
+    {
+      "id": "KZ-LOC-010",
+      "revision": "0.3.1",
+      "text": "Пространственный адрес должен совпадать с путём в манифесте, классом и номером помещения. Родитель узла и этаж строительного элемента должны соответствовать согласованным GlobalId.",
+      "tkn": [
+        "B2D2(3)",
+        "B2D3(2)",
+        "B2D3(3)",
+        "B2D3(4)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "spatial",
+      "origin": "proposed-profile-choice",
+      "purpose": "Сверка пространственного адреса при передаче здания с помещениями",
+      "milestone": "Предварительная проверка АР",
+      "applicability": "IfcSite, IfcBuilding, IfcBuildingStorey, IfcSpace, IfcBuildingElement",
+      "min_occurs": 1,
+      "check": "python:spatial",
+      "status": "implemented",
+      "facet": null,
+      "limit": "Сверка требует проверенных манифеста, справочников, структуры и перечня объектов. Выбрано прямое включение. Номер помещения состоит из номера этажа и двух цифр от 01 до 99.",
+      "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
     }
   ]
 }

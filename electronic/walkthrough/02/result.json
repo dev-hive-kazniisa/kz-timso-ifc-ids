@@ -1,13 +1,13 @@
 {
   "profile": "KZ-TIMSO-EXPERTISE",
-  "revision": "0.2.1",
+  "revision": "0.3.1",
   "profiles": [
     "ar-pilot",
     "core",
     "semantic"
   ],
-  "run_id": "e48b9dc7-91b1-47bd-b28d-78de1c64e5fc",
-  "timestamp_utc": "2026-12-11T11:54:56.735719+00:00",
+  "run_id": "343ebc7d-4772-4e27-8582-f79b18856985",
+  "timestamp_utc": "2026-12-14T12:54:44.847156+00:00",
   "container": "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/pass.ifc",
   "container_sha256": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
   "ifc_schema": "IFC4",
@@ -22,34 +22,38 @@
     "rdflib": "7.6.0"
   },
   "build": {
-    "id": "sha256:fdd74399e619da1fac16a682dd077529af58e84cbb063cb3f8de7fd83959a317",
+    "id": "sha256:35a06420c54952c6b1894959f860243a61749c4d170cf4a02df00b9a5474b92d",
     "files": {
       "data/adaptation-decisions.json": "e339339756959d67b18833c99a3a8fede69d24b9e3b8b9dfc11a007b452cf3c0",
       "data/delivery-manifest.example.json": "0882e886e5f47568d731e49fffd33ab3d8890445a0d4f6a78223c26975eb4081",
-      "data/ifc-mapping.csv": "b88a9a8af4b12ac16a44a3aa597d5c95dd9010cd1342fc0d9fadd34cbb4270e2",
-      "data/properties.json": "fcf6faac0c819856e8813fffda52a5ec5c09dcb6c72771a6e105fc01566a3f96",
-      "data/requirements.json": "5941a0cf4d2c932071c865166c001f6134eea35383d2005fd83498080ccd20ed",
-      "data/semantic-crosswalk.json": "b97e44686279bff444fb8372204b52f30caf7d97a508011935cc695f08ce63b1",
+      "data/ifc-mapping.csv": "90c21e35ba89fbc25534bb9a41a2abdb829be9d755ba4540190413220ef2ce79",
+      "data/properties.json": "5ee758cea10c8a08afdcae0a3a5f46da9bad31601b42cec42acab0c60c37c9f2",
+      "data/requirements.json": "157359e67b86964f21e1c28cab4591e14831e8cc39275d577997e5ddedf347a0",
+      "data/semantic-crosswalk.json": "aeb215fbf595e50337e34676dacb7aa99822d768a1f71867380a5492774779e8",
       "data/source-matrix.json": "7267ba6647b8a918efe986c328bae5f41097709e82da7922245360dcf2200490",
-      "ids/ar-pilot.ids": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
-      "ids/core.ids": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids/ar-pilot.ids": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
+      "ids/core.ids": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids/spatial.ids": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
       "ontology/example.ttl": "9fe3df64de91be1228f188502d32550c19fead813cb181316df8bb9c445db2c3",
-      "ontology/requirements.ttl": "0b122a96e38bb3add28fe0bca82d96983fb2e83bb425d6d891f9a7a80424b050",
+      "ontology/requirements.ttl": "e2903e5f50c402a34a44e4ec67ea6f13bc7ee5aa96607b4993065f960a124a45",
       "ontology/timso.ttl": "2276659cc2384d4e98c19819e14127cda7dca358c98e42cd7d53432822d4cc47",
       "requirements.lock.txt": "0d233ca9ae9bcc4decc1069ad5c52ea0a58ba719a7ff3e1ef0bae0298fd7be50",
       "requirements.txt": "dbccb2a22e2fc56d276353c5a5bad23153d90f716d5e178409b4869e08ee0b29",
-      "scripts/build.py": "69b8df747b3e6d3ddfa43be208c4f4be7093dcf3e931cfc33686ea71ffcc5627",
+      "scripts/build.py": "25671fbc0513e621ffb02beb64dc570d461c167d5af1f19aa5a771b1b53c527a",
+      "scripts/check_building.py": "8c029d3f29f910e7fb64e15be6a65303206914a64809176db72178cfd71500c0",
       "scripts/check_door_widths.py": "88d5112359891b1acad842024724570fc9ff2fb38743e41fd746909787b68ebf",
       "scripts/check_package.py": "c78ff7164c192a425580e2c80f840098f025fc2affef6bcdc47d0c32c3328423",
-      "scripts/check_space_schedule.py": "636466f03f4721d183b5b0411e78511f6433640cdfc0051fd2fe30b385e6e7e9",
-      "scripts/contract.py": "4c4d2cf4c92c421dded8bad471a9c785a4c0ed62f0d9cf3262ccd37b4175cc42",
-      "scripts/create_fixtures.py": "0e5417b0fa77f018739770366d45ea5c9f55fa6ca516249fb88f04e087992835",
+      "scripts/check_space_schedule.py": "f66b1ad7743e1adae04adaf34dbfa9d546df49ee69731793dce0718b424787c1",
+      "scripts/check_wall_rds.py": "a51da6358e86c31278aeeaefcfd0e15ff23216c12e25e1d6636f7bc6a255ab8a",
+      "scripts/contract.py": "98df7bf56f31a19d87ebc2fa5e1c0479db3feb25a31d0741c4a8f33798e5371f",
+      "scripts/create_fixtures.py": "0013efb0e3066eaadce89a8856363ebf3ece1e32e75d11479b24a0d6c312ba04",
       "scripts/length_units.py": "d5068a4bd20adcb3dd35e7adf6468292222b262267649a6f231e92b5be7984ce",
       "scripts/project_paths.py": "84c8ba7ba18546f7b53cedd0b9edec14e1575f5ccb2707598c76535f4ec58a0e",
-      "scripts/reporting.py": "eac400eb25ff3de2cf26c3d230d18753efb759b16ee9cf114486fb577777ac9f",
-      "scripts/semantic.py": "7993960dcbfc61a699c08355a68bfe66d62759add2609e63cab30a9521fcacf8",
+      "scripts/reporting.py": "8c20fe9086b7ce8b00fbbb26d8d7bb7e140128537fc1e1dcc6fed805d8a2063c",
+      "scripts/semantic.py": "4b77e2153b5a12268868fd37e5f9b6627a05bed28a54aeba3618c81155020a47",
       "scripts/source_matrix.py": "8cd30122f3b3e44c665ea1d28da3f6624b2ea6900dff5240dbe440a70fe66cd2",
-      "scripts/validate_ifc.py": "5efab6b7222873c263edef8cc800147fa8e0804166b56c9ac3ca4dd960760cd7",
+      "scripts/spatial.py": "9e7daffd96d627ac0fdaa49e1d3dabab1d922f48e07104acb955a30c02c259d6",
+      "scripts/validate_ifc.py": "e2494806a75f14bf207071ea60c5120afccab56976dccbd2db7a039633bfd669",
       "vendor/bcf-2.1/markup.xsd": "15e9af22065870d93ad45431147748adc5b32ef830d6dfe7b4eb10cf5e6c4441",
       "vendor/bcf-2.1/project.xsd": "a1b45e394cadf076209f22ec9f2225039932f580a50cd898c14c4cb9b1c9d5d2",
       "vendor/bcf-2.1/version.xsd": "bb1d108e349423fef4a69ecc1648797e7e73a18ee994bcdf98f978a6a3adf899",
@@ -57,12 +61,13 @@
       "vendor/ids-1.0/ids.xsd": "8975dc18bd18f08a345a430a22bf317a54d94671b7db01400042fa43b6c0d1f3"
     }
   },
-  "registry_sha256": "5941a0cf4d2c932071c865166c001f6134eea35383d2005fd83498080ccd20ed",
+  "registry_sha256": "157359e67b86964f21e1c28cab4591e14831e8cc39275d577997e5ddedf347a0",
   "status": "DEMO_CHECKS_PASSED",
   "coverage": {
     "PASS": 23,
     "NOT_APPLICABLE": 2,
-    "PLANNED": 8
+    "PLANNED": 8,
+    "EXCLUDED_BY_PROFILE": 10
   },
   "results": [
     {
@@ -72,9 +77,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-002",
@@ -83,9 +88,9 @@
       "checked_count": 24,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-003",
@@ -94,9 +99,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-004",
@@ -105,9 +110,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-005",
@@ -116,9 +121,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-006",
@@ -127,9 +132,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-007",
@@ -138,9 +143,9 @@
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-IDS-008",
@@ -149,9 +154,9 @@
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-AR-001",
@@ -160,9 +165,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
+      "ids_sha256": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-AR-002",
@@ -171,9 +176,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
+      "ids_sha256": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-AR-003",
@@ -182,9 +187,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
+      "ids_sha256": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
       "ids_version": "1.0",
-      "specification_version": "0.2.1"
+      "specification_version": "0.3.1"
     },
     {
       "rule_id": "KZ-EXT-001",
@@ -301,13 +306,13 @@
       "rule_id": "KZ-SEM-001",
       "status": "PASS",
       "findings": [],
-      "rule_revision": "0.2.1"
+      "rule_revision": "0.3.1"
     },
     {
       "rule_id": "KZ-SEM-002",
       "status": "PASS",
       "findings": [],
-      "rule_revision": "0.2.1"
+      "rule_revision": "0.3.1"
     },
     {
       "rule_id": "KZ-SEM-003",
@@ -326,6 +331,66 @@
       "status": "PASS",
       "findings": [],
       "rule_revision": "0.2.1"
+    },
+    {
+      "rule_id": "KZ-LOC-001",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-002",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-003",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-004",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-005",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-006",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-007",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-008",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-LOC-009",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.0"
+    },
+    {
+      "rule_id": "KZ-LOC-010",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.3.1"
     }
   ],
   "not_checked": [
@@ -336,12 +401,22 @@
     "KZ-EXT-105",
     "KZ-EXT-106",
     "KZ-EXT-107",
-    "KZ-EXT-108"
+    "KZ-EXT-108",
+    "KZ-LOC-001",
+    "KZ-LOC-002",
+    "KZ-LOC-003",
+    "KZ-LOC-004",
+    "KZ-LOC-005",
+    "KZ-LOC-006",
+    "KZ-LOC-007",
+    "KZ-LOC-008",
+    "KZ-LOC-009",
+    "KZ-LOC-010"
   ],
   "acceptance": false,
   "decision": "Technical checks only; national class semantics, design safety and human acceptance remain outside this result.",
   "artifacts": {
-    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.ttl": "a6bc2c20f0c6cfe397124dd8c144683961b4defdb85d95ffac088d631053d68d",
-    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.bcf": "2bbd3a5cda83d179af8e36bdfe5be469692b459e35d22b46d66f7fb042d4b26b"
+    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.ttl": "c1cdcadc41fd4cfa9a4422e473f841f5dce07c74eff0aaf57d9c063921196137",
+    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.bcf": "2b056e75c577cdef157efdab52b13665565a4ffe0fe24eb816d22f51c44c0290"
   }
 }

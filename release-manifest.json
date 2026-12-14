@@ -1,30 +1,30 @@
 {
   "project": "KZ-TIMSO-EXPERTISE",
-  "profile_version": "0.2.1",
-  "publication_revision": "0.2.1-doc.4",
-  "date": "2026-12-11",
+  "profile_version": "0.3.1",
+  "publication_revision": "0.3.1-doc.1",
+  "date": "2026-12-14",
   "stage": "pilot",
   "release_status": "ready",
-  "archive_name": "KZ_TIMSO_0.2.1-doc.4.zip",
-  "profile_build_id": "sha256:fdd74399e619da1fac16a682dd077529af58e84cbb063cb3f8de7fd83959a317",
+  "archive_name": "KZ_TIMSO_0.3.1-doc.1.zip",
+  "profile_build_id": "sha256:35a06420c54952c6b1894959f860243a61749c4d170cf4a02df00b9a5474b92d",
   "documents": [
     {
       "document": "01_Guide",
-      "pages": 18,
-      "docx_sha256": "f50e0fbba77a169dadca1f713040c5141d9ad2dc216735c26f1ed1f430648526",
-      "pdf_sha256": "b69ce050ee060060b0c1cf3ee5b41ae2ccbe3aecc5a36b34735a452944311e31"
+      "pages": 21,
+      "docx_sha256": "a204c9e3024e11b503426d928f8889d3f87bd6d1f6c826c5fe0e75ff097d3bd4",
+      "pdf_sha256": "5511493a9fb496089591527134246005beb790a722e50d70d11e29573c4c6a6c"
     },
     {
       "document": "02_Requirements",
-      "pages": 25,
-      "docx_sha256": "469ec867bedca36bb940dd54e4b2dd603a3cc0a68751ded43e1ff4bb223f6ce5",
-      "pdf_sha256": "e4ca61e150e69fa9aa3819d1d22c3d24865dafdb7b6cf0629e3240e68981c2ef"
+      "pages": 31,
+      "docx_sha256": "b6b9a1b8a2fe83d326239c2d3d6311f695e158b41765263eb8f7d0a3d40f64b7",
+      "pdf_sha256": "1773228b2a39a78520947f96aacd8c497e844990b797277c9bd892b901803600"
     },
     {
       "document": "03_Adaptation",
       "pages": 8,
-      "docx_sha256": "2b2efce7ffdb9b79cb53419790ce24b86134e528276c8f916e222b51bc152649",
-      "pdf_sha256": "29d2178e1b5f9208924788d757dd3e4a46005b5e7189192c7ad469a08a4c95e3"
+      "docx_sha256": "747de29d82a2615327069843cd4df68f8adbe914075879bae8dc65ccdd99ac96",
+      "pdf_sha256": "a52c5a627b696fc7c59fea0037622e5f3ff48405e510de866fbff8f07094446a"
     }
   ],
   "rdf_projection": {
@@ -45,82 +45,116 @@
     ]
   },
   "validation": {
-    "source_commit": "539a24dbeff8783d4428f014ed414ccc4a6b2263",
-    "publication_tests_passed": 14,
+    "source_commit": "7eb8a07e57439dc2fb6689a52133622bd36581f4",
+    "publication_tests_passed": 18,
     "release_policy_tests_passed": 4,
-    "profile_tests_passed": 66,
-    "profile_evidence_date": "2026-12-11T11:54:59.316491+00:00",
+    "profile_tests_passed": 93,
+    "profile_evidence_date": "2026-12-14T12:55:34.724825+00:00",
     "visual_review": {
-      "publication_revision": "0.2.1-doc.4",
-      "timestamp": "2026-12-11T12:06:14.163812+00:00",
+      "publication_revision": "0.3.1-doc.1",
+      "timestamp": "2026-12-14T13:05:13.159803+00:00",
       "status": "selected_pages_reviewed",
       "full_visual_review": false,
       "reviewed_pages": {
         "01_Guide": [
           1,
           2,
-          14
+          12,
+          15,
+          16,
+          17,
+          18,
+          21
         ],
         "02_Requirements": [
           1,
           2,
-          6
+          3,
+          5,
+          6,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          31
         ],
         "03_Adaptation": [
           1,
           2,
-          3
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
         ]
       },
-      "note": "Просмотрены титулы, оглавления, страницы нового примера сверки помещений и выбранные страницы каталога и оснований. На этих страницах текст и таблицы помещаются в границах страниц.",
+      "note": "Просмотрены 28 страниц трёх документов. Проверены обложки, содержание, пояснения к классификации и адресам, примеры и карточки пространственных требований. Просмотр выборочный.",
       "pdf_hashes": {
-        "01_Guide": "b69ce050ee060060b0c1cf3ee5b41ae2ccbe3aecc5a36b34735a452944311e31",
-        "02_Requirements": "e4ca61e150e69fa9aa3819d1d22c3d24865dafdb7b6cf0629e3240e68981c2ef",
-        "03_Adaptation": "29d2178e1b5f9208924788d757dd3e4a46005b5e7189192c7ad469a08a4c95e3"
+        "01_Guide": "5511493a9fb496089591527134246005beb790a722e50d70d11e29573c4c6a6c",
+        "02_Requirements": "1773228b2a39a78520947f96aacd8c497e844990b797277c9bd892b901803600",
+        "03_Adaptation": "a52c5a627b696fc7c59fea0037622e5f3ff48405e510de866fbff8f07094446a"
       }
     }
   },
   "files": {
-    ".gitignore": "69c054a96b21b91a5e67b1b38a286cf1f9e09872cc607e1d0a88b51e184dc65c",
-    "README.md": "01b54a1564a1a9430787662647d5f05c447a91fa30c2b33950cfbd2a18d9d955",
-    "documents/01_Guide.docx": "f50e0fbba77a169dadca1f713040c5141d9ad2dc216735c26f1ed1f430648526",
-    "documents/01_Guide.pdf": "b69ce050ee060060b0c1cf3ee5b41ae2ccbe3aecc5a36b34735a452944311e31",
-    "documents/02_Requirements.docx": "469ec867bedca36bb940dd54e4b2dd603a3cc0a68751ded43e1ff4bb223f6ce5",
-    "documents/02_Requirements.pdf": "e4ca61e150e69fa9aa3819d1d22c3d24865dafdb7b6cf0629e3240e68981c2ef",
-    "documents/03_Adaptation.docx": "2b2efce7ffdb9b79cb53419790ce24b86134e528276c8f916e222b51bc152649",
-    "documents/03_Adaptation.pdf": "29d2178e1b5f9208924788d757dd3e4a46005b5e7189192c7ad469a08a4c95e3",
-    "electronic/README.txt": "c8223a6c4bbe7b8f25cdd3857500a52efce72bffd45a93d7e0fc65e4c8867c23",
+    ".gitignore": "ce23ec9849e96d4a801968dd04679f8fc444b90137a882452074db6ab9ca2749",
+    "README.md": "40acf5ee5d4c2e568bdb7d13397914fb6b1f53cee1cac862296d94f96a279584",
+    "documents/01_Guide.docx": "a204c9e3024e11b503426d928f8889d3f87bd6d1f6c826c5fe0e75ff097d3bd4",
+    "documents/01_Guide.pdf": "5511493a9fb496089591527134246005beb790a722e50d70d11e29573c4c6a6c",
+    "documents/02_Requirements.docx": "b6b9a1b8a2fe83d326239c2d3d6311f695e158b41765263eb8f7d0a3d40f64b7",
+    "documents/02_Requirements.pdf": "1773228b2a39a78520947f96aacd8c497e844990b797277c9bd892b901803600",
+    "documents/03_Adaptation.docx": "747de29d82a2615327069843cd4df68f8adbe914075879bae8dc65ccdd99ac96",
+    "documents/03_Adaptation.pdf": "a52c5a627b696fc7c59fea0037622e5f3ff48405e510de866fbff8f07094446a",
+    "electronic/README.txt": "9457f753f66454343da341d1b9486837513778a2f6449b47fcd6b9e687cd86ea",
     "electronic/door-widths/comparison.json": "57ca3c39adbc6ed1491706b594a19102a4d737f89d6cc1d0016535d0fdd37e67",
     "electronic/door-widths/door.ifc": "d499a870993b42267c9384150971890f7df41bcfbe747216572c4061bb753e18",
     "electronic/door-widths/schedule-row.json": "b920b3dccb2d785cade52d8c50d58a20fceb2108db3a537762c812ce960408fa",
-    "electronic/ids/ar-pilot.ids": "2b9474bb7902a9821bf47361e13fc66f12f8a50368a1470d75bcd3eab8d0b5cd",
-    "electronic/ids/core.ids": "15535665d06e401052d3917ebf7161c005c3d9da1e715111db47ed462614e0e4",
+    "electronic/ids/ar-pilot.ids": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
+    "electronic/ids/core.ids": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+    "electronic/ids/spatial.ids": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
     "electronic/ontology/example.ttl": "9fe3df64de91be1228f188502d32550c19fead813cb181316df8bb9c445db2c3",
-    "electronic/ontology/requirements.ttl": "7eacee443867e85b4a6c36a2b0edb9f9dbd7e5490d8e313674a32ecc040dfd36",
+    "electronic/ontology/requirements.ttl": "8c324fa1b9b84fea55b4c42ebf590bd4321995c14a5016f53ccd77a3694d18c9",
     "electronic/ontology/timso.ttl": "2276659cc2384d4e98c19819e14127cda7dca358c98e42cd7d53432822d4cc47",
-    "electronic/properties.json": "fcf6faac0c819856e8813fffda52a5ec5c09dcb6c72771a6e105fc01566a3f96",
-    "electronic/requirements.json": "5941a0cf4d2c932071c865166c001f6134eea35383d2005fd83498080ccd20ed",
+    "electronic/properties.json": "5ee758cea10c8a08afdcae0a3a5f46da9bad31601b42cec42acab0c60c37c9f2",
+    "electronic/requirements.json": "157359e67b86964f21e1c28cab4591e14831e8cc39275d577997e5ddedf347a0",
     "electronic/space-schedule/floor-comparison.json": "057516d508b3c3e294ae4450936319cf706a4e405ab1733e3a445a2996ffef51",
     "electronic/space-schedule/floor-errors-comparison.json": "025edac77b707c11d5fee311d26b82f6d324311896aef289ea905c9925976f41",
     "electronic/space-schedule/floor-errors.ifc": "12fbe32594071504678b7d7566bb95f7760ace8d6e487208ae75d57caa616a07",
     "electronic/space-schedule/floor.ifc": "4c0d7b1c31e845f9eef4f460e9f3b95feafce5ce2d2cf154a29d3f32f69b8b3e",
     "electronic/space-schedule/schedule.json": "997afc0e02837e8ef7c15847cf2201d27752d57289a5ee8c614fe823689cc724",
+    "electronic/spatial/graph-errors-result.json": "c2e5e7cc67219bb192b7f8cff82d24ad5d6fe1b17ad29f67a6ae7e35eece7224",
+    "electronic/spatial/graph-errors.ifc": "35bd841dadae59b76620a2d153991ed6f7f60a01df7b3871c43ddbcdb2642b02",
+    "electronic/spatial/graph-errors.json": "d5c276dc3d365d113b00966137bd469f83742bf76a617ff86d7d761b8cea3806",
+    "electronic/spatial/ids-errors-result.json": "d3ecd5e3cef7e0e1aeb755124c7067b43bde781fbeab84b58b8b55a1f9c37b9c",
+    "electronic/spatial/ids-errors.ifc": "e6fc461d8a0e736a45d9ebf0463e2039ce6c9159ad43a8221db9f63da48f1a2d",
+    "electronic/spatial/ids-errors.json": "2063672c8bd9ded4e47cb7d519133600fba73e2b784b2dc13c478fd2d3122cf0",
+    "electronic/spatial/index.html": "489cb1b7fab0c8f7ea4439e199552be08f04f47f9ba1af47911d7286834f8864",
+    "electronic/spatial/schedule.json": "687198ffaa710dece62c2ef2b51196b2a2c490b6c15ee0a4f37b6edd307be8a6",
+    "electronic/spatial/source.json": "59e0bf761128780d09eb9e1d7dd10679a28d8f5620373b725a29aac234c8c024",
+    "electronic/spatial/table-3.json": "11a6a50128587ebb30de610f29f94c763a8464dbf96182e266f46e8bf2d986c1",
+    "electronic/spatial/table-4.json": "410f9076bbca4160ef8b8f175a46b4d0532c6561a36fb0a00c1545a9ae57cdd7",
+    "electronic/spatial/valid-result.json": "460609b6530bf1da8edd7cf75fab222b020b6f48fdc63331bcfa89508a5afee2",
+    "electronic/spatial/valid.ifc": "9fd53479018824f2b616622a8d3f233fa9e28bbd1b250ba8902d33be7cc3625f",
+    "electronic/spatial/valid.json": "4496073b77a7296f0dad8a0b291d2e127cf3f487f19eb22814c51ac1f310c90d",
     "electronic/walkthrough/01/ar-schedule.csv": "69ec969ae5fc9ddec45f13cc2244c28594312e740095d29d0c681276a4d1fefc",
     "electronic/walkthrough/01/authoring-record.json": "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601",
     "electronic/walkthrough/01/classification.json": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
     "electronic/walkthrough/01/delivery.json": "2f1e8d38c4c524da99ed298b7b52146bf9246d96d7f4a50150c38080507b564d",
     "electronic/walkthrough/01/pass.ifc": "7fb177d370f34e4d180b05b9c78212c69f86bf6201ccba0400de405ff9cbcaf2",
-    "electronic/walkthrough/01/result.bcf": "e1ca7892f07798dbe11838784c36cc573c9dc94084ba359211deb0d61d642334",
-    "electronic/walkthrough/01/result.json": "7fe9a096ad45b66c9b23bed4ec8fdec22588eac2594ea016cb53da24ef8b5181",
-    "electronic/walkthrough/01/result.ttl": "6b8de98917e5ab3d2c000664289c59ef3646bf8af17ac84d9c3daf768166afc0",
+    "electronic/walkthrough/01/result.bcf": "93f33340ed8164578079f2608bdaba5fdfdc88964585903c735df46246684dc7",
+    "electronic/walkthrough/01/result.json": "b41b54bee17afdaeb53c49b0a148d5e1885500849322d8c97e70ca979cf807fd",
+    "electronic/walkthrough/01/result.ttl": "2a27d45028ff569ce4e08cc26287531a7d5c0987f7aa287cbc416eb49b2591ae",
     "electronic/walkthrough/02/ar-schedule.csv": "69ec969ae5fc9ddec45f13cc2244c28594312e740095d29d0c681276a4d1fefc",
     "electronic/walkthrough/02/authoring-record.json": "a7979ff84a20cb8841c25f5270a9cab6789808f34e0f694246642ae88bc37601",
     "electronic/walkthrough/02/classification.json": "523983384a6e740bb206e955c44b8c7c948b9823b941fc9506a99a32b1826bc4",
     "electronic/walkthrough/02/delivery.json": "721011ddc947c68c4d07bf14568102445017f96966d142a5d88203d1d3fa5c25",
     "electronic/walkthrough/02/pass.ifc": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
-    "electronic/walkthrough/02/result.bcf": "2bbd3a5cda83d179af8e36bdfe5be469692b459e35d22b46d66f7fb042d4b26b",
-    "electronic/walkthrough/02/result.json": "691d74d522c141ff5dd0641e21608fa0199ab21692a58fef04c0033c33616670",
-    "electronic/walkthrough/02/result.ttl": "2a5a10c7bbd18bf97ef7e4070b4c2816fb441c76ffe5c14830df461cb275c7b8",
+    "electronic/walkthrough/02/result.bcf": "2b056e75c577cdef157efdab52b13665565a4ffe0fe24eb816d22f51c44c0290",
+    "electronic/walkthrough/02/result.json": "aa770b6f999f775e825193eb69c2a49b1a3532f4921220ba169df4bb1182983f",
+    "electronic/walkthrough/02/result.ttl": "e32f6e3bf39045116be6289cfb2b105ecbe298c75416b978b46e20173aef88ed",
     "electronic/walkthrough/case.json": "9e31553247d7e9dabc464b0fc21af865c09ec910c96c1245362f1a02c32fab4c"
   }
 }
