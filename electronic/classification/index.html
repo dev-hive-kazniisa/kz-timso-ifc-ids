@@ -1,0 +1,409 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>АР · Классификация и обозначения</title>
+<style>body{margin:3rem auto;padding:0 1rem;max-width:64rem;font:17px/1.5 system-ui;color:#142b39}
+a{color:#005e8a}table{width:100%;border-collapse:collapse}td,th{text-align:left;vertical-align:top;
+padding:.65rem;border-bottom:1px solid #bed2da}th{background:#edf6fa}details{margin:1rem 0}
+summary{cursor:pointer;color:#005e8a}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+div{overflow:auto}strong{color:#96310d}</style>
+<h1>АР · Классификация и обозначения</h1>
+<p>Откройте IFC и указанный IDS в валидаторе. Сопоставьте идентификаторы правил и GlobalId
+с отчётом. В таблице приведён итог профиля для выбранных IDS с дополнительной сверкой пары «система и код». Последний столбец
+показывает отдельную сверку учебных данных. Приёмка и проверка чертежей не проводятся.</p>
+<p>Для здания используйте <a href="../ids/ar-data.ids">ar-data.ids</a>, для стены
+<a href="../ids/wall-functions.ids">wall-functions.ids</a>. Для room-split.ifc нужен spatial.ids. Для совмещённой модели используйте
+wall-functions.ids и <a href="../ids/spatial.ids">spatial.ids</a>.</p>
+<div><table><tr><th>Вариант</th><th>Файлы</th><th>Правил с ошибками</th><th>Расхождений при сверке</th></tr><tr><td>Здание по заданию</td><td><a href="valid.ifc">IFC</a> · <a href="valid-result.json">Отчёт</a> · <a href="valid.json">Манифест</a></td><td>0 из 3</td><td>0</td></tr><tr><td>Отсутствуют три свойства</td><td><a href="missing.ifc">IFC</a> · <a href="missing-result.json">Отчёт</a> · <a href="missing.json">Манифест</a></td><td><strong>3</strong> из 3</td><td>3</td></tr><tr><td>Изменены назначение комнаты, пути двух стен и признак двери</td><td><a href="mismatch.ifc">IFC</a> · <a href="mismatch-result.json">Отчёт</a> · <a href="mismatch.json">Манифест</a></td><td>0 из 3</td><td>4</td></tr><tr><td>Стена по заданию</td><td><a href="wall-valid.ifc">IFC</a> · <a href="wall-valid-result.json">Отчёт</a></td><td>0 из 11</td><td>0</td></tr><tr><td>Переставлены три пары кодов</td><td><a href="wall-swapped.ifc">IFC</a> · <a href="wall-swapped-result.json">Отчёт</a></td><td><strong>6</strong> из 11</td><td>6</td></tr><tr><td>У W1 пропущена функция</td><td><a href="wall-missing.ifc">IFC</a> · <a href="wall-missing-result.json">Отчёт</a></td><td><strong>1</strong> из 11<br>Пустая выборка у KZ-AR-014</td><td>1</td></tr><tr><td>Другая редакция таблицы и другой родитель облицовки</td><td><a href="wall-context.ifc">IFC</a> · <a href="wall-context-result.json">Отчёт</a></td><td>0 из 11</td><td>5</td></tr><tr><td>Помещение 101 · код и таблица в разных назначениях</td><td><a href="room-split.ifc">IFC</a> · <a href="room-split-result.json">Отчёт</a></td><td><strong>1</strong> из 9</td><td>1</td></tr><tr><td>Панель W1 · код и таблица в разных назначениях</td><td><a href="wall-split.ifc">IFC</a> · <a href="wall-split-result.json">Отчёт</a></td><td><strong>1</strong> из 11</td><td>1</td></tr><tr><td>Здание со вложенной сборкой</td><td><a href="combined.ifc">IFC</a> · <a href="combined-result.json">Отчёт</a> · <a href="combined.json">Манифест</a></td><td>0 из 20</td><td>4</td></tr></table></div><h2>Как прочитать результат</h2>
+<p>В room-split и wall-split нужный код есть только в системе other. У помещения в таблице 4 указан 12,
+у панели в таблице 3 указан ULL. IfcTester пропускает обе ошибки, xBIM и дополнительная сверка
+профиля выявляют их. В JSON engine_status хранит ответ IfcTester, status — результат профиля.</p>
+<p>У помещения 101 в варианте mismatch записано SERVER. Метка разрешена, но ожидаемый
+класс для неё DAB расходится с BAA в IFC. Сверьте также пути стен с манифестом
+и признак двери с <a href="temporary.json">реестром временных кодов</a>.</p>
+<p>По <a href="brief.json">заданию на стену</a> в систему B входит сборка AD. В AD входят BD, RQA и NCB.
+В BD различаются ULM и ULL. Если функция W1 пропущена, правило KZ-AR-014 не выбирает
+объект. Пропуск обнаруживает обязательное правило KZ-AR-009.</p>
+<p>В совмещённом IFC четыре части стены связаны с этажом через сборку. Отдельная сверка
+здесь считает только строительные элементы без прямой привязки к этажу. В combined.json указан ожидаемый этаж. При полной проверке KZ-LOC-010 выявляет четыре расхождения. Результаты всех правил даны в delivery_results. Состав сборки сам по себе не является ошибкой IFC.</p>
+<h2>Детали расхождений</h2><details><summary>Отсутствуют три свойства</summary><p>Правила с ошибками — KZ-AR-004, KZ-AR-005, KZ-AR-006</p><pre>[
+  {
+    &quot;global_id&quot;: &quot;1tksEm7r55yRF_02TVf4lx&quot;,
+    &quot;field&quot;: &quot;DesignUse&quot;,
+    &quot;related_rule&quot;: &quot;KZ-AR-004&quot;,
+    &quot;schedule_code&quot;: &quot;BAA&quot;,
+    &quot;ifc_codes&quot;: [
+      &quot;BAA&quot;
+    ],
+    &quot;code_for_use&quot;: [
+      null
+    ],
+    &quot;declared_use&quot;: null
+  },
+  {
+    &quot;global_id&quot;: &quot;027W2do8TEleyFJOnhe_mW&quot;,
+    &quot;field&quot;: &quot;FunctionPath&quot;,
+    &quot;expected&quot;: [
+      &quot;=B1=AD1=ULM1&quot;
+    ],
+    &quot;actual&quot;: [
+      null
+    ],
+    &quot;related_rule&quot;: &quot;KZ-AR-005&quot;
+  },
+  {
+    &quot;global_id&quot;: &quot;32phWYHYb2I92HAjyKCRMs&quot;,
+    &quot;field&quot;: &quot;IsTemporary&quot;,
+    &quot;expected&quot;: true,
+    &quot;actual&quot;: null,
+    &quot;related_rule&quot;: &quot;KZ-AR-006&quot;
+  }
+]</pre></details><details><summary>Изменены назначение комнаты, пути двух стен и признак двери</summary><p>Правила с ошибками — нет</p><pre>[
+  {
+    &quot;global_id&quot;: &quot;1tksEm7r55yRF_02TVf4lx&quot;,
+    &quot;field&quot;: &quot;DesignUse&quot;,
+    &quot;related_rule&quot;: &quot;KZ-AR-004&quot;,
+    &quot;schedule_code&quot;: &quot;BAA&quot;,
+    &quot;ifc_codes&quot;: [
+      &quot;BAA&quot;
+    ],
+    &quot;code_for_use&quot;: [
+      &quot;DAB&quot;
+    ],
+    &quot;declared_use&quot;: &quot;SERVER&quot;
+  },
+  {
+    &quot;global_id&quot;: &quot;027W2do8TEleyFJOnhe_mW&quot;,
+    &quot;field&quot;: &quot;FunctionPath&quot;,
+    &quot;expected&quot;: [
+      &quot;=B1=AD1=ULM1&quot;
+    ],
+    &quot;actual&quot;: [
+      &quot;=B1=AD2=ULM1&quot;
+    ],
+    &quot;related_rule&quot;: &quot;KZ-AR-005&quot;
+  },
+  {
+    &quot;global_id&quot;: &quot;2mdC$cIIb55vWKlXk0XvZx&quot;,
+    &quot;field&quot;: &quot;FunctionPath&quot;,
+    &quot;expected&quot;: [
+      &quot;=B1=AD2=ULM1&quot;
+    ],
+    &quot;actual&quot;: [
+      &quot;=B1=AD1=ULM1&quot;
+    ],
+    &quot;related_rule&quot;: &quot;KZ-AR-005&quot;
+  },
+  {
+    &quot;global_id&quot;: &quot;32phWYHYb2I92HAjyKCRMs&quot;,
+    &quot;field&quot;: &quot;IsTemporary&quot;,
+    &quot;expected&quot;: true,
+    &quot;actual&quot;: false,
+    &quot;related_rule&quot;: &quot;KZ-AR-006&quot;
+  }
+]</pre></details><details><summary>Переставлены три пары кодов</summary><p>Правила с ошибками — KZ-AR-012, KZ-AR-013, KZ-AR-014, KZ-AR-015, KZ-AR-016, KZ-AR-017</p><pre>[
+  {
+    &quot;key&quot;: &quot;A&quot;,
+    &quot;global_id&quot;: &quot;207hLfPJrPFwKJwYGCyKMl&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;ISO 81346-12, Table A.2&quot;,
+        &quot;ISO&quot;,
+        &quot;2018&quot;,
+        &quot;AD&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;ISO 81346-12, Table A.2&quot;,
+        &quot;ISO&quot;,
+        &quot;2018&quot;,
+        &quot;BD&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;F&quot;,
+    &quot;global_id&quot;: &quot;1uTFlFQQbKLwGZ_18_jytX&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;ISO 81346-12, Table A.2&quot;,
+        &quot;ISO&quot;,
+        &quot;2018&quot;,
+        &quot;BD&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;ISO 81346-12, Table A.2&quot;,
+        &quot;ISO&quot;,
+        &quot;2018&quot;,
+        &quot;AD&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;W1&quot;,
+    &quot;global_id&quot;: &quot;3kKuBAGU5PCvZAfXVrJTfF&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULM&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULL&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;W2&quot;,
+    &quot;global_id&quot;: &quot;3xvAP1D8zLX9td4iYwf3wO&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULL&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULM&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;I&quot;,
+    &quot;global_id&quot;: &quot;2oDGeNZAnImhJ4AKKgj3Xg&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;RQA&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;NCB&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;C&quot;,
+    &quot;global_id&quot;: &quot;1jJjqK$PbVkOZeYdymdt8n&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;NCB&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;RQA&quot;
+      ]
+    ]
+  }
+]</pre></details><details><summary>У W1 пропущена функция</summary><p>Правила с ошибками — KZ-AR-009</p><pre>[
+  {
+    &quot;key&quot;: &quot;W1&quot;,
+    &quot;global_id&quot;: &quot;3kKuBAGU5PCvZAfXVrJTfF&quot;,
+    &quot;field&quot;: &quot;role&quot;,
+    &quot;expected&quot;: &quot;SURFACE_COMPRESSION&quot;,
+    &quot;actual&quot;: null
+  }
+]</pre></details><details><summary>Другая редакция таблицы и другой родитель облицовки</summary><p>Правила с ошибками — нет</p><pre>[
+  {
+    &quot;key&quot;: &quot;W1&quot;,
+    &quot;global_id&quot;: &quot;3kKuBAGU5PCvZAfXVrJTfF&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULM&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;DEMO-WRONG&quot;,
+        &quot;ULM&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;W2&quot;,
+    &quot;global_id&quot;: &quot;3xvAP1D8zLX9td4iYwf3wO&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULL&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;DEMO-WRONG&quot;,
+        &quot;ULL&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;I&quot;,
+    &quot;global_id&quot;: &quot;2oDGeNZAnImhJ4AKKgj3Xg&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;RQA&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;DEMO-WRONG&quot;,
+        &quot;RQA&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;C&quot;,
+    &quot;global_id&quot;: &quot;1jJjqK$PbVkOZeYdymdt8n&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;NCB&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;DEMO-WRONG&quot;,
+        &quot;NCB&quot;
+      ]
+    ]
+  },
+  {
+    &quot;key&quot;: &quot;C&quot;,
+    &quot;global_id&quot;: &quot;1jJjqK$PbVkOZeYdymdt8n&quot;,
+    &quot;field&quot;: &quot;assembly&quot;,
+    &quot;expected&quot;: [
+      &quot;207hLfPJrPFwKJwYGCyKMl&quot;
+    ],
+    &quot;actual&quot;: [
+      &quot;1uTFlFQQbKLwGZ_18_jytX&quot;
+    ]
+  }
+]</pre></details><details><summary>Помещение 101 · код и таблица в разных назначениях</summary><p>Правила с ошибками — KZ-LOC-008</p><pre>[
+  {
+    &quot;global_id&quot;: &quot;1tksEm7r55yRF_02TVf4lx&quot;,
+    &quot;field&quot;: &quot;DesignUse&quot;,
+    &quot;related_rule&quot;: &quot;KZ-AR-004&quot;,
+    &quot;schedule_code&quot;: &quot;BAA&quot;,
+    &quot;ifc_codes&quot;: [
+      &quot;12&quot;
+    ],
+    &quot;code_for_use&quot;: [
+      &quot;BAA&quot;
+    ],
+    &quot;declared_use&quot;: &quot;OFFICE&quot;
+  }
+]</pre></details><details><summary>Панель W1 · код и таблица в разных назначениях</summary><p>Правила с ошибками — KZ-AR-014</p><pre>[
+  {
+    &quot;key&quot;: &quot;W1&quot;,
+    &quot;global_id&quot;: &quot;3kKuBAGU5PCvZAfXVrJTfF&quot;,
+    &quot;field&quot;: &quot;classification&quot;,
+    &quot;expected&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULM&quot;
+      ]
+    ],
+    &quot;actual&quot;: [
+      [
+        &quot;IEC 81346-2, Table 3&quot;,
+        &quot;IEC&quot;,
+        &quot;2019&quot;,
+        &quot;ULL&quot;
+      ],
+      [
+        &quot;other&quot;,
+        &quot;DEMO&quot;,
+        &quot;01&quot;,
+        &quot;ULM&quot;
+      ]
+    ]
+  }
+]</pre></details><details><summary>Здание со вложенной сборкой</summary><p>Правила с ошибками — нет</p><pre>[
+  {
+    &quot;global_id&quot;: &quot;2oDGeNZAnImhJ4AKKgj3Xg&quot;,
+    &quot;issue&quot;: &quot;element_storey&quot;,
+    &quot;expected&quot;: [
+      &quot;38jTghjZzAsBLDgxL32GMr&quot;
+    ],
+    &quot;actual&quot;: []
+  },
+  {
+    &quot;global_id&quot;: &quot;1jJjqK$PbVkOZeYdymdt8n&quot;,
+    &quot;issue&quot;: &quot;element_storey&quot;,
+    &quot;expected&quot;: [
+      &quot;38jTghjZzAsBLDgxL32GMr&quot;
+    ],
+    &quot;actual&quot;: []
+  },
+  {
+    &quot;global_id&quot;: &quot;3kKuBAGU5PCvZAfXVrJTfF&quot;,
+    &quot;issue&quot;: &quot;element_storey&quot;,
+    &quot;expected&quot;: [
+      &quot;38jTghjZzAsBLDgxL32GMr&quot;
+    ],
+    &quot;actual&quot;: []
+  },
+  {
+    &quot;global_id&quot;: &quot;3xvAP1D8zLX9td4iYwf3wO&quot;,
+    &quot;issue&quot;: &quot;element_storey&quot;,
+    &quot;expected&quot;: [
+      &quot;38jTghjZzAsBLDgxL32GMr&quot;
+    ],
+    &quot;actual&quot;: []
+  }
+]</pre></details></html>

@@ -1,0 +1,329 @@
+{
+  "acceptance": false,
+  "ifc_sha256": "6b20581077e6ffcc736580f96adffdbab522a0ffba98defc52e7bb8895916e92",
+  "comparison": [
+    {
+      "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+      "issue": "element_storey",
+      "expected": [
+        "38jTghjZzAsBLDgxL32GMr"
+      ],
+      "actual": []
+    },
+    {
+      "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+      "issue": "element_storey",
+      "expected": [
+        "38jTghjZzAsBLDgxL32GMr"
+      ],
+      "actual": []
+    },
+    {
+      "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+      "issue": "element_storey",
+      "expected": [
+        "38jTghjZzAsBLDgxL32GMr"
+      ],
+      "actual": []
+    },
+    {
+      "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+      "issue": "element_storey",
+      "expected": [
+        "38jTghjZzAsBLDgxL32GMr"
+      ],
+      "actual": []
+    }
+  ],
+  "ids": [
+    {
+      "rule_id": "KZ-LOC-001",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-002",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-003",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-004",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-005",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-006",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-007",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-LOC-008",
+      "rule_revision": "0.3.1",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-009",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 30,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-007",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-008",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-009",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 16,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-010",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-011",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-012",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-013",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-014",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 15,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-015",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-016",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-017",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    }
+  ],
+  "manifest_sha256": "cead6525d5d99095431672e83d7e22435bab34a6d08be1072111d8a14236ea22",
+  "delivery_status": "FAIL",
+  "delivery_results": {
+    "KZ-IDS-001": "PASS",
+    "KZ-IDS-002": "PASS",
+    "KZ-IDS-003": "PASS",
+    "KZ-IDS-004": "PASS",
+    "KZ-IDS-005": "PASS",
+    "KZ-IDS-006": "PASS",
+    "KZ-IDS-007": "PASS",
+    "KZ-IDS-008": "PASS",
+    "KZ-AR-001": "PASS",
+    "KZ-AR-002": "PASS",
+    "KZ-AR-003": "PASS",
+    "KZ-EXT-001": "PASS",
+    "KZ-EXT-002": "PASS",
+    "KZ-EXT-003": "PASS",
+    "KZ-EXT-004": "PASS",
+    "KZ-EXT-005": "PASS",
+    "KZ-EXT-006": "PASS",
+    "KZ-EXT-007": "PASS",
+    "KZ-EXT-008": "PASS",
+    "KZ-EXT-009": "PASS",
+    "KZ-EXT-101": "PLANNED",
+    "KZ-EXT-102": "PLANNED",
+    "KZ-EXT-103": "PLANNED",
+    "KZ-EXT-104": "PLANNED",
+    "KZ-EXT-105": "PLANNED",
+    "KZ-EXT-106": "PLANNED",
+    "KZ-EXT-107": "PLANNED",
+    "KZ-EXT-108": "PLANNED",
+    "KZ-SEM-001": "PASS",
+    "KZ-SEM-002": "PASS",
+    "KZ-SEM-003": "PASS",
+    "KZ-SEM-004": "PASS",
+    "KZ-SEM-005": "PASS",
+    "KZ-LOC-001": "PASS",
+    "KZ-LOC-002": "PASS",
+    "KZ-LOC-003": "PASS",
+    "KZ-LOC-004": "PASS",
+    "KZ-LOC-005": "PASS",
+    "KZ-LOC-006": "PASS",
+    "KZ-LOC-007": "PASS",
+    "KZ-LOC-008": "PASS",
+    "KZ-LOC-009": "PASS",
+    "KZ-LOC-010": "FAIL",
+    "KZ-AR-004": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-005": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-006": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-007": "PASS",
+    "KZ-AR-008": "PASS",
+    "KZ-AR-009": "PASS",
+    "KZ-AR-010": "PASS",
+    "KZ-AR-011": "PASS",
+    "KZ-AR-012": "PASS",
+    "KZ-AR-013": "PASS",
+    "KZ-AR-014": "PASS",
+    "KZ-AR-015": "PASS",
+    "KZ-AR-016": "PASS",
+    "KZ-AR-017": "PASS"
+  }
+}

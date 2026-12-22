@@ -1,0 +1,40 @@
+{
+  "acceptance": false,
+  "ifc_sha256": "0b52d11f97fbe40f8a96e28b13d1e0ea0db66890c0cee3ce6e17fa1ea3f623d9",
+  "comparison": [],
+  "ids": [
+    {
+      "rule_id": "KZ-AR-004",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/ar-data.ids",
+      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-005",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 14,
+      "findings": [],
+      "ids_file": "ids/ar-data.ids",
+      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-006",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/ar-data.ids",
+      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    }
+  ]
+}

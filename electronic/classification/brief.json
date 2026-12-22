@@ -1,0 +1,51 @@
+[
+  {
+    "key": "S",
+    "global_id": "3HjrQ01LbVCgaBOyjkL4my",
+    "function": "WALL_SYSTEM",
+    "code": "B",
+    "parent": null
+  },
+  {
+    "key": "A",
+    "global_id": "207hLfPJrPFwKJwYGCyKMl",
+    "function": "LAYERED_SEPARATION",
+    "code": "AD",
+    "parent": "S"
+  },
+  {
+    "key": "F",
+    "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+    "function": "SUPPORT_SYSTEM",
+    "code": "BD",
+    "parent": "A"
+  },
+  {
+    "key": "W1",
+    "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+    "function": "SURFACE_COMPRESSION",
+    "code": "ULM",
+    "parent": "F"
+  },
+  {
+    "key": "W2",
+    "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+    "function": "UPRIGHT_SURFACE_BENDING",
+    "code": "ULL",
+    "parent": "F"
+  },
+  {
+    "key": "I",
+    "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+    "function": "THERMAL_BARRIER",
+    "code": "RQA",
+    "parent": "A"
+  },
+  {
+    "key": "C",
+    "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+    "function": "WALL_FINISH",
+    "code": "NCB",
+    "parent": "A"
+  }
+]

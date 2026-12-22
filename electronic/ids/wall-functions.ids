@@ -1,0 +1,348 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>KZ TIMSO wall-functions — проект</title>
+        <version>0.4.0</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-22</date>
+        <purpose>Проверка данных перед передачей</purpose>
+        <milestone>Передача на проверку</milestone>
+    </info>
+    <specifications>
+        <specification name="У каждого объекта IfcSystem должна быть указана функция из перечня для этой сущности." ifcVersion="IFC4" identifier="KZ-AR-007" description="ТКН: B2D3(4)" instructions="Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCBUILDINGSYSTEM" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCIRCUIT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONSYSTEM" />
+                            <xs:enumeration value="IFCSTRUCTURALANALYSISMODEL" />
+                            <xs:enumeration value="IFCSYSTEM" />
+                            <xs:enumeration value="IFCZONE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCLABEL" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="WALL_SYSTEM" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="У каждого объекта IfcElementAssembly должна быть указана функция из перечня для этой сущности." ifcVersion="IFC4" identifier="KZ-AR-008" description="ТКН: B2D3(4)" instructions="Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCELEMENTASSEMBLY</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCLABEL" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="LAYERED_SEPARATION" />
+                            <xs:enumeration value="SUPPORT_SYSTEM" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="У каждого объекта IfcWall должна быть указана функция из перечня для этой сущности." ifcVersion="IFC4" identifier="KZ-AR-009" description="ТКН: B2D3(4)" instructions="Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCLABEL" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="SURFACE_COMPRESSION" />
+                            <xs:enumeration value="UPRIGHT_SURFACE_BENDING" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="У каждого объекта IfcCovering должна быть указана функция из перечня для этой сущности." ifcVersion="IFC4" identifier="KZ-AR-010" description="ТКН: B2D3(4)" instructions="Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCCOVERING</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCLABEL" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="THERMAL_BARRIER" />
+                            <xs:enumeration value="WALL_FINISH" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Для функции «стеновая система» (WALL_SYSTEM) объект должен иметь код B." ifcVersion="IFC4" identifier="KZ-AR-011" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCBUILDINGSYSTEM" />
+                            <xs:enumeration value="IFCDISTRIBUTIONCIRCUIT" />
+                            <xs:enumeration value="IFCDISTRIBUTIONSYSTEM" />
+                            <xs:enumeration value="IFCSTRUCTURALANALYSISMODEL" />
+                            <xs:enumeration value="IFCSYSTEM" />
+                            <xs:enumeration value="IFCZONE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>WALL_SYSTEM</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>B</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>ISO 81346-12, Table A.1</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Для функции «многослойная конструкция стены» (LAYERED_SEPARATION) объект должен иметь код AD." ifcVersion="IFC4" identifier="KZ-AR-012" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCELEMENTASSEMBLY</simpleValue>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>LAYERED_SEPARATION</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>AD</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>ISO 81346-12, Table A.2</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Для функции «несущая конструкция стены» (SUPPORT_SYSTEM) объект должен иметь код BD." ifcVersion="IFC4" identifier="KZ-AR-013" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCELEMENTASSEMBLY</simpleValue>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>SUPPORT_SYSTEM</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>BD</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>ISO 81346-12, Table A.2</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Для функции «несущий плоский элемент на сжатие» (SURFACE_COMPRESSION) объект должен иметь код ULM." ifcVersion="IFC4" identifier="KZ-AR-014" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>SURFACE_COMPRESSION</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>ULM</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>IEC 81346-2, Table 3</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Для функции «вертикальный плоский элемент на изгиб» (UPRIGHT_SURFACE_BENDING) объект должен иметь код ULL." ifcVersion="IFC4" identifier="KZ-AR-015" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>UPRIGHT_SURFACE_BENDING</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>ULL</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>IEC 81346-2, Table 3</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Для функции «теплоизоляционный слой» (THERMAL_BARRIER) объект должен иметь код RQA." ifcVersion="IFC4" identifier="KZ-AR-016" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCCOVERING</simpleValue>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>THERMAL_BARRIER</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>RQA</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>IEC 81346-2, Table 3</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+        <specification name="Для функции «облицовка стены» (WALL_FINISH) объект должен иметь код NCB." ifcVersion="IFC4" identifier="KZ-AR-017" description="ТКН: B2D3(4), B2D15(2), B2D15(3)" instructions="При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCCOVERING</simpleValue>
+                    </name>
+                </entity>
+                <property dataType="IFCLABEL">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DeclaredFunction</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>WALL_FINISH</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required">
+                    <value>
+                        <simpleValue>NCB</simpleValue>
+                    </value>
+                    <system>
+                        <simpleValue>IEC 81346-2, Table 3</simpleValue>
+                    </system>
+                </classification>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>KZ TIMSO ar-data — проект</title>
+        <version>0.4.0</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-22</date>
+        <purpose>Проверка данных перед передачей</purpose>
+        <milestone>Передача на проверку</milestone>
+    </info>
+    <specifications>
+        <specification name="Помещение должно иметь проектное назначение из перечня задания." ifcVersion="IFC4" identifier="KZ-AR-004" description="ТКН: B2D2(1), B2D3(4)" instructions="Совпадение с экспликацией и классом помещения требует отдельной сверки.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCLABEL" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>DesignUse</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="OFFICE" />
+                            <xs:enumeration value="SERVER" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Стена должна иметь функциональное обозначение по шаблону учебной структуры." ifcVersion="IFC4" identifier="KZ-AR-005" description="ТКН: B2D3(2), B2D16" instructions="Формат записи не подтверждает связи узлов или выбор функции.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCWALL" />
+                            <xs:enumeration value="IFCWALLELEMENTEDCASE" />
+                            <xs:enumeration value="IFCWALLSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCIDENTIFIER" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FunctionPath</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="=B1=AD[1-9][0-9]*=ULM[1-9][0-9]*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="Дверь должна иметь логический признак временного кода комплектации." ifcVersion="IFC4" identifier="KZ-AR-006" description="ТКН: B2D13(3), B2D15(4)" instructions="Допускаются оба логических значения. Статус кода сверяют со справочником отдельно.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCBOOLEAN" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_AR</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsTemporary</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

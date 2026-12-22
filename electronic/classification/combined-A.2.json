@@ -1,0 +1,25 @@
+{
+  "id": "wall-A.2",
+  "name": "ISO 81346-12, Table A.2",
+  "source": "ISO",
+  "revision": "2018",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "AD",
+      "rds_letter_code": "AD",
+      "definition_ru": "Многослойная конструкция стены",
+      "ifc_entities": [
+        "IfcElementAssembly"
+      ]
+    },
+    {
+      "code": "BD",
+      "rds_letter_code": "BD",
+      "definition_ru": "Несущая конструкция стены",
+      "ifc_entities": [
+        "IfcElementAssembly"
+      ]
+    }
+  ]
+}

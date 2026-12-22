@@ -1,0 +1,15 @@
+{
+  "name": "AR DEMO Temporary register",
+  "source": "DEMO",
+  "revision": "01",
+  "missing_from": {"source":"DEMO", "name":"Door operation packages", "revision":"01"},
+  "entries": [
+    {
+      "code": "TMP-01",
+      "temporary": true,
+      "description": "Учебная комплектация двери с двумя режимами дистанционного управления",
+      "objects": ["32phWYHYb2I92HAjyKCRMs", "2v1xEZUML56Prlq61Bz$mr"],
+      "state": "open"
+    }
+  ]
+}

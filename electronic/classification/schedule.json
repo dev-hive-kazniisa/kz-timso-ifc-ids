@@ -1,0 +1,239 @@
+{
+  "revision": "01",
+  "storeys": [
+    "38jTghjZzAsBLDgxL32GMr",
+    "0cGcy6T8z7WuAmNepYhFkA"
+  ],
+  "spaces": [
+    {
+      "global_id": "1tksEm7r55yRF_02TVf4lx",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "BAA",
+      "name": "Кабинет",
+      "number": "101"
+    },
+    {
+      "global_id": "2xDzwkU9D6rvO7Oi4YhNtZ",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "DAB",
+      "name": "Серверная",
+      "number": "102"
+    },
+    {
+      "global_id": "38EQdbnc90KAUWbrRse39Q",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "BAA",
+      "name": "Кабинет",
+      "number": "201"
+    },
+    {
+      "global_id": "0JkvUcf6XBQPmtk0DoXHDP",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "BAA",
+      "name": "Кабинет",
+      "number": "202"
+    }
+  ],
+  "elements": [
+    {
+      "global_id": "1zxMZx1BbB$vsMa1wPUZ5R",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULK",
+      "name": "Плита 1",
+      "ifc_entity": "IfcSlab"
+    },
+    {
+      "global_id": "027W2do8TEleyFJOnhe_mW",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Стена 1-0",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2mdC$cIIb55vWKlXk0XvZx",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Стена 1-1",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "3U5fCeDar5YxOCNO0RWRt4",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Стена 1-2",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2$FJ7S65z39ObrhUIJFsIr",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Фасад 101",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "32phWYHYb2I92HAjyKCRMs",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "QQC",
+      "name": "Д-101",
+      "ifc_entity": "IfcDoor",
+      "OverallWidth_m": 1.0,
+      "EffectiveClearWidth_m": 0.9
+    },
+    {
+      "global_id": "38VVlzuy5ELv7ehUx1UIA9",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Тыльная стена 101",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "3peTFO1694QPfVuM$PaSdn",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "QQA",
+      "name": "О-101",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "0anhOX3l1B3R7NbZbMPVjd",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Фасад 102",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2EEnFYUf90U8PNhliklPYc",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "QQC",
+      "name": "Д-102",
+      "ifc_entity": "IfcDoor",
+      "OverallWidth_m": 1.0,
+      "EffectiveClearWidth_m": 0.9
+    },
+    {
+      "global_id": "2VqU8sd8zElANdcwqgxGc$",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "ULM",
+      "name": "Тыльная стена 102",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0$KP1LyQDD$hIQvh5fd6ei",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "QQA",
+      "name": "О-102",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "1EGROD1wrAbBED4wVL0$XI",
+      "storey_global_id": "38jTghjZzAsBLDgxL32GMr",
+      "code": "XSB",
+      "name": "Наружный марш",
+      "ifc_entity": "IfcStairFlight"
+    },
+    {
+      "global_id": "1u4rvWgsb879wT7nLGUFPa",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULK",
+      "name": "Плита 2",
+      "ifc_entity": "IfcSlab"
+    },
+    {
+      "global_id": "3THtqH7$92LhIXKCj33K03",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Стена 2-0",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "1sscelJqv3ZvBHr0VMQJVQ",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Стена 2-1",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0YSTfq4IHBuveo0FilBpM0",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Стена 2-2",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "3xXDvEdqbAhu_bdOMogucI",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Фасад 201",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2v1xEZUML56Prlq61Bz$mr",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "QQC",
+      "name": "Д-201",
+      "ifc_entity": "IfcDoor",
+      "OverallWidth_m": 1.0,
+      "EffectiveClearWidth_m": 0.9
+    },
+    {
+      "global_id": "2hqFIzA7D0bBWUUE0XtPQi",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Тыльная стена 201",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2kPgugtY5DNwqi5ukQ_Bvt",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "QQA",
+      "name": "О-201",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "04VCpC7uD2nPJ0O6T38zEh",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Фасад 202",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0s187H6H12cvwdHxUzYDs7",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "QQC",
+      "name": "Д-202",
+      "ifc_entity": "IfcDoor",
+      "OverallWidth_m": 1.0,
+      "EffectiveClearWidth_m": 0.9
+    },
+    {
+      "global_id": "3qU7978Pn3Au6MvzfAjkqJ",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULM",
+      "name": "Тыльная стена 202",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0RRuL2FgjBZxobDDTh8Fo$",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "QQA",
+      "name": "О-202",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "2ogNALP0v4H8ZfYeV1ntDw",
+      "storey_global_id": "0cGcy6T8z7WuAmNepYhFkA",
+      "code": "ULK",
+      "name": "Покрытие",
+      "ifc_entity": "IfcSlab"
+    }
+  ],
+  "classification": {
+    "name": "IEC 81346-2, Table 4",
+    "source": "IEC",
+    "edition": "2019"
+  },
+  "element_classification": {
+    "name": "IEC 81346-2, Table 3",
+    "source": "IEC",
+    "edition": "2019"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "acceptance": false,
+  "ifc_sha256": "c7ed7aebb54ab73f3af5edb35f9dfd1939668ff5a1ccfe8e270358522ed76235",
+  "comparison": [
+    {
+      "global_id": "1tksEm7r55yRF_02TVf4lx",
+      "field": "DesignUse",
+      "related_rule": "KZ-AR-004",
+      "schedule_code": "BAA",
+      "ifc_codes": [
+        "BAA"
+      ],
+      "code_for_use": [
+        "DAB"
+      ],
+      "declared_use": "SERVER"
+    },
+    {
+      "global_id": "027W2do8TEleyFJOnhe_mW",
+      "field": "FunctionPath",
+      "expected": [
+        "=B1=AD1=ULM1"
+      ],
+      "actual": [
+        "=B1=AD2=ULM1"
+      ],
+      "related_rule": "KZ-AR-005"
+    },
+    {
+      "global_id": "2mdC$cIIb55vWKlXk0XvZx",
+      "field": "FunctionPath",
+      "expected": [
+        "=B1=AD2=ULM1"
+      ],
+      "actual": [
+        "=B1=AD1=ULM1"
+      ],
+      "related_rule": "KZ-AR-005"
+    },
+    {
+      "global_id": "32phWYHYb2I92HAjyKCRMs",
+      "field": "IsTemporary",
+      "expected": true,
+      "actual": false,
+      "related_rule": "KZ-AR-006"
+    }
+  ],
+  "ids": [
+    {
+      "rule_id": "KZ-AR-004",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/ar-data.ids",
+      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-005",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 14,
+      "findings": [],
+      "ids_file": "ids/ar-data.ids",
+      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-006",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/ar-data.ids",
+      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    }
+  ]
+}
