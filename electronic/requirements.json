@@ -1,6 +1,6 @@
 {
   "id": "KZ-TIMSO-EXPERTISE",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "status": "draft-pilot",
   "ids_version": "1.0",
   "ifc_schema": "IFC4",
@@ -1036,6 +1036,413 @@
       "facet": null,
       "limit": "Сверка требует проверенных манифеста, справочников, структуры и перечня объектов. Выбрано прямое включение. Номер помещения состоит из номера этажа и двух цифр от 01 до 99.",
       "rationale": "Принята четырёхуровневая структура по ISO 81346-12:2018, 5.5.3. Класс помещения выбирают по IEC 81346-2:2019, таблица 4."
+    },
+    {
+      "id": "KZ-AR-004",
+      "revision": "0.4.0",
+      "text": "Помещение должно иметь проектное назначение из перечня задания.",
+      "tkn": [
+        "B2D2(1)",
+        "B2D3(4)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "ar-data",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCSPACE",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DesignUse",
+        "value": {
+          "enumeration": [
+            "OFFICE",
+            "SERVER"
+          ]
+        }
+      },
+      "limit": "Совпадение с экспликацией и классом помещения требует отдельной сверки.",
+      "rationale": "Состав и формат данных выбраны для двухэтажного учебного здания."
+    },
+    {
+      "id": "KZ-AR-005",
+      "revision": "0.4.0",
+      "text": "Стена должна иметь функциональное обозначение по шаблону учебной структуры.",
+      "tkn": [
+        "B2D3(2)",
+        "B2D16"
+      ],
+      "concept": "ReferenceDesignation",
+      "profile": "ar-data",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCWALL",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:FunctionPath",
+        "value": {
+          "pattern": "=B1=AD[1-9][0-9]*=ULM[1-9][0-9]*"
+        }
+      },
+      "limit": "Формат записи не подтверждает связи узлов или выбор функции.",
+      "rationale": "Состав и формат данных выбраны для двухэтажного учебного здания."
+    },
+    {
+      "id": "KZ-AR-006",
+      "revision": "0.4.0",
+      "text": "Дверь должна иметь логический признак временного кода комплектации.",
+      "tkn": [
+        "B2D13(3)",
+        "B2D15(4)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "ar-data",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCDOOR",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:IsTemporary",
+        "value": null
+      },
+      "limit": "Допускаются оба логических значения. Статус кода сверяют со справочником отдельно.",
+      "rationale": "Состав и формат данных выбраны для двухэтажного учебного здания."
+    },
+    {
+      "id": "KZ-AR-007",
+      "revision": "0.4.0",
+      "text": "У каждого объекта IfcSystem должна быть указана функция из перечня для этой сущности.",
+      "tkn": [
+        "B2D3(4)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCSYSTEM",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": {
+          "enumeration": [
+            "WALL_SYSTEM"
+          ]
+        }
+      },
+      "limit": "Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.",
+      "rationale": "Идентификаторы функций и выбор сущностей IFC заданы в учебном примере."
+    },
+    {
+      "id": "KZ-AR-008",
+      "revision": "0.4.0",
+      "text": "У каждого объекта IfcElementAssembly должна быть указана функция из перечня для этой сущности.",
+      "tkn": [
+        "B2D3(4)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCELEMENTASSEMBLY",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": {
+          "enumeration": [
+            "LAYERED_SEPARATION",
+            "SUPPORT_SYSTEM"
+          ]
+        }
+      },
+      "limit": "Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.",
+      "rationale": "Идентификаторы функций и выбор сущностей IFC заданы в учебном примере."
+    },
+    {
+      "id": "KZ-AR-009",
+      "revision": "0.4.0",
+      "text": "У каждого объекта IfcWall должна быть указана функция из перечня для этой сущности.",
+      "tkn": [
+        "B2D3(4)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCWALL",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": {
+          "enumeration": [
+            "SURFACE_COMPRESSION",
+            "UPRIGHT_SURFACE_BENDING"
+          ]
+        }
+      },
+      "limit": "Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.",
+      "rationale": "Идентификаторы функций и выбор сущностей IFC заданы в учебном примере."
+    },
+    {
+      "id": "KZ-AR-010",
+      "revision": "0.4.0",
+      "text": "У каждого объекта IfcCovering должна быть указана функция из перечня для этой сущности.",
+      "tkn": [
+        "B2D3(4)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCCOVERING",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": {
+          "enumeration": [
+            "THERMAL_BARRIER",
+            "WALL_FINISH"
+          ]
+        }
+      },
+      "limit": "Требуется хотя бы один объект этой группы. Область проверки ограничена отдельным фрагментом стены.",
+      "rationale": "Идентификаторы функций и выбор сущностей IFC заданы в учебном примере."
+    },
+    {
+      "id": "KZ-AR-011",
+      "revision": "0.4.0",
+      "text": "Для функции «стеновая система» (WALL_SYSTEM) объект должен иметь код B.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCSYSTEM",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "ISO 81346-12, Table A.1",
+        "value": "B"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "ISO 81346-12:2018, таблица A.1. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "WALL_SYSTEM"
+      }
+    },
+    {
+      "id": "KZ-AR-012",
+      "revision": "0.4.0",
+      "text": "Для функции «многослойная конструкция стены» (LAYERED_SEPARATION) объект должен иметь код AD.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCELEMENTASSEMBLY",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "ISO 81346-12, Table A.2",
+        "value": "AD"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "ISO 81346-12:2018, таблица A.2. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "LAYERED_SEPARATION"
+      }
+    },
+    {
+      "id": "KZ-AR-013",
+      "revision": "0.4.0",
+      "text": "Для функции «несущая конструкция стены» (SUPPORT_SYSTEM) объект должен иметь код BD.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCELEMENTASSEMBLY",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "ISO 81346-12, Table A.2",
+        "value": "BD"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "ISO 81346-12:2018, таблица A.2. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "SUPPORT_SYSTEM"
+      }
+    },
+    {
+      "id": "KZ-AR-014",
+      "revision": "0.4.0",
+      "text": "Для функции «несущий плоский элемент на сжатие» (SURFACE_COMPRESSION) объект должен иметь код ULM.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCWALL",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "IEC 81346-2, Table 3",
+        "value": "ULM"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "IEC 81346-2:2019, таблица 3. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "SURFACE_COMPRESSION"
+      }
+    },
+    {
+      "id": "KZ-AR-015",
+      "revision": "0.4.0",
+      "text": "Для функции «вертикальный плоский элемент на изгиб» (UPRIGHT_SURFACE_BENDING) объект должен иметь код ULL.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCWALL",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "IEC 81346-2, Table 3",
+        "value": "ULL"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "IEC 81346-2:2019, таблица 3. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "UPRIGHT_SURFACE_BENDING"
+      }
+    },
+    {
+      "id": "KZ-AR-016",
+      "revision": "0.4.0",
+      "text": "Для функции «теплоизоляционный слой» (THERMAL_BARRIER) объект должен иметь код RQA.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCCOVERING",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "IEC 81346-2, Table 3",
+        "value": "RQA"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "IEC 81346-2:2019, таблица 3. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "THERMAL_BARRIER"
+      }
+    },
+    {
+      "id": "KZ-AR-017",
+      "revision": "0.4.0",
+      "text": "Для функции «облицовка стены» (WALL_FINISH) объект должен иметь код NCB.",
+      "tkn": [
+        "B2D3(4)",
+        "B2D15(2)",
+        "B2D15(3)"
+      ],
+      "concept": "ClassificationAssignment",
+      "profile": "wall-functions",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка заявленных данных АР перед передачей",
+      "milestone": "Передача на проверку перед представлением ИМКВЭ",
+      "applicability": "IFCCOVERING",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "classification",
+        "system": "IEC 81346-2, Table 3",
+        "value": "NCB"
+      },
+      "limit": "При отсутствии такой функции выборка пуста. Проверка не устанавливает фактическую работу конструкции или состав сборки.",
+      "rationale": "IEC 81346-2:2019, таблица 3. Связь роли с кодом принята в учебном задании.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DeclaredFunction",
+        "value": "WALL_FINISH"
+      }
     }
   ]
 }

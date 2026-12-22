@@ -1,0 +1,17 @@
+{
+  "id": "temp",
+  "name": "AR DEMO Temporary register",
+  "source": "DEMO",
+  "revision": "01",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "TMP-01",
+      "definition_ru": "Учебная комплектация двери с двумя режимами дистанционного управления",
+      "ifc_entities": [
+        "IfcDoor"
+      ],
+      "rds_letter_code": "TMP"
+    }
+  ]
+}

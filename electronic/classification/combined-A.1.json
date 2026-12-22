@@ -1,0 +1,17 @@
+{
+  "id": "wall-A.1",
+  "name": "ISO 81346-12, Table A.1",
+  "source": "ISO",
+  "revision": "2018",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "B",
+      "rds_letter_code": "B",
+      "definition_ru": "Стеновая система",
+      "ifc_entities": [
+        "IfcSystem"
+      ]
+    }
+  ]
+}

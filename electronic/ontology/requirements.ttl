@@ -13,6 +13,62 @@
     kz:method "IDS" ;
     kz:verifies kz:KZ-AR-003 .
 
+<urn:kz-timso:check:KZ-AR-004> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-004 .
+
+<urn:kz-timso:check:KZ-AR-005> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-005 .
+
+<urn:kz-timso:check:KZ-AR-006> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-006 .
+
+<urn:kz-timso:check:KZ-AR-007> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-007 .
+
+<urn:kz-timso:check:KZ-AR-008> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-008 .
+
+<urn:kz-timso:check:KZ-AR-009> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-009 .
+
+<urn:kz-timso:check:KZ-AR-010> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-010 .
+
+<urn:kz-timso:check:KZ-AR-011> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-011 .
+
+<urn:kz-timso:check:KZ-AR-012> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-012 .
+
+<urn:kz-timso:check:KZ-AR-013> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-013 .
+
+<urn:kz-timso:check:KZ-AR-014> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-014 .
+
+<urn:kz-timso:check:KZ-AR-015> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-015 .
+
+<urn:kz-timso:check:KZ-AR-016> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-016 .
+
+<urn:kz-timso:check:KZ-AR-017> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-017 .
+
 <urn:kz-timso:check:KZ-EXT-001> a kz:CheckRule ;
     kz:method "python:schema" ;
     kz:verifies kz:KZ-EXT-001 .
@@ -209,6 +265,170 @@ kz:KZ-AR-003 a kz:Requirement ;
     kz:purpose "Проверка наличия данных для сопоставления стен и дверных проемов с ведомостью АР; проверка безопасности не выполняется"@ru ;
     kz:requiresProperty <urn:kz-timso:property:OverallHeight> ;
     kz:revision "0.2.1" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-004 a kz:Requirement ;
+    rdfs:label "Помещение должно иметь проектное назначение из перечня задания."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D2(1)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DesignUse> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-005 a kz:Requirement ;
+    rdfs:label "Стена должна иметь функциональное обозначение по шаблону учебной структуры."@ru ;
+    kz:concerns kz:ReferenceDesignation ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D16>,
+        <urn:kz-timso:tkn:B2D3(2)> ;
+    kz:ifcApplicability "IFCWALL" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:FunctionPath> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-006 a kz:Requirement ;
+    rdfs:label "Дверь должна иметь логический признак временного кода комплектации."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D13(3)>,
+        <urn:kz-timso:tkn:B2D15(4)> ;
+    kz:ifcApplicability "IFCDOOR" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:IsTemporary> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-007 a kz:Requirement ;
+    rdfs:label "У каждого объекта IfcSystem должна быть указана функция из перечня для этой сущности."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCSYSTEM" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DeclaredFunction> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-008 a kz:Requirement ;
+    rdfs:label "У каждого объекта IfcElementAssembly должна быть указана функция из перечня для этой сущности."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCELEMENTASSEMBLY" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DeclaredFunction> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-009 a kz:Requirement ;
+    rdfs:label "У каждого объекта IfcWall должна быть указана функция из перечня для этой сущности."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCWALL" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DeclaredFunction> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-010 a kz:Requirement ;
+    rdfs:label "У каждого объекта IfcCovering должна быть указана функция из перечня для этой сущности."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCCOVERING" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DeclaredFunction> ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-011 a kz:Requirement ;
+    rdfs:label "Для функции «стеновая система» (WALL_SYSTEM) объект должен иметь код B."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCSYSTEM AND KZ_Demo_AR.DeclaredFunction = WALL_SYSTEM" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-012 a kz:Requirement ;
+    rdfs:label "Для функции «многослойная конструкция стены» (LAYERED_SEPARATION) объект должен иметь код AD."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCELEMENTASSEMBLY AND KZ_Demo_AR.DeclaredFunction = LAYERED_SEPARATION" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-013 a kz:Requirement ;
+    rdfs:label "Для функции «несущая конструкция стены» (SUPPORT_SYSTEM) объект должен иметь код BD."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCELEMENTASSEMBLY AND KZ_Demo_AR.DeclaredFunction = SUPPORT_SYSTEM" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-014 a kz:Requirement ;
+    rdfs:label "Для функции «несущий плоский элемент на сжатие» (SURFACE_COMPRESSION) объект должен иметь код ULM."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCWALL AND KZ_Demo_AR.DeclaredFunction = SURFACE_COMPRESSION" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-015 a kz:Requirement ;
+    rdfs:label "Для функции «вертикальный плоский элемент на изгиб» (UPRIGHT_SURFACE_BENDING) объект должен иметь код ULL."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCWALL AND KZ_Demo_AR.DeclaredFunction = UPRIGHT_SURFACE_BENDING" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-016 a kz:Requirement ;
+    rdfs:label "Для функции «теплоизоляционный слой» (THERMAL_BARRIER) объект должен иметь код RQA."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCCOVERING AND KZ_Demo_AR.DeclaredFunction = THERMAL_BARRIER" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-017 a kz:Requirement ;
+    rdfs:label "Для функции «облицовка стены» (WALL_FINISH) объект должен иметь код NCB."@ru ;
+    kz:concerns kz:ClassificationAssignment ;
+    kz:derivedFrom <urn:kz-timso:tkn:B2D15(2)>,
+        <urn:kz-timso:tkn:B2D15(3)>,
+        <urn:kz-timso:tkn:B2D3(4)> ;
+    kz:ifcApplicability "IFCCOVERING AND KZ_Demo_AR.DeclaredFunction = WALL_FINISH" ;
+    kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
+    kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
+    kz:revision "0.4.0" ;
     kz:verificationStatus "implemented" .
 
 kz:KZ-EXT-001 a kz:Requirement ;
@@ -677,6 +897,26 @@ kz:OverallHeight kz:dictionaryEntry <urn:kz-timso:property:OverallHeight> .
 
 kz:OverallWidth kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
 
+<urn:kz-timso:property:DesignUse> a kz:PropertyDefinition ;
+    rdfs:label "Проектное назначение помещения"@ru ;
+    rdfs:comment "Назначение по заданию на передачу. OFFICE означает офис, SERVER означает серверную."@ru ;
+    kz:dataType "IfcLabel" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_Demo_AR.DesignUse" ;
+    kz:revision "0.4.0" ;
+    kz:source "Учебное задание АР профиля 0.4.0" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:FunctionPath> a kz:PropertyDefinition ;
+    rdfs:label "Функциональное обозначение стены"@ru ;
+    rdfs:comment "Путь в учебной функциональной структуре от системы B через AD до элемента ULM."@ru ;
+    kz:dataType "IfcIdentifier" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_Demo_AR.FunctionPath" ;
+    kz:revision "0.4.0" ;
+    kz:source "Учебное задание АР профиля 0.4.0" ;
+    kz:unitPolicy "not-applicable" .
+
 <urn:kz-timso:property:GlobalId> a kz:PropertyDefinition ;
     rdfs:label "GlobalId"@ru ;
     rdfs:comment "Глобальный идентификатор экземпляра IfcRoot по схеме IFC."@ru ;
@@ -685,6 +925,16 @@ kz:OverallWidth kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
     kz:ifcPath "IfcRoot.GlobalId" ;
     kz:revision "0.2.1" ;
     kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:IsTemporary> a kz:PropertyDefinition ;
+    rdfs:label "Временный код комплектации"@ru ;
+    rdfs:comment "Истина означает, что код комплектации двери временный. Ложь означает постоянный код."@ru ;
+    kz:dataType "IfcBoolean" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_Demo_AR.IsTemporary" ;
+    kz:revision "0.4.0" ;
+    kz:source "Учебное задание АР профиля 0.4.0" ;
     kz:unitPolicy "not-applicable" .
 
 <urn:kz-timso:property:IsExternal> a kz:PropertyDefinition ;
@@ -745,6 +995,16 @@ kz:OverallWidth kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
     kz:ifcPath "IfcRoot.Name" ;
     kz:revision "0.2.1" ;
     kz:source "buildingSMART IFC4 ADD2 TC1 IfcRoot" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:DeclaredFunction> a kz:PropertyDefinition ;
+    rdfs:label "Заявленная функция объекта стены"@ru ;
+    rdfs:comment "Роль объекта в учебном фрагменте стены. Перечень ролей зависит от сущности IFC."@ru ;
+    kz:dataType "IfcLabel" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_Demo_AR.DeclaredFunction" ;
+    kz:revision "0.4.0" ;
+    kz:source "Учебное задание АР профиля 0.4.0" ;
     kz:unitPolicy "not-applicable" .
 
 <urn:kz-timso:property:SiteOfInstallation> a kz:PropertyDefinition ;

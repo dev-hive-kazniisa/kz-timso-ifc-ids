@@ -1,20 +1,20 @@
 {
   "profile": "KZ-TIMSO-EXPERTISE",
-  "revision": "0.3.1",
+  "revision": "0.4.0",
   "profiles": [
     "ar-pilot",
     "core",
     "semantic"
   ],
-  "run_id": "343ebc7d-4772-4e27-8582-f79b18856985",
-  "timestamp_utc": "2026-12-14T12:54:44.847156+00:00",
-  "container": "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/pass.ifc",
+  "run_id": "262c073f-d5a1-400d-8938-721bbbc9255e",
+  "timestamp_utc": "2026-12-22T04:34:30.569885+00:00",
+  "container": "pass.ifc",
   "container_sha256": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
   "ifc_schema": "IFC4",
   "container_id": "DEMO-AR-IFC",
   "container_revision": "02",
   "manifest_sha256": "721011ddc947c68c4d07bf14568102445017f96966d142a5d88203d1d3fa5c25",
-  "manifest_path": "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/delivery.json",
+  "manifest_path": "delivery.json",
   "tool_versions": {
     "ifcopenshell": "0.9.0.post1",
     "ifctester": "0.9.0",
@@ -22,52 +22,15 @@
     "rdflib": "7.6.0"
   },
   "build": {
-    "id": "sha256:35a06420c54952c6b1894959f860243a61749c4d170cf4a02df00b9a5474b92d",
-    "files": {
-      "data/adaptation-decisions.json": "e339339756959d67b18833c99a3a8fede69d24b9e3b8b9dfc11a007b452cf3c0",
-      "data/delivery-manifest.example.json": "0882e886e5f47568d731e49fffd33ab3d8890445a0d4f6a78223c26975eb4081",
-      "data/ifc-mapping.csv": "90c21e35ba89fbc25534bb9a41a2abdb829be9d755ba4540190413220ef2ce79",
-      "data/properties.json": "5ee758cea10c8a08afdcae0a3a5f46da9bad31601b42cec42acab0c60c37c9f2",
-      "data/requirements.json": "157359e67b86964f21e1c28cab4591e14831e8cc39275d577997e5ddedf347a0",
-      "data/semantic-crosswalk.json": "aeb215fbf595e50337e34676dacb7aa99822d768a1f71867380a5492774779e8",
-      "data/source-matrix.json": "7267ba6647b8a918efe986c328bae5f41097709e82da7922245360dcf2200490",
-      "ids/ar-pilot.ids": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
-      "ids/core.ids": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
-      "ids/spatial.ids": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
-      "ontology/example.ttl": "9fe3df64de91be1228f188502d32550c19fead813cb181316df8bb9c445db2c3",
-      "ontology/requirements.ttl": "e2903e5f50c402a34a44e4ec67ea6f13bc7ee5aa96607b4993065f960a124a45",
-      "ontology/timso.ttl": "2276659cc2384d4e98c19819e14127cda7dca358c98e42cd7d53432822d4cc47",
-      "requirements.lock.txt": "0d233ca9ae9bcc4decc1069ad5c52ea0a58ba719a7ff3e1ef0bae0298fd7be50",
-      "requirements.txt": "dbccb2a22e2fc56d276353c5a5bad23153d90f716d5e178409b4869e08ee0b29",
-      "scripts/build.py": "25671fbc0513e621ffb02beb64dc570d461c167d5af1f19aa5a771b1b53c527a",
-      "scripts/check_building.py": "8c029d3f29f910e7fb64e15be6a65303206914a64809176db72178cfd71500c0",
-      "scripts/check_door_widths.py": "88d5112359891b1acad842024724570fc9ff2fb38743e41fd746909787b68ebf",
-      "scripts/check_package.py": "c78ff7164c192a425580e2c80f840098f025fc2affef6bcdc47d0c32c3328423",
-      "scripts/check_space_schedule.py": "f66b1ad7743e1adae04adaf34dbfa9d546df49ee69731793dce0718b424787c1",
-      "scripts/check_wall_rds.py": "a51da6358e86c31278aeeaefcfd0e15ff23216c12e25e1d6636f7bc6a255ab8a",
-      "scripts/contract.py": "98df7bf56f31a19d87ebc2fa5e1c0479db3feb25a31d0741c4a8f33798e5371f",
-      "scripts/create_fixtures.py": "0013efb0e3066eaadce89a8856363ebf3ece1e32e75d11479b24a0d6c312ba04",
-      "scripts/length_units.py": "d5068a4bd20adcb3dd35e7adf6468292222b262267649a6f231e92b5be7984ce",
-      "scripts/project_paths.py": "84c8ba7ba18546f7b53cedd0b9edec14e1575f5ccb2707598c76535f4ec58a0e",
-      "scripts/reporting.py": "8c20fe9086b7ce8b00fbbb26d8d7bb7e140128537fc1e1dcc6fed805d8a2063c",
-      "scripts/semantic.py": "4b77e2153b5a12268868fd37e5f9b6627a05bed28a54aeba3618c81155020a47",
-      "scripts/source_matrix.py": "8cd30122f3b3e44c665ea1d28da3f6624b2ea6900dff5240dbe440a70fe66cd2",
-      "scripts/spatial.py": "9e7daffd96d627ac0fdaa49e1d3dabab1d922f48e07104acb955a30c02c259d6",
-      "scripts/validate_ifc.py": "e2494806a75f14bf207071ea60c5120afccab56976dccbd2db7a039633bfd669",
-      "vendor/bcf-2.1/markup.xsd": "15e9af22065870d93ad45431147748adc5b32ef830d6dfe7b4eb10cf5e6c4441",
-      "vendor/bcf-2.1/project.xsd": "a1b45e394cadf076209f22ec9f2225039932f580a50cd898c14c4cb9b1c9d5d2",
-      "vendor/bcf-2.1/version.xsd": "bb1d108e349423fef4a69ecc1648797e7e73a18ee994bcdf98f978a6a3adf899",
-      "vendor/bcf-2.1/visinfo.xsd": "c46100eeab8211ecd62b888fdb41d1c0c47b74fa210e35da18259ddf6156e7b9",
-      "vendor/ids-1.0/ids.xsd": "8975dc18bd18f08a345a430a22bf317a54d94671b7db01400042fa43b6c0d1f3"
-    }
+    "id": "sha256:2f35a357ea1b4fdc41c1583e2015934bb9ab7d4c8dd49b56fad4ae1f3b485f6e"
   },
-  "registry_sha256": "157359e67b86964f21e1c28cab4591e14831e8cc39275d577997e5ddedf347a0",
+  "registry_sha256": "d922331f76dbe123b870ce9de8f66b604631adcfd3fb2d1899e98c826fe3fd33",
   "status": "DEMO_CHECKS_PASSED",
   "coverage": {
     "PASS": 23,
     "NOT_APPLICABLE": 2,
     "PLANNED": 8,
-    "EXCLUDED_BY_PROFILE": 10
+    "EXCLUDED_BY_PROFILE": 24
   },
   "results": [
     {
@@ -77,9 +40,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-IDS-002",
@@ -88,9 +51,9 @@
       "checked_count": 24,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-IDS-003",
@@ -99,20 +62,21 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
+      "engine_status": "PASS",
       "rule_id": "KZ-IDS-004",
       "rule_revision": "0.2.1",
       "status": "PASS",
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-IDS-005",
@@ -121,9 +85,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-IDS-006",
@@ -132,9 +96,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-IDS-007",
@@ -143,20 +107,21 @@
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
+      "engine_status": "NOT_APPLICABLE",
       "rule_id": "KZ-IDS-008",
       "rule_revision": "0.2.1",
       "status": "NOT_APPLICABLE",
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "cb5e26c4238b5dcab2d31b07e61d3c7ec5f9d85bb12e43a4a1288c865e9700f9",
+      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-AR-001",
@@ -165,9 +130,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
+      "ids_sha256": "9764b810d4bde74737f0fbb2a69b35f1782762722453be900515d3f6f128d72a",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-AR-002",
@@ -176,9 +141,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
+      "ids_sha256": "9764b810d4bde74737f0fbb2a69b35f1782762722453be900515d3f6f128d72a",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-AR-003",
@@ -187,9 +152,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "a82bdd3ff8844033bf48b6b85b2c678362ca766ddb108da6d3d9cf936cdcb113",
+      "ids_sha256": "9764b810d4bde74737f0fbb2a69b35f1782762722453be900515d3f6f128d72a",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-EXT-001",
@@ -391,6 +356,90 @@
       "status": "EXCLUDED_BY_PROFILE",
       "findings": [],
       "rule_revision": "0.3.1"
+    },
+    {
+      "rule_id": "KZ-AR-004",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-005",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-006",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-007",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-008",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-009",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-010",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-011",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-012",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-013",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-014",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-015",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-016",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-017",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.4.0"
     }
   ],
   "not_checked": [
@@ -411,12 +460,27 @@
     "KZ-LOC-007",
     "KZ-LOC-008",
     "KZ-LOC-009",
-    "KZ-LOC-010"
+    "KZ-LOC-010",
+    "KZ-AR-004",
+    "KZ-AR-005",
+    "KZ-AR-006",
+    "KZ-AR-007",
+    "KZ-AR-008",
+    "KZ-AR-009",
+    "KZ-AR-010",
+    "KZ-AR-011",
+    "KZ-AR-012",
+    "KZ-AR-013",
+    "KZ-AR-014",
+    "KZ-AR-015",
+    "KZ-AR-016",
+    "KZ-AR-017"
   ],
   "acceptance": false,
   "decision": "Technical checks only; national class semantics, design safety and human acceptance remain outside this result.",
   "artifacts": {
-    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.ttl": "c1cdcadc41fd4cfa9a4422e473f841f5dce07c74eff0aaf57d9c063921196137",
-    "/mnt/g/kz-timso-ifc-ids-work/evidence/governance-validation/walkthrough/02/result.bcf": "2b056e75c577cdef157efdab52b13665565a4ffe0fe24eb816d22f51c44c0290"
-  }
+    "result.ttl": "8eddefd304dd01f5d47e062a3327c85f1e6477d8a8bb307fe66ae88b784046af",
+    "result.bcf": "347b427594851603b1d28ea9fcb220bf57810d3216117f2fb44b228cc7e7da73"
+  },
+  "source_rdf_sha256": "f37e5b1ba7ddfce4bcbcac266994a987bbc7605667c6666b7c782d9562b2f59b"
 }

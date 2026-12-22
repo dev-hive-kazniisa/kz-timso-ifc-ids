@@ -1,0 +1,25 @@
+{
+  "id": "systems",
+  "name": "ISO 81346-12, A.1/A.2",
+  "revision": "2018",
+  "source": "ISO",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "B",
+      "rds_letter_code": "B",
+      "definition_ru": "Стеновая система",
+      "ifc_entities": [
+        "IfcSystem"
+      ]
+    },
+    {
+      "code": "AD",
+      "rds_letter_code": "AD",
+      "definition_ru": "Стеновая конструкция",
+      "ifc_entities": [
+        "IfcSystem"
+      ]
+    }
+  ]
+}

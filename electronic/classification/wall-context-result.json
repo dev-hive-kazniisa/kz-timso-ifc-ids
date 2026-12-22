@@ -1,0 +1,231 @@
+{
+  "acceptance": false,
+  "ifc_sha256": "a286a6bc80a9d0172db53037208831d60979c03adefa3f8ef91faf895f12173f",
+  "comparison": [
+    {
+      "key": "W1",
+      "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+      "field": "classification",
+      "expected": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "2019",
+          "ULM"
+        ]
+      ],
+      "actual": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "DEMO-WRONG",
+          "ULM"
+        ]
+      ]
+    },
+    {
+      "key": "W2",
+      "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+      "field": "classification",
+      "expected": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "2019",
+          "ULL"
+        ]
+      ],
+      "actual": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "DEMO-WRONG",
+          "ULL"
+        ]
+      ]
+    },
+    {
+      "key": "I",
+      "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+      "field": "classification",
+      "expected": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "2019",
+          "RQA"
+        ]
+      ],
+      "actual": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "DEMO-WRONG",
+          "RQA"
+        ]
+      ]
+    },
+    {
+      "key": "C",
+      "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+      "field": "classification",
+      "expected": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "2019",
+          "NCB"
+        ]
+      ],
+      "actual": [
+        [
+          "IEC 81346-2, Table 3",
+          "IEC",
+          "DEMO-WRONG",
+          "NCB"
+        ]
+      ]
+    },
+    {
+      "key": "C",
+      "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+      "field": "assembly",
+      "expected": [
+        "207hLfPJrPFwKJwYGCyKMl"
+      ],
+      "actual": [
+        "1uTFlFQQbKLwGZ_18_jytX"
+      ]
+    }
+  ],
+  "ids": [
+    {
+      "rule_id": "KZ-AR-007",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-008",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-009",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-010",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-011",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-012",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-013",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-014",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-015",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-016",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-AR-017",
+      "rule_revision": "0.4.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/wall-functions.ids",
+      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    }
+  ]
+}

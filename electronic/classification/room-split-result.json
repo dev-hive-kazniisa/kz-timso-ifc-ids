@@ -1,0 +1,128 @@
+{
+  "acceptance": false,
+  "ifc_sha256": "1742acdb94bb59bc490de173dcc2f09201681f79a16e6e686be7cfab5c260550",
+  "comparison": [
+    {
+      "global_id": "1tksEm7r55yRF_02TVf4lx",
+      "field": "DesignUse",
+      "related_rule": "KZ-AR-004",
+      "schedule_code": "BAA",
+      "ifc_codes": [
+        "12"
+      ],
+      "code_for_use": [
+        "BAA"
+      ],
+      "declared_use": "OFFICE"
+    }
+  ],
+  "ids": [
+    {
+      "rule_id": "KZ-LOC-001",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-002",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-003",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-004",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-005",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 1,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-006",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 2,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-LOC-007",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 4,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    },
+    {
+      "engine_status": "PASS",
+      "rule_id": "KZ-LOC-008",
+      "rule_revision": "0.3.1",
+      "status": "FAIL",
+      "checked_count": 4,
+      "findings": [
+        {
+          "global_id": "1tksEm7r55yRF_02TVf4lx",
+          "step_id": 107,
+          "reason": "classification_system_code_not_paired"
+        }
+      ],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0",
+      "additional_check": "classification_system_code_pair"
+    },
+    {
+      "rule_id": "KZ-LOC-009",
+      "rule_revision": "0.3.0",
+      "status": "PASS",
+      "checked_count": 26,
+      "findings": [],
+      "ids_file": "ids/spatial.ids",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_version": "1.0",
+      "specification_version": "0.4.0"
+    }
+  ]
+}

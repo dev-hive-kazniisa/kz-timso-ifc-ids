@@ -1,8 +1,8 @@
 {
-  "run_id": "948b8d0e-60a6-4ed6-959e-34e79b31ad1a",
+  "run_id": "14a8388b-b473-4b66-ba10-c74c4d859104",
   "container_sha256": "35bd841dadae59b76620a2d153991ed6f7f60a01df7b3871c43ddbcdb2642b02",
   "manifest_sha256": "d5c276dc3d365d113b00966137bd469f83742bf76a617ff86d7d761b8cea3806",
-  "revision": "0.3.1",
+  "revision": "0.4.0",
   "tool_versions": {
     "ifcopenshell": "0.9.0.post1",
     "ifctester": "0.9.0",
@@ -17,9 +17,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-002",
@@ -28,9 +28,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-003",
@@ -39,9 +39,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-004",
@@ -50,9 +50,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-005",
@@ -61,9 +61,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-006",
@@ -72,9 +72,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-007",
@@ -83,20 +83,21 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
+      "engine_status": "PASS",
       "rule_id": "KZ-LOC-008",
       "rule_revision": "0.3.1",
       "status": "PASS",
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-009",
@@ -105,9 +106,9 @@
       "checked_count": 26,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "a8158bbaab5074f5b20e74fd3c560ebbacfebef6d5adf36dae695de698fe8942",
+      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
       "ids_version": "1.0",
-      "specification_version": "0.3.1"
+      "specification_version": "0.4.0"
     },
     {
       "rule_id": "KZ-LOC-010",
