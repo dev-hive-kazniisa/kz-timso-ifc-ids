@@ -21,8 +21,7 @@
     "revision": "01"
   },
   "issue_policy": {
-    "assigned_to": "DEMO-AR-REVIEWER",
-    "due_date": "2026-12-15T00:00:00Z"
+    "assigned_to": "DEMO-AR-REVIEWER"
   },
   "container": {
     "id": "MODEL-ids-errors",

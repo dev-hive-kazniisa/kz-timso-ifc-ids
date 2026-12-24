@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "acceptance": false,
+  "objects": [
+    {
+      "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+      "role": "W1",
+      "designation": "-ULM1",
+      "location": "direct"
+    }
+  ],
+  "findings": [],
+  "ids": [
+    {
+      "rule_id": "KZ-AR-009",
+      "status": "PASS"
+    },
+    {
+      "rule_id": "KZ-AR-014",
+      "status": "PASS",
+      "selection": {
+        "expected_count": 1,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SURFACE_COMPRESSION",
+        "candidates": 1,
+        "selected": 1,
+        "excluded": 0,
+        "reasons": {
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 15,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "KZ-AR-015",
+      "status": "NOT_APPLICABLE",
+      "selection": {
+        "expected_count": 1,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "UPRIGHT_SURFACE_BENDING",
+        "candidates": 1,
+        "selected": 0,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 15,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
+  "ifc_sha256": "c7a5f8c507ca90bd4cdb8307edbf941b25460697efc63eee539f14fa466c116b"
+}

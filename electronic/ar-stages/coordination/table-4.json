@@ -1,0 +1,25 @@
+{
+  "id": "urn:demo:iec:table:4",
+  "name": "IEC 81346-2, Table 4",
+  "source": "IEC",
+  "revision": "2019",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "BAA",
+      "definition_ru": "Кабинет",
+      "ifc_entities": [
+        "IfcSpace"
+      ],
+      "rds_letter_code": "BAA"
+    },
+    {
+      "code": "DAB",
+      "definition_ru": "Серверная",
+      "ifc_entities": [
+        "IfcSpace"
+      ],
+      "rds_letter_code": "DAB"
+    }
+  ]
+}

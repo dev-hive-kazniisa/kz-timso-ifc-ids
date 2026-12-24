@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_door" targetNamespace="urn:kz-timso:bpmn:0.5.0">
+  <bpmn:process id="Process_door" name="Отбор наружных дверей" isExecutable="false">
+    <bpmn:startEvent id="start" name="Одна дверь">
+      <bpmn:outgoing>Flow_start_read</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="read" name="Проверить тип&#10;IsExternal&#10;KZ-AR-018">
+      <bpmn:documentation>KZ-AR-018 Каждая дверь должна иметь логический признак наружного расположения.</bpmn:documentation>
+      <bpmn:incoming>Flow_start_read</bpmn:incoming>
+      <bpmn:outgoing>Flow_read_typed</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="typed" name="Есть значение&#10;IfcBoolean?">
+      <bpmn:incoming>Flow_read_typed</bpmn:incoming>
+      <bpmn:outgoing>Flow_typed_external</bpmn:outgoing>
+      <bpmn:outgoing>Flow_typed_invalid</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="invalid" name="Отметить ошибку&#10;признака двери&#10;KZ-AR-018">
+      <bpmn:documentation>KZ-AR-018 Каждая дверь должна иметь логический признак наружного расположения.</bpmn:documentation>
+      <bpmn:incoming>Flow_typed_invalid</bpmn:incoming>
+      <bpmn:outgoing>Flow_invalid_fix</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="fix" name="Исправить данные">
+      <bpmn:incoming>Flow_invalid_fix</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="external" name="Наружная&#10;дверь?">
+      <bpmn:incoming>Flow_typed_external</bpmn:incoming>
+      <bpmn:outgoing>Flow_external_check</bpmn:outgoing>
+      <bpmn:outgoing>Flow_external_skip</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="skip" name="Вне отбора KZ-AR-019">
+      <bpmn:incoming>Flow_external_skip</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="check" name="Проверить тип&#10;FireExit&#10;KZ-AR-019">
+      <bpmn:documentation>KZ-AR-019 У наружной двери должен быть указан признак эвакуационного выхода.</bpmn:documentation>
+      <bpmn:incoming>Flow_external_check</bpmn:incoming>
+      <bpmn:outgoing>Flow_check_boolean</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="boolean" name="Есть значение&#10;IfcBoolean?">
+      <bpmn:incoming>Flow_check_boolean</bpmn:incoming>
+      <bpmn:outgoing>Flow_boolean_pass</bpmn:outgoing>
+      <bpmn:outgoing>Flow_boolean_missing</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="missing" name="Отметить ошибку&#10;свойства FireExit&#10;KZ-AR-019">
+      <bpmn:documentation>KZ-AR-019 У наружной двери должен быть указан признак эвакуационного выхода.</bpmn:documentation>
+      <bpmn:incoming>Flow_boolean_missing</bpmn:incoming>
+      <bpmn:outgoing>Flow_missing_fail</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="fail" name="Исправить данные">
+      <bpmn:incoming>Flow_missing_fail</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="pass" name="Требование выполнено">
+      <bpmn:incoming>Flow_boolean_pass</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_start_read" sourceRef="start" targetRef="read"/>
+    <bpmn:sequenceFlow id="Flow_read_typed" sourceRef="read" targetRef="typed"/>
+    <bpmn:sequenceFlow id="Flow_typed_external" sourceRef="typed" targetRef="external" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">$typed</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_typed_invalid" sourceRef="typed" targetRef="invalid" name="Нет">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">not($typed)</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_invalid_fix" sourceRef="invalid" targetRef="fix"/>
+    <bpmn:sequenceFlow id="Flow_external_check" sourceRef="external" targetRef="check" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">$external</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_external_skip" sourceRef="external" targetRef="skip" name="Нет">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">not($external)</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_check_boolean" sourceRef="check" targetRef="boolean"/>
+    <bpmn:sequenceFlow id="Flow_boolean_pass" sourceRef="boolean" targetRef="pass" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">$boolean</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_boolean_missing" sourceRef="boolean" targetRef="missing" name="Нет">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">not($boolean)</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_missing_fail" sourceRef="missing" targetRef="fail"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_door">
+    <bpmndi:BPMNPlane id="Plane_door" bpmnElement="Process_door">
+      <bpmndi:BPMNShape id="Shape_start" bpmnElement="start">
+        <dc:Bounds x="53" y="39" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="0" y="85" width="144" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_read" bpmnElement="read">
+        <dc:Bounds x="152" y="17" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_typed" bpmnElement="typed" isMarkerVisible="true">
+        <dc:Bounds x="258" y="161" width="54" height="54"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="7" y="138" width="238" height="100"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_invalid" bpmnElement="invalid">
+        <dc:Bounds x="468" y="147" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_fix" bpmnElement="fix">
+        <dc:Bounds x="582" y="253" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="467" y="299" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_external" bpmnElement="external" isMarkerVisible="true">
+        <dc:Bounds x="258" y="338" width="54" height="54"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="7" y="315" width="238" height="100"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_skip" bpmnElement="skip">
+        <dc:Bounds x="582" y="346" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="467" y="392" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_check" bpmnElement="check">
+        <dc:Bounds x="152" y="423" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_boolean" bpmnElement="boolean" isMarkerVisible="true">
+        <dc:Bounds x="258" y="551" width="54" height="54"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="7" y="528" width="238" height="100"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_missing" bpmnElement="missing">
+        <dc:Bounds x="468" y="537" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_fail" bpmnElement="fail">
+        <dc:Bounds x="582" y="661" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="467" y="707" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_pass" bpmnElement="pass">
+        <dc:Bounds x="266" y="661" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="151" y="707" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_Flow_start_read" bpmnElement="Flow_start_read">
+        <di:waypoint x="91" y="58"/>
+        <di:waypoint x="152" y="58"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_read_typed" bpmnElement="Flow_read_typed">
+        <di:waypoint x="285" y="99"/>
+        <di:waypoint x="285" y="161"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_typed_external" bpmnElement="Flow_typed_external">
+        <di:waypoint x="285" y="215"/>
+        <di:waypoint x="285" y="338"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="288" y="263" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_typed_invalid" bpmnElement="Flow_typed_invalid">
+        <di:waypoint x="312" y="188"/>
+        <di:waypoint x="468" y="188"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="368" y="158" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_invalid_fix" bpmnElement="Flow_invalid_fix">
+        <di:waypoint x="601" y="229"/>
+        <di:waypoint x="601" y="253"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_external_check" bpmnElement="Flow_external_check">
+        <di:waypoint x="285" y="392"/>
+        <di:waypoint x="285" y="423"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="288" y="394" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_external_skip" bpmnElement="Flow_external_skip">
+        <di:waypoint x="312" y="365"/>
+        <di:waypoint x="582" y="365"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="425" y="335" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_check_boolean" bpmnElement="Flow_check_boolean">
+        <di:waypoint x="285" y="505"/>
+        <di:waypoint x="285" y="551"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_boolean_pass" bpmnElement="Flow_boolean_pass">
+        <di:waypoint x="285" y="605"/>
+        <di:waypoint x="285" y="661"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="288" y="620" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_boolean_missing" bpmnElement="Flow_boolean_missing">
+        <di:waypoint x="312" y="578"/>
+        <di:waypoint x="468" y="578"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="368" y="548" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_missing_fail" bpmnElement="Flow_missing_fail">
+        <di:waypoint x="601" y="619"/>
+        <di:waypoint x="601" y="661"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

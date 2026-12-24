@@ -1,0 +1,19 @@
+{
+  "project": "UCM-AR",
+  "revision": "01",
+  "milestone": "handover",
+  "purpose": "Проверка данных АР",
+  "information_requirements": {
+    "id": "UCM-handover",
+    "revision": "01"
+  },
+  "brief": {
+    "id": "UCM-AR",
+    "revision": "01"
+  },
+  "ifc_sha256": "2bf1c2f4b170a6a972d0ea131894c046eb3e843c5854997f7df7863e0a0abd88",
+  "source_sha256": "59e0bf761128780d09eb9e1d7dd10679a28d8f5620373b725a29aac234c8c024",
+  "schedule_sha256": "cf2c4bbd3f6da3d4df8d603fc5ad006de24b002a075fd1a23d091d435ece96c6",
+  "brief_sha256": "e383a0abf2e14915573bee04c7851b41a187783b54cbf7cbeeaf2bdf075b541a",
+  "ids_sha256": "caba9d56115850b635c40dacab2c70ed9e704d74257e72224526cfba99ef9eff"
+}

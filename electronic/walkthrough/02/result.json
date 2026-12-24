@@ -1,19 +1,19 @@
 {
   "profile": "KZ-TIMSO-EXPERTISE",
-  "revision": "0.4.0",
+  "revision": "0.5.0",
   "profiles": [
     "ar-pilot",
     "core",
     "semantic"
   ],
-  "run_id": "262c073f-d5a1-400d-8938-721bbbc9255e",
-  "timestamp_utc": "2026-12-22T04:34:30.569885+00:00",
+  "run_id": "68bf0854-6fb2-4994-aa4f-f5e3328be6b7",
+  "timestamp_utc": "2026-12-24T13:08:21.824523+00:00",
   "container": "pass.ifc",
   "container_sha256": "a48180647355d99e49766ee864048c6e7d60495192149ee38e30e940e96dcc4c",
   "ifc_schema": "IFC4",
   "container_id": "DEMO-AR-IFC",
   "container_revision": "02",
-  "manifest_sha256": "721011ddc947c68c4d07bf14568102445017f96966d142a5d88203d1d3fa5c25",
+  "manifest_sha256": "e66bbb6f1e1b3f72367789eef16f7f6ffc6487a205f86ab886138d4592ffa0db",
   "manifest_path": "delivery.json",
   "tool_versions": {
     "ifcopenshell": "0.9.0.post1",
@@ -22,15 +22,15 @@
     "rdflib": "7.6.0"
   },
   "build": {
-    "id": "sha256:2f35a357ea1b4fdc41c1583e2015934bb9ab7d4c8dd49b56fad4ae1f3b485f6e"
+    "id": "sha256:64cd375cf3edf667f4384f87257ff9366cc33e3b93d70b3a0ede9a61198bf64e"
   },
-  "registry_sha256": "d922331f76dbe123b870ce9de8f66b604631adcfd3fb2d1899e98c826fe3fd33",
+  "registry_sha256": "e24f1d9db5a1e3b21d5cac6b946c3a54d677827b18b10862ea337f6d06c35487",
   "status": "DEMO_CHECKS_PASSED",
   "coverage": {
     "PASS": 23,
     "NOT_APPLICABLE": 2,
     "PLANNED": 8,
-    "EXCLUDED_BY_PROFILE": 24
+    "EXCLUDED_BY_PROFILE": 29
   },
   "results": [
     {
@@ -40,9 +40,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-IDS-002",
@@ -51,9 +51,9 @@
       "checked_count": 24,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-IDS-003",
@@ -62,9 +62,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "engine_status": "PASS",
@@ -74,9 +74,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-IDS-005",
@@ -85,9 +85,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-IDS-006",
@@ -96,9 +96,9 @@
       "checked_count": 3,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-IDS-007",
@@ -107,9 +107,9 @@
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "engine_status": "NOT_APPLICABLE",
@@ -119,9 +119,9 @@
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/core.ids",
-      "ids_sha256": "1b211af53aefb4562ef6cf7689ec95ba26b391a7cb69c12f2e8ca2186fa6ffff",
+      "ids_sha256": "5a0bf062e81241672b42c46439d571449531cf3deaffea3941bce996b49082b0",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-001",
@@ -130,9 +130,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "9764b810d4bde74737f0fbb2a69b35f1782762722453be900515d3f6f128d72a",
+      "ids_sha256": "437d66557d533619cc7d3e0519a2f250b9c5c57f102317b615397e3bf134e240",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-002",
@@ -141,9 +141,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "9764b810d4bde74737f0fbb2a69b35f1782762722453be900515d3f6f128d72a",
+      "ids_sha256": "437d66557d533619cc7d3e0519a2f250b9c5c57f102317b615397e3bf134e240",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-003",
@@ -152,9 +152,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/ar-pilot.ids",
-      "ids_sha256": "9764b810d4bde74737f0fbb2a69b35f1782762722453be900515d3f6f128d72a",
+      "ids_sha256": "437d66557d533619cc7d3e0519a2f250b9c5c57f102317b615397e3bf134e240",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-EXT-001",
@@ -440,6 +440,36 @@
       "status": "EXCLUDED_BY_PROFILE",
       "findings": [],
       "rule_revision": "0.4.0"
+    },
+    {
+      "rule_id": "KZ-AR-018",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.5.0"
+    },
+    {
+      "rule_id": "KZ-AR-019",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.5.0"
+    },
+    {
+      "rule_id": "KZ-AR-020",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.5.0"
+    },
+    {
+      "rule_id": "KZ-AR-021",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.5.0"
+    },
+    {
+      "rule_id": "KZ-AR-022",
+      "status": "EXCLUDED_BY_PROFILE",
+      "findings": [],
+      "rule_revision": "0.5.0"
     }
   ],
   "not_checked": [
@@ -474,13 +504,18 @@
     "KZ-AR-014",
     "KZ-AR-015",
     "KZ-AR-016",
-    "KZ-AR-017"
+    "KZ-AR-017",
+    "KZ-AR-018",
+    "KZ-AR-019",
+    "KZ-AR-020",
+    "KZ-AR-021",
+    "KZ-AR-022"
   ],
   "acceptance": false,
   "decision": "Technical checks only; national class semantics, design safety and human acceptance remain outside this result.",
   "artifacts": {
-    "result.ttl": "8eddefd304dd01f5d47e062a3327c85f1e6477d8a8bb307fe66ae88b784046af",
-    "result.bcf": "347b427594851603b1d28ea9fcb220bf57810d3216117f2fb44b228cc7e7da73"
+    "result.ttl": "899334f7e179a8589a371bbe1370c90cfb49336e768fc8e8f250668f0aadb40c",
+    "result.bcf": "f07d9107cadb29d1123a3b4419dcc7adfcbe4f44c3d485670f11aed07a599035"
   },
-  "source_rdf_sha256": "f37e5b1ba7ddfce4bcbcac266994a987bbc7605667c6666b7c782d9562b2f59b"
+  "source_rdf_sha256": "cee7d8faf83b5c768347bf627e76555e9266aacb3a26df5f432d8015c373d76d"
 }

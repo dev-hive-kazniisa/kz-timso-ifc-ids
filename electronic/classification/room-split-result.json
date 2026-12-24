@@ -24,9 +24,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-002",
@@ -35,9 +35,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-003",
@@ -46,9 +46,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-004",
@@ -57,9 +57,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-005",
@@ -68,9 +68,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-006",
@@ -79,9 +79,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-007",
@@ -90,9 +90,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "engine_status": "PASS",
@@ -108,9 +108,9 @@
         }
       ],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0",
+      "specification_version": "0.5.0",
       "additional_check": "classification_system_code_pair"
     },
     {
@@ -120,9 +120,9 @@
       "checked_count": 26,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     }
   ]
 }

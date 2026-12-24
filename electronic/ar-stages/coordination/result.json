@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "acceptance": false,
+  "manifest": {
+    "project": "UCM-AR",
+    "revision": "01",
+    "milestone": "coordination",
+    "purpose": "Проверка состава АР",
+    "information_requirements": {
+      "id": "UCM-coordination",
+      "revision": "01"
+    },
+    "brief": {
+      "id": "UCM-AR",
+      "revision": "01"
+    },
+    "ifc_sha256": "ddbd2d3655fc96e698758c92dc6f3901c2aea397be9362788ef2e9fd6a70fc2f",
+    "source_sha256": "59e0bf761128780d09eb9e1d7dd10679a28d8f5620373b725a29aac234c8c024",
+    "schedule_sha256": "687198ffaa710dece62c2ef2b51196b2a2c490b6c15ee0a4f37b6edd307be8a6",
+    "brief_sha256": "e383a0abf2e14915573bee04c7851b41a187783b54cbf7cbeeaf2bdf075b541a",
+    "ids_sha256": "529e14becf0c1dc5d1c252d5f845d7d4604c12016fb392bd55a909890e46b72c"
+  },
+  "ids": [
+    {
+      "rule_id": "KZ-AR-018",
+      "status": "PASS",
+      "selected": [
+        "0s187H6H12cvwdHxUzYDs7",
+        "2EEnFYUf90U8PNhliklPYc",
+        "2v1xEZUML56Prlq61Bz$mr",
+        "32phWYHYb2I92HAjyKCRMs"
+      ],
+      "failed": []
+    },
+    {
+      "rule_id": "KZ-AR-019",
+      "status": "PASS",
+      "selected": [
+        "32phWYHYb2I92HAjyKCRMs"
+      ],
+      "failed": [],
+      "selection": {
+        "expected_count": 4,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IfcDoor",
+        "property_set": "Pset_DoorCommon",
+        "property": "IsExternal",
+        "condition": "true",
+        "candidates": 4,
+        "selected": 1,
+        "excluded": 3,
+        "reasons": {
+          "other_value": 3,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "0s187H6H12cvwdHxUzYDs7",
+            "step_id": 708,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2EEnFYUf90U8PNhliklPYc",
+            "step_id": 277,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2v1xEZUML56Prlq61Bz$mr",
+            "step_id": 591,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "32phWYHYb2I92HAjyKCRMs",
+            "step_id": 154,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "KZ-IDS-007",
+      "status": "PASS",
+      "selected": [
+        "0JkvUcf6XBQPmtk0DoXHDP",
+        "1tksEm7r55yRF_02TVf4lx",
+        "2xDzwkU9D6rvO7Oi4YhNtZ",
+        "38EQdbnc90KAUWbrRse39Q"
+      ],
+      "failed": []
+    }
+  ],
+  "assignment": [],
+  "schedule": [],
+  "ids_sha256": "529e14becf0c1dc5d1c252d5f845d7d4604c12016fb392bd55a909890e46b72c",
+  "build": "09a2dc7da2eae6346d5f1b8509b0cebb16e14ac2b3293477f4ca2f9518e82ada",
+  "tools": {
+    "ifctester": "0.9.0",
+    "ifcopenshell": "0.9.0.post1",
+    "xmlschema": "4.3.2"
+  }
+}
