@@ -1,0 +1,19 @@
+{
+  "project": "UCM-AR",
+  "revision": "01",
+  "milestone": "coordination",
+  "purpose": "Проверка состава АР",
+  "information_requirements": {
+    "id": "UCM-coordination",
+    "revision": "01"
+  },
+  "brief": {
+    "id": "UCM-AR",
+    "revision": "01"
+  },
+  "ifc_sha256": "ddbd2d3655fc96e698758c92dc6f3901c2aea397be9362788ef2e9fd6a70fc2f",
+  "source_sha256": "59e0bf761128780d09eb9e1d7dd10679a28d8f5620373b725a29aac234c8c024",
+  "schedule_sha256": "687198ffaa710dece62c2ef2b51196b2a2c490b6c15ee0a4f37b6edd307be8a6",
+  "brief_sha256": "e383a0abf2e14915573bee04c7851b41a187783b54cbf7cbeeaf2bdf075b541a",
+  "ids_sha256": "529e14becf0c1dc5d1c252d5f845d7d4604c12016fb392bd55a909890e46b72c"
+}

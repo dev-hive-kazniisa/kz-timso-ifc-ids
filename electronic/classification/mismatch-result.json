@@ -53,9 +53,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/ar-data.ids",
-      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_sha256": "d67e3f4ab2cb3460cd2cf5adf2c038d0a8259492352cc27049112a92c6ed7176",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-005",
@@ -64,9 +64,9 @@
       "checked_count": 14,
       "findings": [],
       "ids_file": "ids/ar-data.ids",
-      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_sha256": "d67e3f4ab2cb3460cd2cf5adf2c038d0a8259492352cc27049112a92c6ed7176",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-006",
@@ -75,9 +75,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/ar-data.ids",
-      "ids_sha256": "ac16ccc5aec4905cd026e03295ec293029d86eb55f615f0b3d7401d06b91a9f8",
+      "ids_sha256": "d67e3f4ab2cb3460cd2cf5adf2c038d0a8259492352cc27049112a92c6ed7176",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     }
   ]
 }

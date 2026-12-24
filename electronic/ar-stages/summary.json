@@ -1,0 +1,248 @@
+{
+  "acceptance": false,
+  "cases": {
+    "coordination": {
+      "status": "PASS",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "valid": {
+      "status": "PASS",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "early": {
+      "status": "PASS",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "late": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "FAIL"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "missing": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "FAIL",
+        "KZ-AR-019": "NOT_APPLICABLE",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [
+        {
+          "global_id": "32phWYHYb2I92HAjyKCRMs",
+          "issue": "external",
+          "expected": true,
+          "actual": null
+        }
+      ],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "missing_property": 1
+      }
+    },
+    "wrong-type": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "FAIL",
+        "KZ-AR-019": "NOT_APPLICABLE",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [
+        {
+          "global_id": "32phWYHYb2I92HAjyKCRMs",
+          "issue": "external",
+          "expected": true,
+          "actual": null
+        }
+      ],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "wrong_type": 1
+      }
+    },
+    "internal": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "NOT_APPLICABLE",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [
+        {
+          "global_id": "32phWYHYb2I92HAjyKCRMs",
+          "issue": "external",
+          "expected": true,
+          "actual": false
+        }
+      ],
+      "schedule": [],
+      "selection": {
+        "other_value": 4
+      }
+    },
+    "no-exit": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "FAIL",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "narrow": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [
+        {
+          "global_id": "32phWYHYb2I92HAjyKCRMs",
+          "issue": "minimum_clear_m",
+          "expected": 0.85,
+          "actual": 0.82
+        }
+      ],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "missing-room": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "PASS"
+      },
+      "assignment": [
+        {
+          "global_id": "1tksEm7r55yRF_02TVf4lx",
+          "issue": "ifc_membership",
+          "expected": true,
+          "actual": false
+        }
+      ],
+      "schedule": [
+        {
+          "global_id": "1tksEm7r55yRF_02TVf4lx",
+          "issue": "missing_space"
+        }
+      ],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "rev1": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "FAIL"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    },
+    "rev2": {
+      "status": "FAIL",
+      "ids": {
+        "KZ-AR-018": "PASS",
+        "KZ-AR-019": "PASS",
+        "KZ-IDS-007": "PASS",
+        "KZ-AR-020": "FAIL"
+      },
+      "assignment": [],
+      "schedule": [],
+      "selection": {
+        "other_value": 3,
+        "selected": 1
+      }
+    }
+  },
+  "history": [
+    {
+      "issue_key": "46054e04-6cc2-5993-a73a-bbc5d6c95cbe",
+      "rule_id": "KZ-AR-020",
+      "global_id": "1tksEm7r55yRF_02TVf4lx",
+      "state": "RESOLVED"
+    },
+    {
+      "issue_key": "67a3a846-9464-545d-95c8-c757b4a06360",
+      "rule_id": "KZ-AR-020",
+      "global_id": "2xDzwkU9D6rvO7Oi4YhNtZ",
+      "state": "PERSISTING"
+    },
+    {
+      "issue_key": "815d6f77-3603-5990-8451-9c837074e980",
+      "rule_id": "KZ-AR-020",
+      "global_id": "38EQdbnc90KAUWbrRse39Q",
+      "state": "NEW"
+    }
+  ],
+  "walls": {
+    "single": "PASS",
+    "layers": "PASS",
+    "panels": "PASS",
+    "covering": "PASS"
+  }
+}

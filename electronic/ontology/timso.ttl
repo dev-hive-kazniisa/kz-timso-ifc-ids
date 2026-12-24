@@ -121,3 +121,9 @@ kz:unitStatus a owl:DatatypeProperty .
 kz:Metre a owl:NamedIndividual ; rdfs:label "метр"@ru .
 
 kz:declaredSourceRevision a owl:ObjectProperty ; rdfs:domain kz:DeliverySnapshot ; rdfs:range kz:ContainerRevision .
+
+kz:DoorIsExternal a kz:PropertyDefinition ; rdfs:label "Наружная дверь"@ru .
+kz:DoorFireExit a kz:PropertyDefinition ; rdfs:label "Признак эвакуационного выхода"@ru .
+kz:FloorFinish a kz:PropertyDefinition ; rdfs:label "Отделка пола помещения"@ru .
+kz:AssignmentCheck a owl:Class ; rdfs:label "Сверка с заданием АР"@ru .
+kz:ScheduleCheck a owl:Class ; rdfs:label "Сверка с ведомостью АР"@ru .

@@ -69,6 +69,26 @@
     kz:method "IDS" ;
     kz:verifies kz:KZ-AR-017 .
 
+<urn:kz-timso:check:KZ-AR-018> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-018 .
+
+<urn:kz-timso:check:KZ-AR-019> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-019 .
+
+<urn:kz-timso:check:KZ-AR-020> a kz:CheckRule ;
+    kz:method "IDS" ;
+    kz:verifies kz:KZ-AR-020 .
+
+<urn:kz-timso:check:KZ-AR-021> a kz:CheckRule ;
+    kz:method "python:ar-brief" ;
+    kz:verifies kz:KZ-AR-021 .
+
+<urn:kz-timso:check:KZ-AR-022> a kz:CheckRule ;
+    kz:method "python:ar-schedule" ;
+    kz:verifies kz:KZ-AR-022 .
+
 <urn:kz-timso:check:KZ-EXT-001> a kz:CheckRule ;
     kz:method "python:schema" ;
     kz:verifies kz:KZ-EXT-001 .
@@ -429,6 +449,59 @@ kz:KZ-AR-017 a kz:Requirement ;
     kz:milestone "Передача на проверку перед представлением ИМКВЭ"@ru ;
     kz:purpose "Проверка заявленных данных АР перед передачей"@ru ;
     kz:revision "0.4.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-018 a kz:Requirement ;
+    rdfs:label "Каждая дверь должна иметь логический признак наружного расположения."@ru ;
+    kz:concerns kz:DoorIsExternal ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCDOOR" ;
+    kz:milestone "coordination и handover"@ru ;
+    kz:purpose "Проверка состава и данных АР"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DoorIsExternal> ;
+    kz:revision "0.5.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-019 a kz:Requirement ;
+    rdfs:label "У наружной двери должен быть указан признак эвакуационного выхода."@ru ;
+    kz:concerns kz:DoorFireExit ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCDOOR AND Pset_DoorCommon.IsExternal = true" ;
+    kz:milestone "coordination и handover"@ru ;
+    kz:purpose "Проверка состава и данных АР"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:DoorFireExit> ;
+    kz:revision "0.5.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-020 a kz:Requirement ;
+    rdfs:label "У каждого помещения должно быть указано покрытие пола."@ru ;
+    kz:concerns kz:FloorFinish ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCSPACE" ;
+    kz:milestone "handover"@ru ;
+    kz:purpose "Проверка данных АР"@ru ;
+    kz:requiresProperty <urn:kz-timso:property:FloorFinish> ;
+    kz:revision "0.5.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-021 a kz:Requirement ;
+    rdfs:label "Состав помещений и дверей, классы помещений, признаки наружных дверей и ширина прохода должны соответствовать заданию АР."@ru ;
+    kz:concerns kz:AssignmentCheck ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCSPACE, IFCDOOR" ;
+    kz:milestone "coordination и handover"@ru ;
+    kz:purpose "Проверка состава и данных АР"@ru ;
+    kz:revision "0.5.0" ;
+    kz:verificationStatus "implemented" .
+
+kz:KZ-AR-022 a kz:Requirement ;
+    rdfs:label "Перечень объектов, экспликация и ведомость элементов должны согласовываться с IFC."@ru ;
+    kz:concerns kz:ScheduleCheck ;
+    kz:derivedFrom <urn:kz-timso:tkn:D4D20(2)> ;
+    kz:ifcApplicability "IFCSPACE, IFCELEMENT" ;
+    kz:milestone "coordination и handover"@ru ;
+    kz:purpose "Проверка состава и данных АР"@ru ;
+    kz:revision "0.5.0" ;
     kz:verificationStatus "implemented" .
 
 kz:KZ-EXT-001 a kz:Requirement ;
@@ -905,6 +978,36 @@ kz:OverallWidth kz:dictionaryEntry <urn:kz-timso:property:OverallWidth> .
     kz:ifcPath "KZ_Demo_AR.DesignUse" ;
     kz:revision "0.4.0" ;
     kz:source "Учебное задание АР профиля 0.4.0" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:DoorFireExit> a kz:PropertyDefinition ;
+    rdfs:label "Признак эвакуационного выхода"@ru ;
+    rdfs:comment "Признак использования двери как эвакуационного выхода."@ru ;
+    kz:dataType "IfcBoolean" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "Pset_DoorCommon.FireExit" ;
+    kz:revision "0.5.0" ;
+    kz:source "IFC4, Pset_DoorCommon" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:DoorIsExternal> a kz:PropertyDefinition ;
+    rdfs:label "Наружная дверь"@ru ;
+    rdfs:comment "Признак расположения двери в наружном ограждении."@ru ;
+    kz:dataType "IfcBoolean" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "Pset_DoorCommon.IsExternal" ;
+    kz:revision "0.5.0" ;
+    kz:source "IFC4, Pset_DoorCommon" ;
+    kz:unitPolicy "not-applicable" .
+
+<urn:kz-timso:property:FloorFinish> a kz:PropertyDefinition ;
+    rdfs:label "Отделка пола помещения"@ru ;
+    rdfs:comment "Наименование согласованного покрытия пола помещения."@ru ;
+    kz:dataType "IfcLabel" ;
+    kz:dimension "not-applicable" ;
+    kz:ifcPath "KZ_Demo_Room.FloorFinish" ;
+    kz:revision "0.5.0" ;
+    kz:source "Учебное задание АР 0.5.0" ;
     kz:unitPolicy "not-applicable" .
 
 <urn:kz-timso:property:FunctionPath> a kz:PropertyDefinition ;

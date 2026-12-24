@@ -1,0 +1,49 @@
+{
+  "id": "urn:demo:iec:table:3",
+  "name": "IEC 81346-2, Table 3",
+  "source": "IEC",
+  "revision": "2019",
+  "status": "educational",
+  "classes": [
+    {
+      "code": "ULM",
+      "definition_ru": "Несущая стена",
+      "ifc_entities": [
+        "IfcWall"
+      ],
+      "rds_letter_code": "ULM"
+    },
+    {
+      "code": "ULK",
+      "definition_ru": "Несущая плита",
+      "ifc_entities": [
+        "IfcSlab"
+      ],
+      "rds_letter_code": "ULK"
+    },
+    {
+      "code": "QQA",
+      "definition_ru": "Световое окно",
+      "ifc_entities": [
+        "IfcWindow"
+      ],
+      "rds_letter_code": "QQA"
+    },
+    {
+      "code": "QQC",
+      "definition_ru": "Дверь для прохода людей",
+      "ifc_entities": [
+        "IfcDoor"
+      ],
+      "rds_letter_code": "QQC"
+    },
+    {
+      "code": "XSB",
+      "definition_ru": "Лестничный марш",
+      "ifc_entities": [
+        "IfcStairFlight"
+      ],
+      "rds_letter_code": "XSB"
+    }
+  ]
+}

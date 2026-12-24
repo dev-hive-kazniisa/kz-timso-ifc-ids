@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>KZ TIMSO ar-coordination — проект</title>
+        <version>0.5.0</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-24</date>
+        <purpose>Проверка данных перед передачей</purpose>
+        <milestone>Передача на проверку</milestone>
+    </info>
+    <specifications>
+        <specification name="Каждая дверь должна иметь логический признак наружного расположения." ifcVersion="IFC4" identifier="KZ-AR-018" description="ТКН: D4D20(2)" instructions="Для проверки необходима хотя бы одна дверь. Значение FALSE допустимо.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCBOOLEAN" cardinality="required">
+                    <propertySet>
+                        <simpleValue>Pset_DoorCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="У наружной двери должен быть указан признак эвакуационного выхода." ifcVersion="IFC4" identifier="KZ-AR-019" description="ТКН: D4D20(2)" instructions="Проверяется наличие логического значения при IsExternal = TRUE. Оценка безопасности выхода не выполняется.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+                <property dataType="IFCBOOLEAN">
+                    <propertySet>
+                        <simpleValue>Pset_DoorCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>true</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <property dataType="IFCBOOLEAN" cardinality="required">
+                    <propertySet>
+                        <simpleValue>Pset_DoorCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireExit</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

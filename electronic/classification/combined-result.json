@@ -43,9 +43,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-002",
@@ -54,9 +54,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-003",
@@ -65,9 +65,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-004",
@@ -76,9 +76,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-005",
@@ -87,9 +87,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-006",
@@ -98,9 +98,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-007",
@@ -109,9 +109,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "engine_status": "PASS",
@@ -121,9 +121,9 @@
       "checked_count": 4,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-LOC-009",
@@ -132,9 +132,9 @@
       "checked_count": 30,
       "findings": [],
       "ids_file": "ids/spatial.ids",
-      "ids_sha256": "511edb77b9558576e5273abb27d9d5efa8972c431fd42bb6eddc8263ab341435",
+      "ids_sha256": "ef35212fbb0a7b7bcb20bacbb3fd831a93f0a9f633ddb718b0688ca8bfde3434",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-007",
@@ -143,9 +143,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-008",
@@ -154,9 +154,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-009",
@@ -165,9 +165,9 @@
       "checked_count": 16,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-010",
@@ -176,11 +176,36 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCSYSTEM",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "WALL_SYSTEM",
+        "candidates": 1,
+        "selected": 1,
+        "excluded": 0,
+        "reasons": {
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "3HjrQ01LbVCgaBOyjkL4my",
+            "step_id": 906,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-011",
       "rule_revision": "0.4.0",
@@ -188,11 +213,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": 2,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCELEMENTASSEMBLY",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "LAYERED_SEPARATION",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+            "step_id": 908,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "207hLfPJrPFwKJwYGCyKMl",
+            "step_id": 905,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-012",
       "rule_revision": "0.4.0",
@@ -200,11 +259,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": 2,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCELEMENTASSEMBLY",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SUPPORT_SYSTEM",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "selected": 1,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+            "step_id": 908,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "207hLfPJrPFwKJwYGCyKMl",
+            "step_id": 905,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-013",
       "rule_revision": "0.4.0",
@@ -212,11 +305,157 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": 16,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SURFACE_COMPRESSION",
+        "candidates": 16,
+        "selected": 15,
+        "excluded": 1,
+        "reasons": {
+          "selected": 15,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "027W2do8TEleyFJOnhe_mW",
+            "step_id": 42,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "04VCpC7uD2nPJ0O6T38zEh",
+            "step_id": 677,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "0YSTfq4IHBuveo0FilBpM0",
+            "step_id": 525,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "0anhOX3l1B3R7NbZbMPVjd",
+            "step_id": 246,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "1sscelJqv3ZvBHr0VMQJVQ",
+            "step_id": 504,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2$FJ7S65z39ObrhUIJFsIr",
+            "step_id": 123,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2VqU8sd8zElANdcwqgxGc$",
+            "step_id": 297,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2hqFIzA7D0bBWUUE0XtPQi",
+            "step_id": 611,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2mdC$cIIb55vWKlXk0XvZx",
+            "step_id": 65,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "38VVlzuy5ELv7ehUx1UIA9",
+            "step_id": 176,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3THtqH7$92LhIXKCj33K03",
+            "step_id": 483,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3U5fCeDar5YxOCNO0RWRt4",
+            "step_id": 86,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 912,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3qU7978Pn3Au6MvzfAjkqJ",
+            "step_id": 728,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xXDvEdqbAhu_bdOMogucI",
+            "step_id": 560,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+            "step_id": 913,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-014",
       "rule_revision": "0.4.0",
@@ -224,11 +463,157 @@
       "checked_count": 15,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": 16,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "UPRIGHT_SURFACE_BENDING",
+        "candidates": 16,
+        "selected": 1,
+        "excluded": 15,
+        "reasons": {
+          "other_value": 15,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "027W2do8TEleyFJOnhe_mW",
+            "step_id": 42,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "04VCpC7uD2nPJ0O6T38zEh",
+            "step_id": 677,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "0YSTfq4IHBuveo0FilBpM0",
+            "step_id": 525,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "0anhOX3l1B3R7NbZbMPVjd",
+            "step_id": 246,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "1sscelJqv3ZvBHr0VMQJVQ",
+            "step_id": 504,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2$FJ7S65z39ObrhUIJFsIr",
+            "step_id": 123,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2VqU8sd8zElANdcwqgxGc$",
+            "step_id": 297,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2hqFIzA7D0bBWUUE0XtPQi",
+            "step_id": 611,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2mdC$cIIb55vWKlXk0XvZx",
+            "step_id": 65,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "38VVlzuy5ELv7ehUx1UIA9",
+            "step_id": 176,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3THtqH7$92LhIXKCj33K03",
+            "step_id": 483,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3U5fCeDar5YxOCNO0RWRt4",
+            "step_id": 86,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 912,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3qU7978Pn3Au6MvzfAjkqJ",
+            "step_id": 728,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xXDvEdqbAhu_bdOMogucI",
+            "step_id": 560,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+            "step_id": 913,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-015",
       "rule_revision": "0.4.0",
@@ -236,11 +621,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": 2,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCCOVERING",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "THERMAL_BARRIER",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+            "step_id": 910,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+            "step_id": 909,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-016",
       "rule_revision": "0.4.0",
@@ -248,11 +667,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": 2,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCCOVERING",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "WALL_FINISH",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "selected": 1,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+            "step_id": 910,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+            "step_id": 909,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-017",
       "rule_revision": "0.4.0",
@@ -260,12 +713,12 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     }
   ],
-  "manifest_sha256": "cead6525d5d99095431672e83d7e22435bab34a6d08be1072111d8a14236ea22",
+  "manifest_sha256": "255b58daaadd66b5c8ac26a5f799b9cedaf6759737a8ee3b9fd8d0404e101c41",
   "delivery_status": "FAIL",
   "delivery_results": {
     "KZ-IDS-001": "PASS",
@@ -324,6 +777,11 @@
     "KZ-AR-014": "PASS",
     "KZ-AR-015": "PASS",
     "KZ-AR-016": "PASS",
-    "KZ-AR-017": "PASS"
+    "KZ-AR-017": "PASS",
+    "KZ-AR-018": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-019": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-020": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-021": "EXCLUDED_BY_PROFILE",
+    "KZ-AR-022": "EXCLUDED_BY_PROFILE"
   }
 }

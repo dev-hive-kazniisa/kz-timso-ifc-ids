@@ -1,0 +1,481 @@
+{
+  "id": "UCM-AR",
+  "revision": "01",
+  "mode": "demo",
+  "profile_revision": "0.5.0",
+  "profiles": [
+    "core",
+    "ar-pilot",
+    "semantic",
+    "ar-coordination",
+    "ar-handover"
+  ],
+  "purpose": "Проверка данных АР",
+  "milestone": "handover",
+  "decision_ref": "DEMO-DECISION-01 (учебный пример, не реальное согласование)",
+  "information_requirements": {
+    "id": "UCM-handover",
+    "revision": "01"
+  },
+  "loin": {
+    "id": "DEMO-LOIN-AR",
+    "revision": "01"
+  },
+  "issue_policy": {
+    "assigned_to": "DEMO-AR-REVIEWER"
+  },
+  "container": {
+    "id": "AR-IFC",
+    "revision": "01",
+    "path": "building.ifc",
+    "sha256": "cad6ae8fbbefba529a405545f045ee66d981c19e9151d8d729feddfed76b8d07",
+    "ifc_publication": "IFC4 ADD2 TC1",
+    "source_containers": [
+      {
+        "id": "AR-SOURCE",
+        "path": "source.json",
+        "revision": "01",
+        "sha256": "59e0bf761128780d09eb9e1d7dd10679a28d8f5620373b725a29aac234c8c024"
+      }
+    ],
+    "documentation": [
+      {
+        "id": "AR-SCHEDULE",
+        "path": "schedule.json",
+        "revision": "01",
+        "sha256": "687198ffaa710dece62c2ef2b51196b2a2c490b6c15ee0a4f37b6edd307be8a6"
+      },
+      {
+        "id": "AR-BRIEF",
+        "path": "brief.json",
+        "revision": "01",
+        "sha256": "e383a0abf2e14915573bee04c7851b41a187783b54cbf7cbeeaf2bdf075b541a"
+      }
+    ],
+    "export": {
+      "tool": "IfcOpenShell",
+      "version": "0.9.0.post1",
+      "settings_reference": "IFC4, SI, SweptSolid"
+    }
+  },
+  "tables": [
+    {
+      "id": "T3",
+      "path": "table-3.json",
+      "revision": "01",
+      "sha256": "11a6a50128587ebb30de610f29f94c763a8464dbf96182e266f46e8bf2d986c1",
+      "decision_ref": "DEMO-DECISION-01"
+    },
+    {
+      "id": "T4",
+      "path": "table-4.json",
+      "revision": "01",
+      "sha256": "410f9076bbca4160ef8b8f175a46b4d0532c6561a36fb0a00c1545a9ae57cdd7",
+      "decision_ref": "DEMO-DECISION-01"
+    }
+  ],
+  "structures": [
+    {
+      "id": "urn:example:structure:1",
+      "aspect": "product",
+      "prefix": "-",
+      "grammar": "explicit-prefix-letter-number-v1",
+      "top_node": "urn:demo:node:product:root"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "urn:demo:node:product:root",
+      "structure": "urn:example:structure:1",
+      "parent": null,
+      "segment": "",
+      "designation": ""
+    },
+    {
+      "id": "urn:demo:node:1zxMZx1BbB$vsMa1wPUZ5R",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULK1",
+      "designation": "-ULK1",
+      "object_global_id": "1zxMZx1BbB$vsMa1wPUZ5R",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULK"
+    },
+    {
+      "id": "urn:demo:node:027W2do8TEleyFJOnhe_mW",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM2",
+      "designation": "-ULM2",
+      "object_global_id": "027W2do8TEleyFJOnhe_mW",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:2mdC$cIIb55vWKlXk0XvZx",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM3",
+      "designation": "-ULM3",
+      "object_global_id": "2mdC$cIIb55vWKlXk0XvZx",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:3U5fCeDar5YxOCNO0RWRt4",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM4",
+      "designation": "-ULM4",
+      "object_global_id": "3U5fCeDar5YxOCNO0RWRt4",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:2$FJ7S65z39ObrhUIJFsIr",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM5",
+      "designation": "-ULM5",
+      "object_global_id": "2$FJ7S65z39ObrhUIJFsIr",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:32phWYHYb2I92HAjyKCRMs",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQC6",
+      "designation": "-QQC6",
+      "object_global_id": "32phWYHYb2I92HAjyKCRMs",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQC"
+    },
+    {
+      "id": "urn:demo:node:38VVlzuy5ELv7ehUx1UIA9",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM7",
+      "designation": "-ULM7",
+      "object_global_id": "38VVlzuy5ELv7ehUx1UIA9",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:3peTFO1694QPfVuM$PaSdn",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQA8",
+      "designation": "-QQA8",
+      "object_global_id": "3peTFO1694QPfVuM$PaSdn",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQA"
+    },
+    {
+      "id": "urn:demo:node:0anhOX3l1B3R7NbZbMPVjd",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM9",
+      "designation": "-ULM9",
+      "object_global_id": "0anhOX3l1B3R7NbZbMPVjd",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:2EEnFYUf90U8PNhliklPYc",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQC10",
+      "designation": "-QQC10",
+      "object_global_id": "2EEnFYUf90U8PNhliklPYc",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQC"
+    },
+    {
+      "id": "urn:demo:node:2VqU8sd8zElANdcwqgxGc$",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM11",
+      "designation": "-ULM11",
+      "object_global_id": "2VqU8sd8zElANdcwqgxGc$",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:0$KP1LyQDD$hIQvh5fd6ei",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQA12",
+      "designation": "-QQA12",
+      "object_global_id": "0$KP1LyQDD$hIQvh5fd6ei",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQA"
+    },
+    {
+      "id": "urn:demo:node:1EGROD1wrAbBED4wVL0$XI",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-XSB13",
+      "designation": "-XSB13",
+      "object_global_id": "1EGROD1wrAbBED4wVL0$XI",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "XSB"
+    },
+    {
+      "id": "urn:demo:node:1u4rvWgsb879wT7nLGUFPa",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULK14",
+      "designation": "-ULK14",
+      "object_global_id": "1u4rvWgsb879wT7nLGUFPa",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULK"
+    },
+    {
+      "id": "urn:demo:node:3THtqH7$92LhIXKCj33K03",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM15",
+      "designation": "-ULM15",
+      "object_global_id": "3THtqH7$92LhIXKCj33K03",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:1sscelJqv3ZvBHr0VMQJVQ",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM16",
+      "designation": "-ULM16",
+      "object_global_id": "1sscelJqv3ZvBHr0VMQJVQ",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:0YSTfq4IHBuveo0FilBpM0",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM17",
+      "designation": "-ULM17",
+      "object_global_id": "0YSTfq4IHBuveo0FilBpM0",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:3xXDvEdqbAhu_bdOMogucI",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM18",
+      "designation": "-ULM18",
+      "object_global_id": "3xXDvEdqbAhu_bdOMogucI",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:2v1xEZUML56Prlq61Bz$mr",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQC19",
+      "designation": "-QQC19",
+      "object_global_id": "2v1xEZUML56Prlq61Bz$mr",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQC"
+    },
+    {
+      "id": "urn:demo:node:2hqFIzA7D0bBWUUE0XtPQi",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM20",
+      "designation": "-ULM20",
+      "object_global_id": "2hqFIzA7D0bBWUUE0XtPQi",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:2kPgugtY5DNwqi5ukQ_Bvt",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQA21",
+      "designation": "-QQA21",
+      "object_global_id": "2kPgugtY5DNwqi5ukQ_Bvt",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQA"
+    },
+    {
+      "id": "urn:demo:node:04VCpC7uD2nPJ0O6T38zEh",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM22",
+      "designation": "-ULM22",
+      "object_global_id": "04VCpC7uD2nPJ0O6T38zEh",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:0s187H6H12cvwdHxUzYDs7",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQC23",
+      "designation": "-QQC23",
+      "object_global_id": "0s187H6H12cvwdHxUzYDs7",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQC"
+    },
+    {
+      "id": "urn:demo:node:3qU7978Pn3Au6MvzfAjkqJ",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULM24",
+      "designation": "-ULM24",
+      "object_global_id": "3qU7978Pn3Au6MvzfAjkqJ",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULM"
+    },
+    {
+      "id": "urn:demo:node:0RRuL2FgjBZxobDDTh8Fo$",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-QQA25",
+      "designation": "-QQA25",
+      "object_global_id": "0RRuL2FgjBZxobDDTh8Fo$",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "QQA"
+    },
+    {
+      "id": "urn:demo:node:2ogNALP0v4H8ZfYeV1ntDw",
+      "structure": "urn:example:structure:1",
+      "parent": "urn:demo:node:product:root",
+      "segment": "-ULK26",
+      "designation": "-ULK26",
+      "object_global_id": "2ogNALP0v4H8ZfYeV1ntDw",
+      "table": "urn:demo:iec:table:3",
+      "class_code": "ULK"
+    }
+  ],
+  "expected_objects": [
+    {
+      "global_id": "1zxMZx1BbB$vsMa1wPUZ5R",
+      "ifc_entity": "IfcSlab"
+    },
+    {
+      "global_id": "027W2do8TEleyFJOnhe_mW",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2mdC$cIIb55vWKlXk0XvZx",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "3U5fCeDar5YxOCNO0RWRt4",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "1tksEm7r55yRF_02TVf4lx",
+      "ifc_entity": "IfcSpace"
+    },
+    {
+      "global_id": "2$FJ7S65z39ObrhUIJFsIr",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "32phWYHYb2I92HAjyKCRMs",
+      "ifc_entity": "IfcDoor"
+    },
+    {
+      "global_id": "38VVlzuy5ELv7ehUx1UIA9",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "3peTFO1694QPfVuM$PaSdn",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "2xDzwkU9D6rvO7Oi4YhNtZ",
+      "ifc_entity": "IfcSpace"
+    },
+    {
+      "global_id": "0anhOX3l1B3R7NbZbMPVjd",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2EEnFYUf90U8PNhliklPYc",
+      "ifc_entity": "IfcDoor"
+    },
+    {
+      "global_id": "2VqU8sd8zElANdcwqgxGc$",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0$KP1LyQDD$hIQvh5fd6ei",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "1EGROD1wrAbBED4wVL0$XI",
+      "ifc_entity": "IfcStairFlight"
+    },
+    {
+      "global_id": "1u4rvWgsb879wT7nLGUFPa",
+      "ifc_entity": "IfcSlab"
+    },
+    {
+      "global_id": "3THtqH7$92LhIXKCj33K03",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "1sscelJqv3ZvBHr0VMQJVQ",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0YSTfq4IHBuveo0FilBpM0",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "38EQdbnc90KAUWbrRse39Q",
+      "ifc_entity": "IfcSpace"
+    },
+    {
+      "global_id": "3xXDvEdqbAhu_bdOMogucI",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2v1xEZUML56Prlq61Bz$mr",
+      "ifc_entity": "IfcDoor"
+    },
+    {
+      "global_id": "2hqFIzA7D0bBWUUE0XtPQi",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "2kPgugtY5DNwqi5ukQ_Bvt",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "0JkvUcf6XBQPmtk0DoXHDP",
+      "ifc_entity": "IfcSpace"
+    },
+    {
+      "global_id": "04VCpC7uD2nPJ0O6T38zEh",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0s187H6H12cvwdHxUzYDs7",
+      "ifc_entity": "IfcDoor"
+    },
+    {
+      "global_id": "3qU7978Pn3Au6MvzfAjkqJ",
+      "ifc_entity": "IfcWall"
+    },
+    {
+      "global_id": "0RRuL2FgjBZxobDDTh8Fo$",
+      "ifc_entity": "IfcWindow"
+    },
+    {
+      "global_id": "2ogNALP0v4H8ZfYeV1ntDw",
+      "ifc_entity": "IfcSlab"
+    }
+  ],
+  "brief": {
+    "id": "UCM-AR",
+    "revision": "01"
+  }
+}

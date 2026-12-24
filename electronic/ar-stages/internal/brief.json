@@ -1,0 +1,18 @@
+{
+  "id": "UCM-AR",
+  "revision": "01",
+  "schedule_revision": "01",
+  "synthetic": true,
+  "doors": {
+    "32phWYHYb2I92HAjyKCRMs": {"external": true, "minimum_clear_m": 0.85},
+    "2EEnFYUf90U8PNhliklPYc": {"external": false, "minimum_clear_m": 0.85},
+    "2v1xEZUML56Prlq61Bz$mr": {"external": false, "minimum_clear_m": 0.85},
+    "0s187H6H12cvwdHxUzYDs7": {"external": false, "minimum_clear_m": 0.85}
+  },
+  "rooms": {
+    "1tksEm7r55yRF_02TVf4lx": "BAA",
+    "2xDzwkU9D6rvO7Oi4YhNtZ": "DAB",
+    "38EQdbnc90KAUWbrRse39Q": "BAA",
+    "0JkvUcf6XBQPmtk0DoXHDP": "BAA"
+  }
+}

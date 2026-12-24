@@ -1,6 +1,6 @@
 {
   "id": "KZ-TIMSO-EXPERTISE",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "status": "draft-pilot",
   "ids_version": "1.0",
   "ifc_schema": "IFC4",
@@ -1443,6 +1443,147 @@
         "property_ref": "urn:kz-timso:property:DeclaredFunction",
         "value": "WALL_FINISH"
       }
+    },
+    {
+      "id": "KZ-AR-018",
+      "revision": "0.5.0",
+      "text": "Каждая дверь должна иметь логический признак наружного расположения.",
+      "tkn": [
+        "D4D20(2)"
+      ],
+      "concept": "DoorIsExternal",
+      "profile": "ar-coordination",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка состава и данных АР",
+      "milestone": "coordination и handover",
+      "applicability": "IFCDOOR",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DoorIsExternal",
+        "value": null
+      },
+      "limit": "Для проверки необходима хотя бы одна дверь. Значение FALSE допустимо.",
+      "rationale": "Учебное задание определяет поля и условия для выбранной вехи. ТКН связывает состав атрибутов с LoIN и требованиями заказчика."
+    },
+    {
+      "id": "KZ-AR-019",
+      "revision": "0.5.0",
+      "text": "У наружной двери должен быть указан признак эвакуационного выхода.",
+      "tkn": [
+        "D4D20(2)"
+      ],
+      "concept": "DoorFireExit",
+      "profile": "ar-coordination",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка состава и данных АР",
+      "milestone": "coordination и handover",
+      "applicability": "IFCDOOR",
+      "min_occurs": 0,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:DoorFireExit",
+        "value": null
+      },
+      "limit": "Проверяется наличие логического значения при IsExternal = TRUE. Оценка безопасности выхода не выполняется.",
+      "rationale": "Учебное задание определяет поля и условия для выбранной вехи. ТКН связывает состав атрибутов с LoIN и требованиями заказчика.",
+      "selector": {
+        "property_ref": "urn:kz-timso:property:DoorIsExternal",
+        "value": "true"
+      }
+    },
+    {
+      "id": "KZ-AR-020",
+      "revision": "0.5.0",
+      "text": "У каждого помещения должно быть указано покрытие пола.",
+      "tkn": [
+        "D4D20(2)"
+      ],
+      "concept": "FloorFinish",
+      "profile": "ar-handover",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка данных АР",
+      "milestone": "handover",
+      "applicability": "IFCSPACE",
+      "min_occurs": 1,
+      "check": "IDS",
+      "status": "implemented",
+      "facet": {
+        "kind": "property",
+        "property_ref": "urn:kz-timso:property:FloorFinish",
+        "value": {
+          "pattern": ".*\\S.*"
+        }
+      },
+      "limit": "Проверяется непустое наименование на второй вехе. Пригодность материала оценивается отдельно.",
+      "rationale": "Учебное задание определяет поля и условия для выбранной вехи. ТКН связывает состав атрибутов с LoIN и требованиями заказчика."
+    },
+    {
+      "id": "KZ-AR-021",
+      "revision": "0.5.0",
+      "text": "Состав помещений и дверей, классы помещений, признаки наружных дверей и ширина прохода должны соответствовать заданию АР.",
+      "tkn": [
+        "D4D20(2)"
+      ],
+      "concept": "AssignmentCheck",
+      "profile": "ar-coordination",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка состава и данных АР",
+      "milestone": "coordination и handover",
+      "applicability": "IFCSPACE, IFCDOOR",
+      "min_occurs": 1,
+      "check": "python:ar-brief",
+      "status": "implemented",
+      "facet": null,
+      "limit": "Порог ширины берётся из задания в метрах. Проверка использует переданное значение ширины прохода в свету.",
+      "rationale": "Учебное задание определяет поля и условия для выбранной вехи. ТКН связывает состав атрибутов с LoIN и требованиями заказчика."
+    },
+    {
+      "id": "KZ-AR-022",
+      "revision": "0.5.0",
+      "text": "Перечень объектов, экспликация и ведомость элементов должны согласовываться с IFC.",
+      "tkn": [
+        "D4D20(2)"
+      ],
+      "concept": "ScheduleCheck",
+      "profile": "ar-coordination",
+      "origin": "proposed-profile-choice",
+      "purpose": "Проверка состава и данных АР",
+      "milestone": "coordination и handover",
+      "applicability": "IFCSPACE, IFCELEMENT",
+      "min_occurs": 1,
+      "check": "python:ar-schedule",
+      "status": "implemented",
+      "facet": null,
+      "limit": "Сверяются записи по GlobalId в согласованных редакциях. Исходная ЭМСО и чертежи не проверяются.",
+      "rationale": "Учебное задание определяет поля и условия для выбранной вехи. ТКН связывает состав атрибутов с LoIN и требованиями заказчика."
     }
-  ]
+  ],
+  "ar_stages": {
+    "coordination": {
+      "purpose": "Проверка состава АР",
+      "demo_information_requirements": {
+        "id": "UCM-coordination",
+        "revision": "01"
+      },
+      "profiles": [
+        "ar-coordination"
+      ]
+    },
+    "handover": {
+      "purpose": "Проверка данных АР",
+      "demo_information_requirements": {
+        "id": "UCM-handover",
+        "revision": "01"
+      },
+      "profiles": [
+        "ar-coordination",
+        "ar-handover"
+      ]
+    }
+  }
 }

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>KZ TIMSO ar-handover — проект</title>
+        <version>0.5.0</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-24</date>
+        <purpose>Проверка данных перед передачей</purpose>
+        <milestone>Передача на проверку</milestone>
+    </info>
+    <specifications>
+        <specification name="У каждого помещения должно быть указано покрытие пола." ifcVersion="IFC4" identifier="KZ-AR-020" description="ТКН: D4D20(2)" instructions="Проверяется непустое наименование на второй вехе. Пригодность материала оценивается отдельно.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCLABEL" cardinality="required">
+                    <propertySet>
+                        <simpleValue>KZ_Demo_Room</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FloorFinish</simpleValue>
+                    </baseName>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </property>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

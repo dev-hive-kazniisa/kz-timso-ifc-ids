@@ -1,0 +1,20 @@
+[
+  {
+    "issue_key": "46054e04-6cc2-5993-a73a-bbc5d6c95cbe",
+    "rule_id": "KZ-AR-020",
+    "global_id": "1tksEm7r55yRF_02TVf4lx",
+    "state": "RESOLVED"
+  },
+  {
+    "issue_key": "67a3a846-9464-545d-95c8-c757b4a06360",
+    "rule_id": "KZ-AR-020",
+    "global_id": "2xDzwkU9D6rvO7Oi4YhNtZ",
+    "state": "PERSISTING"
+  },
+  {
+    "issue_key": "815d6f77-3603-5990-8451-9c837074e980",
+    "rule_id": "KZ-AR-020",
+    "global_id": "38EQdbnc90KAUWbrRse39Q",
+    "state": "NEW"
+  }
+]

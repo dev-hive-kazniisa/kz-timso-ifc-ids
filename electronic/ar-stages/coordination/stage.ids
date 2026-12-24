@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>Учебная передача АР</title>
+        <version>0.5.0</version>
+        <description>Пилотный профиль IFC4. Не является заключением экспертизы.</description>
+        <date>2026-12-24</date>
+        <purpose>Проверка состава АР</purpose>
+        <milestone>coordination</milestone>
+    </info>
+    <specifications><specification name="KZ-AR-018" ifcVersion="IFC4" identifier="KZ-AR-018" description="ТКН: D4D20(2)" instructions="Для проверки необходима хотя бы одна дверь. Значение FALSE допустимо.">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <property dataType="IFCBOOLEAN" cardinality="required">
+                    <propertySet>
+                        <simpleValue>Pset_DoorCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="KZ-AR-019" ifcVersion="IFC4" identifier="KZ-AR-019" description="ТКН: D4D20(2)" instructions="Проверяется наличие логического значения при IsExternal = TRUE. Оценка безопасности выхода не выполняется.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="IFCDOOR" />
+                            <xs:enumeration value="IFCDOORSTANDARDCASE" />
+                        </xs:restriction>
+                    </name>
+                </entity>
+                <property dataType="IFCBOOLEAN">
+                    <propertySet>
+                        <simpleValue>Pset_DoorCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                    <value>
+                        <simpleValue>true</simpleValue>
+                    </value>
+                </property>
+            </applicability>
+            <requirements>
+                <property dataType="IFCBOOLEAN" cardinality="required">
+                    <propertySet>
+                        <simpleValue>Pset_DoorCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireExit</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+    <specification name="KZ-IDS-007" ifcVersion="IFC4" identifier="KZ-IDS-007" description="ТКН: D4D20(2)" instructions="Выполнить требование выбранного профиля.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSPACE</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Name</simpleValue>
+                    </name>
+                    <value>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value=".*\S.*" />
+                        </xs:restriction>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+        </specifications></ids>

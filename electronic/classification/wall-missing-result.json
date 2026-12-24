@@ -18,9 +18,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-008",
@@ -29,9 +29,9 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-009",
@@ -46,9 +46,9 @@
         }
       ],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
       "rule_id": "KZ-AR-010",
@@ -57,11 +57,36 @@
       "checked_count": 2,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCSYSTEM",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "WALL_SYSTEM",
+        "candidates": 1,
+        "selected": 1,
+        "excluded": 0,
+        "reasons": {
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "3HjrQ01LbVCgaBOyjkL4my",
+            "step_id": 16,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-011",
       "rule_revision": "0.4.0",
@@ -69,11 +94,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCELEMENTASSEMBLY",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "LAYERED_SEPARATION",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+            "step_id": 28,
+            "selected": false,
+            "reason": "other_value",
+            "expected": null,
+            "duplicate": false
+          },
+          {
+            "global_id": "207hLfPJrPFwKJwYGCyKMl",
+            "step_id": 22,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-012",
       "rule_revision": "0.4.0",
@@ -81,11 +140,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCELEMENTASSEMBLY",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SUPPORT_SYSTEM",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "selected": 1,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+            "step_id": 28,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          },
+          {
+            "global_id": "207hLfPJrPFwKJwYGCyKMl",
+            "step_id": 22,
+            "selected": false,
+            "reason": "other_value",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-013",
       "rule_revision": "0.4.0",
@@ -93,11 +186,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SURFACE_COMPRESSION",
+        "candidates": 2,
+        "selected": 0,
+        "excluded": 2,
+        "reasons": {
+          "missing_property": 1,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 34,
+            "selected": false,
+            "reason": "missing_property",
+            "expected": null,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+            "step_id": 37,
+            "selected": false,
+            "reason": "other_value",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "NOT_APPLICABLE",
       "rule_id": "KZ-AR-014",
       "rule_revision": "0.4.0",
@@ -105,11 +232,45 @@
       "checked_count": 0,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "UPRIGHT_SURFACE_BENDING",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "missing_property": 1,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 34,
+            "selected": false,
+            "reason": "missing_property",
+            "expected": null,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+            "step_id": 37,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-015",
       "rule_revision": "0.4.0",
@@ -117,11 +278,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCCOVERING",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "THERMAL_BARRIER",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+            "step_id": 49,
+            "selected": false,
+            "reason": "other_value",
+            "expected": null,
+            "duplicate": false
+          },
+          {
+            "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+            "step_id": 43,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-016",
       "rule_revision": "0.4.0",
@@ -129,11 +324,45 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     },
     {
+      "selection": {
+        "expected_count": null,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCCOVERING",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "WALL_FINISH",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "selected": 1,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "1jJjqK$PbVkOZeYdymdt8n",
+            "step_id": 49,
+            "selected": true,
+            "reason": "selected",
+            "expected": null,
+            "duplicate": false
+          },
+          {
+            "global_id": "2oDGeNZAnImhJ4AKKgj3Xg",
+            "step_id": 43,
+            "selected": false,
+            "reason": "other_value",
+            "expected": null,
+            "duplicate": false
+          }
+        ]
+      },
       "engine_status": "PASS",
       "rule_id": "KZ-AR-017",
       "rule_revision": "0.4.0",
@@ -141,9 +370,9 @@
       "checked_count": 1,
       "findings": [],
       "ids_file": "ids/wall-functions.ids",
-      "ids_sha256": "2ae7bba593c6e4681d18671da77b1e4e923a43c5d4c7ef09b6355f7cd1c986aa",
+      "ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
       "ids_version": "1.0",
-      "specification_version": "0.4.0"
+      "specification_version": "0.5.0"
     }
   ]
 }

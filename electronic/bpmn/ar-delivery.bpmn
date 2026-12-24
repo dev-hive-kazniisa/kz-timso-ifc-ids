@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_ar-delivery" targetNamespace="urn:kz-timso:bpmn:0.5.0">
+  <bpmn:process id="Process_ar-delivery" name="Проверка передачи АР" isExecutable="false">
+    <bpmn:startEvent id="start" name="Комплект АР">
+      <bpmn:outgoing>Flow_start_scope</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="scope" name="Сверить манифест,&#10;цель и веху&#10;KZ-SEM-001">
+      <bpmn:documentation>KZ-SEM-001 Реестр передачи должен однозначно связывать проверяемый файл с ревизией контейнера и исходными материалами.</bpmn:documentation>
+      <bpmn:incoming>Flow_start_scope</bpmn:incoming>
+      <bpmn:outgoing>Flow_scope_ready</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="ready" name="Состав передачи&#10;согласован?">
+      <bpmn:incoming>Flow_scope_ready</bpmn:incoming>
+      <bpmn:outgoing>Flow_ready_inspect</bpmn:outgoing>
+      <bpmn:outgoing>Flow_ready_clarify</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="clarify" name="Уточнить манифест&#10;и файлы">
+      <bpmn:incoming>Flow_ready_clarify</bpmn:incoming>
+      <bpmn:outgoing>Flow_clarify_incomplete</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="incomplete" name="Новая передача">
+      <bpmn:incoming>Flow_clarify_incomplete</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="inspect" name="Проверить IFC и IDS&#10;выбранной вехи">
+      <bpmn:documentation>KZ-AR-018 Каждая дверь должна иметь логический признак наружного расположения.
+KZ-AR-019 У наружной двери должен быть указан признак эвакуационного выхода.
+KZ-AR-020 У каждого помещения должно быть указано покрытие пола.</bpmn:documentation>
+      <bpmn:incoming>Flow_ready_inspect</bpmn:incoming>
+      <bpmn:outgoing>Flow_inspect_compare</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="compare" name="Сверить задание&#10;и ведомости">
+      <bpmn:documentation>KZ-AR-021 Состав помещений и дверей, классы помещений, признаки наружных дверей и ширина прохода должны соответствовать заданию АР.
+KZ-AR-022 Перечень объектов, экспликация и ведомость элементов должны согласовываться с IFC.</bpmn:documentation>
+      <bpmn:incoming>Flow_inspect_compare</bpmn:incoming>
+      <bpmn:outgoing>Flow_compare_clean</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="clean" name="Все выбранные&#10;проверки&#10;завершены без&#10;нарушений?">
+      <bpmn:incoming>Flow_compare_clean</bpmn:incoming>
+      <bpmn:outgoing>Flow_clean_complete</bpmn:outgoing>
+      <bpmn:outgoing>Flow_clean_review</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="review" name="Разобрать отчёт&#10;и замечания">
+      <bpmn:incoming>Flow_clean_review</bpmn:incoming>
+      <bpmn:outgoing>Flow_review_correct</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="correct" name="На доработку">
+      <bpmn:incoming>Flow_review_correct</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="complete" name="Специалисту">
+      <bpmn:incoming>Flow_clean_complete</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_start_scope" sourceRef="start" targetRef="scope"/>
+    <bpmn:sequenceFlow id="Flow_scope_ready" sourceRef="scope" targetRef="ready"/>
+    <bpmn:sequenceFlow id="Flow_ready_inspect" sourceRef="ready" targetRef="inspect" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">$ready</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_ready_clarify" sourceRef="ready" targetRef="clarify" name="Нет">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">not($ready)</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_clarify_incomplete" sourceRef="clarify" targetRef="incomplete"/>
+    <bpmn:sequenceFlow id="Flow_inspect_compare" sourceRef="inspect" targetRef="compare"/>
+    <bpmn:sequenceFlow id="Flow_compare_clean" sourceRef="compare" targetRef="clean"/>
+    <bpmn:sequenceFlow id="Flow_clean_complete" sourceRef="clean" targetRef="complete" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">$clean</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_clean_review" sourceRef="clean" targetRef="review" name="Нет">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">not($clean)</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_review_correct" sourceRef="review" targetRef="correct"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_ar-delivery">
+    <bpmndi:BPMNPlane id="Plane_ar-delivery" bpmnElement="Process_ar-delivery">
+      <bpmndi:BPMNShape id="Shape_start" bpmnElement="start">
+        <dc:Bounds x="53" y="39" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="0" y="85" width="144" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_scope" bpmnElement="scope">
+        <dc:Bounds x="152" y="17" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_ready" bpmnElement="ready" isMarkerVisible="true">
+        <dc:Bounds x="258" y="165" width="54" height="54"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="7" y="142" width="238" height="100"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_clarify" bpmnElement="clarify">
+        <dc:Bounds x="468" y="151" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_incomplete" bpmnElement="incomplete">
+        <dc:Bounds x="582" y="282" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="467" y="328" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_inspect" bpmnElement="inspect">
+        <dc:Bounds x="152" y="271" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_compare" bpmnElement="compare">
+        <dc:Bounds x="152" y="405" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_clean" bpmnElement="clean" isMarkerVisible="true">
+        <dc:Bounds x="258" y="538" width="54" height="54"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="7" y="515" width="238" height="100"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_review" bpmnElement="review">
+        <dc:Bounds x="468" y="524" width="266" height="82"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_correct" bpmnElement="correct">
+        <dc:Bounds x="582" y="657" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="467" y="703" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_complete" bpmnElement="complete">
+        <dc:Bounds x="266" y="657" width="38" height="38"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="151" y="703" width="268" height="32"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_Flow_start_scope" bpmnElement="Flow_start_scope">
+        <di:waypoint x="91" y="58"/>
+        <di:waypoint x="152" y="58"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_scope_ready" bpmnElement="Flow_scope_ready">
+        <di:waypoint x="285" y="99"/>
+        <di:waypoint x="285" y="165"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_ready_inspect" bpmnElement="Flow_ready_inspect">
+        <di:waypoint x="285" y="219"/>
+        <di:waypoint x="285" y="271"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="288" y="232" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_ready_clarify" bpmnElement="Flow_ready_clarify">
+        <di:waypoint x="312" y="192"/>
+        <di:waypoint x="468" y="192"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="368" y="162" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_clarify_incomplete" bpmnElement="Flow_clarify_incomplete">
+        <di:waypoint x="601" y="233"/>
+        <di:waypoint x="601" y="282"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_inspect_compare" bpmnElement="Flow_inspect_compare">
+        <di:waypoint x="285" y="353"/>
+        <di:waypoint x="285" y="405"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_compare_clean" bpmnElement="Flow_compare_clean">
+        <di:waypoint x="285" y="487"/>
+        <di:waypoint x="285" y="538"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_clean_complete" bpmnElement="Flow_clean_complete">
+        <di:waypoint x="285" y="592"/>
+        <di:waypoint x="285" y="657"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="288" y="611" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_clean_review" bpmnElement="Flow_clean_review">
+        <di:waypoint x="312" y="565"/>
+        <di:waypoint x="468" y="565"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="368" y="535" width="44" height="26"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_review_correct" bpmnElement="Flow_review_correct">
+        <di:waypoint x="601" y="606"/>
+        <di:waypoint x="601" y="657"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

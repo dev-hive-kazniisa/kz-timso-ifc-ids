@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "acceptance": false,
+  "objects": [
+    {
+      "global_id": "3HjrQ01LbVCgaBOyjkL4my",
+      "role": "S",
+      "designation": "=B1",
+      "location": "group"
+    },
+    {
+      "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+      "role": "F",
+      "designation": "=B1=BD1",
+      "location": "direct"
+    },
+    {
+      "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+      "role": "W1",
+      "designation": "=B1=BD1-ULM1",
+      "location": "assembly"
+    },
+    {
+      "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+      "role": "W2",
+      "designation": "=B1=BD1-ULL1",
+      "location": "assembly"
+    }
+  ],
+  "findings": [],
+  "ids": [
+    {
+      "rule_id": "KZ-AR-007",
+      "status": "PASS"
+    },
+    {
+      "rule_id": "KZ-AR-008",
+      "status": "PASS"
+    },
+    {
+      "rule_id": "KZ-AR-009",
+      "status": "PASS"
+    },
+    {
+      "rule_id": "KZ-AR-011",
+      "status": "PASS",
+      "selection": {
+        "expected_count": 1,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCSYSTEM",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "WALL_SYSTEM",
+        "candidates": 1,
+        "selected": 1,
+        "excluded": 0,
+        "reasons": {
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "3HjrQ01LbVCgaBOyjkL4my",
+            "step_id": 15,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "KZ-AR-012",
+      "status": "NOT_APPLICABLE",
+      "selection": {
+        "expected_count": 1,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCELEMENTASSEMBLY",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "LAYERED_SEPARATION",
+        "candidates": 1,
+        "selected": 0,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+            "step_id": 25,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "KZ-AR-013",
+      "status": "PASS",
+      "selection": {
+        "expected_count": 1,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCELEMENTASSEMBLY",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SUPPORT_SYSTEM",
+        "candidates": 1,
+        "selected": 1,
+        "excluded": 0,
+        "reasons": {
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "1uTFlFQQbKLwGZ_18_jytX",
+            "step_id": 25,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "KZ-AR-014",
+      "status": "PASS",
+      "selection": {
+        "expected_count": 2,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "SURFACE_COMPRESSION",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "selected": 1,
+          "other_value": 1
+        },
+        "objects": [
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 37,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+            "step_id": 47,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "KZ-AR-015",
+      "status": "PASS",
+      "selection": {
+        "expected_count": 2,
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "entity": "IFCWALL",
+        "property_set": "KZ_Demo_AR",
+        "property": "DeclaredFunction",
+        "condition": "UPRIGHT_SURFACE_BENDING",
+        "candidates": 2,
+        "selected": 1,
+        "excluded": 1,
+        "reasons": {
+          "other_value": 1,
+          "selected": 1
+        },
+        "objects": [
+          {
+            "global_id": "3kKuBAGU5PCvZAfXVrJTfF",
+            "step_id": 37,
+            "selected": false,
+            "reason": "other_value",
+            "expected": true,
+            "duplicate": false
+          },
+          {
+            "global_id": "3xvAP1D8zLX9td4iYwf3wO",
+            "step_id": 47,
+            "selected": true,
+            "reason": "selected",
+            "expected": true,
+            "duplicate": false
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids_sha256": "f42a6c823dfaa069884358e041079b196c345344b6deebc4884aa968f4263b2b",
+  "ifc_sha256": "28eec85e6407001690e07062f31c9e21d09fad2ed41fe9fb8c29bc6e54ad5798"
+}

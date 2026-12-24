@@ -178,5 +178,50 @@
     "dynamic_parameters": [],
     "ifc_path": "KZ_Demo_AR.DeclaredFunction",
     "definition_source": "Учебное задание АР профиля 0.4.0"
+  },
+  {
+    "id": "urn:kz-timso:property:DoorIsExternal",
+    "local_name": "DoorIsExternal",
+    "label_ru": "Наружная дверь",
+    "definition_ru": "Признак расположения двери в наружном ограждении.",
+    "version": "0.5.0",
+    "ifc_data_type": "IfcBoolean",
+    "physical_quantity": "not-applicable",
+    "dimension": "not-applicable",
+    "unit": null,
+    "dynamic": false,
+    "dynamic_parameters": [],
+    "ifc_path": "Pset_DoorCommon.IsExternal",
+    "definition_source": "IFC4, Pset_DoorCommon"
+  },
+  {
+    "id": "urn:kz-timso:property:DoorFireExit",
+    "local_name": "DoorFireExit",
+    "label_ru": "Признак эвакуационного выхода",
+    "definition_ru": "Признак использования двери как эвакуационного выхода.",
+    "version": "0.5.0",
+    "ifc_data_type": "IfcBoolean",
+    "physical_quantity": "not-applicable",
+    "dimension": "not-applicable",
+    "unit": null,
+    "dynamic": false,
+    "dynamic_parameters": [],
+    "ifc_path": "Pset_DoorCommon.FireExit",
+    "definition_source": "IFC4, Pset_DoorCommon"
+  },
+  {
+    "id": "urn:kz-timso:property:FloorFinish",
+    "local_name": "FloorFinish",
+    "label_ru": "Отделка пола помещения",
+    "definition_ru": "Наименование согласованного покрытия пола помещения.",
+    "version": "0.5.0",
+    "ifc_data_type": "IfcLabel",
+    "physical_quantity": "not-applicable",
+    "dimension": "not-applicable",
+    "unit": null,
+    "dynamic": false,
+    "dynamic_parameters": [],
+    "ifc_path": "KZ_Demo_Room.FloorFinish",
+    "definition_source": "Учебное задание АР 0.5.0"
   }
 ]
